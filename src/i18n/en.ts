@@ -1,0 +1,19 @@
+// UI strings in English. English is the fallback and the source of the Messages type:
+// every other language must have the same keys (see sv.ts).
+
+export const en = {
+  app: {
+    title: 'Trees in Malmo',
+  },
+  language: {
+    label: 'Language',
+    en: 'English',
+    sv: 'Svenska',
+  },
+  trees: {
+    count: (n: number) =>
+      `${n.toLocaleString('en')} ${n === 1 ? 'tree' : 'trees'}`,
+  },
+};
+
+export type Messages = typeof en;

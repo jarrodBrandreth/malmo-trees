@@ -12,6 +12,7 @@ import {
   UNDER_INVESTIGATION,
   chunkFor,
   treeDataPaths,
+  type TreeLocale,
   type TreeMeta,
 } from '#src/shared/tree-data.ts';
 import { nullValues, properties } from './properties.ts';
@@ -32,7 +33,6 @@ const usedOutsideMap = new Set(['svenskt namn', 'timestamp']);
 
 type Label = { sv?: string; en?: string };
 type SpeciesEntry = { scientificName: string; en: string | null };
-type Locale = Record<string, Record<string, string>>;
 
 // ---------- Helpers ----------
 
@@ -65,7 +65,7 @@ const fail = (message: string) =>
 
 // ---------- Load translations ----------
 
-const locales: Record<'sv' | 'en', Locale> = { sv: {}, en: {} };
+const locales: Record<'sv' | 'en', TreeLocale> = { sv: {}, en: {} };
 const codeBySv = new Map<string, Map<string, string>>(); // key → Swedish text → code
 const species = new Map<string, SpeciesEntry>(); // match key → entry
 const fields: Record<string, Record<string, Label>> = readJson(

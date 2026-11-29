@@ -1,0 +1,43 @@
+// Loads the generated tree data in public/data (built by scripts/trees/import.ts).
+// Each file is fetched once per page load. Failed loads are forgotten so the next call retries.
+
+import {
+  treeDataPaths,
+  type TreeLocale,
+  type TreeMeta,
+} from '#src/shared/tree-data.ts';
+import { publicUrl } from '#src/utils/public-url.ts';
+
+async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
+  const response = await fetch(publicUrl(path), init);
+  if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
+  return (await response.json()) as T;
+}
+
+// The promise is cached, not the result, so calls made at the same time share one fetch.
+function cached<K, V>(load: (key: K) => Promise<V>) {
+  const cache = new Map<K, Promise<V>>();
+  return (key: K) => {
+    let promise = cache.get(key);
+    if (!promise) {
+      promise = load(key);
+      promise.catch(() => cache.delete(key));
+      cache.set(key, promise);
+    }
+    return promise;
+  };
+}
+
+// meta.json keeps its name across imports, so 'no-cache' makes the browser
+// check with the server each time instead of reusing an old copy.
+const loadMetaOnce = cached(() =>
+  fetchJson<TreeMeta>(treeDataPaths.meta, { cache: 'no-cache' }),
+);
+export const loadMeta = () => loadMetaOnce(null);
+
+// ?v= gives each import new URLs, so the browser can't serve last import's labels.
+export const loadTreeLocale = cached(async (lang: string) => {
+  const { updated } = await loadMeta();
+  const version = encodeURIComponent(updated ?? '');
+  return fetchJson<TreeLocale>(`${treeDataPaths.locale(lang)}?v=${version}`);
+});

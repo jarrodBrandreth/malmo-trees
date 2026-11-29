@@ -24,7 +24,7 @@ Generated for the client (never edit by hand, overwritten on every run):
 
 Paths, `chunkFor`, the `under_investigation` code and the `meta.json` type are shared with the client in `src/shared/tree-data.ts`. The chunk size is set in `import.ts` and written to `meta.json`, which is where the client reads it.
 
-App text (buttons, headings, vitality labels) lives in `src/locales/`, not here.
+App text (buttons, headings, vitality labels) lives in `src/i18n/`, not here. See `src/i18n/README.md`.
 
 ## Translation files
 

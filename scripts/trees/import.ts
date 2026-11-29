@@ -13,7 +13,7 @@ import {
   chunkFor,
   treeDataPaths,
   type TreeMeta,
-} from '../../src/shared/tree-data.ts';
+} from '#src/shared/tree-data.ts';
 import { nullValues, properties } from './properties.ts';
 import { toIsoDate, toMatchKey } from './utils.ts';
 

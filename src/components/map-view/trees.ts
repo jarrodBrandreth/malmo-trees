@@ -1,5 +1,5 @@
 import type { StyleSpecification } from 'maplibre-gl';
-import { publicUrl } from '../../utils/public-url.ts';
+import { publicUrl } from '#src/utils/public-url.ts';
 
 export const treesStyle: Pick<StyleSpecification, 'sources' | 'layers'> = {
   sources: {

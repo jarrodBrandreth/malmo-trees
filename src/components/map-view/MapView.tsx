@@ -6,7 +6,7 @@ import { layers, namedFlavor } from '@protomaps/basemaps';
 // the parts of the map MapLibre builds out of HTML
 import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
-import { publicUrl } from '../../utils/public-url.ts';
+import { publicUrl } from '#src/utils/public-url.ts';
 import { treesStyle } from './trees.ts';
 
 // Lets sources use `pmtiles://` URLs.

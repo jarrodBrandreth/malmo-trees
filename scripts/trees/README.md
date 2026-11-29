@@ -15,12 +15,12 @@ Turns the city's weekly tree export into map tiles, detail files and translation
 
 Generated for the client (never edit by hand, overwritten on every run):
 
-| Path                               | What it is                                                    |
-| ---------------------------------- | ------------------------------------------------------------- |
-| `public/data/trees.pmtiles`        | Map tiles built from `data/output/trees.geojson`.             |
-| `public/data/details/{n}.json`     | Detail chunks, `n = Math.floor(id / chunkSize)`, keyed by id. |
-| `public/data/locales/{sv,en}.json` | Code → label for every translated field.                      |
-| `public/data/meta.json`            | `updated` (export date), `trees` (count) and `chunkSize`.     |
+| Path                               | What it is                                                                                             |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| `public/data/trees.pmtiles`        | Map tiles built from `data/output/trees.geojson`.                                                      |
+| `public/data/details/{n}.json`     | Detail chunks, `n = Math.floor(id / chunkSize)`, keyed by id.                                          |
+| `public/data/locales/{sv,en}.json` | Code → label for every translated field.                                                               |
+| `public/data/meta.json`            | `updated` (export date), `trees` (count), `chunkSize` and `localesVersion` (hash of the locale files). |
 
 Paths, `chunkFor`, the `under_investigation` code and the `meta.json` type are shared with the client in `src/shared/tree-data.ts`. The chunk size is set in `import.ts` and written to `meta.json`, which is where the client reads it.
 

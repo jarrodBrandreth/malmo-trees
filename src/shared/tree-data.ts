@@ -18,6 +18,7 @@ export type TreeMeta = {
   updated: string | null; // ISO date of the city's export
   trees: number;
   chunkSize: number;
+  localesVersion: string; // hash of the locale files, added to their URLs as ?v=
 };
 
 // Labels for coded values in one language: field key → code → label.

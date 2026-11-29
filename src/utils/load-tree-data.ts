@@ -35,9 +35,9 @@ const loadMetaOnce = cached(() =>
 );
 export const loadMeta = () => loadMetaOnce(null);
 
-// ?v= gives each import new URLs, so the browser can't serve last import's labels.
+// ?v= changes whenever the labels change, so the browser can't serve old ones.
 export const loadTreeLocale = cached(async (lang: string) => {
-  const { updated } = await loadMeta();
-  const version = encodeURIComponent(updated ?? '');
+  const { localesVersion } = await loadMeta();
+  const version = encodeURIComponent(localesVersion);
   return fetchJson<TreeLocale>(`${treeDataPaths.locale(lang)}?v=${version}`);
 });

@@ -7,6 +7,7 @@ import {
   rmSync,
   writeFileSync,
 } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { relative, resolve } from 'node:path';
 import {
   UNDER_INVESTIGATION,
@@ -276,17 +277,20 @@ for (const [n, trees] of chunks) {
 }
 
 mkdirSync(resolve(publicDir, treeDataPaths.localesDir), { recursive: true });
+// One hash over every locale file: it changes whenever any label changes,
+// even when the city's export date stays the same.
+const localesHash = createHash('sha256');
 for (const [lang, locale] of Object.entries(locales)) {
-  writeFileSync(
-    resolve(publicDir, treeDataPaths.locale(lang)),
-    JSON.stringify(locale),
-  );
+  const json = JSON.stringify(locale);
+  writeFileSync(resolve(publicDir, treeDataPaths.locale(lang)), json);
+  localesHash.update(`${lang}\n${json}\n`);
 }
 
 const meta: TreeMeta = {
   updated: toIsoDate([...timestamps].sort().at(-1)),
   trees: tileFeatures.length,
   chunkSize: CHUNK_SIZE,
+  localesVersion: localesHash.digest('hex').slice(0, 12),
 };
 writeFileSync(
   resolve(publicDir, treeDataPaths.meta),

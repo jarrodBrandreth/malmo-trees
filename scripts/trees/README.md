@@ -4,23 +4,23 @@ Turns the city's weekly tree export into map tiles, detail files and translation
 
 ## Files
 
-| Path | What it is |
-| --- | --- |
-| `data/input/trad.geojson` | Raw export from the city. Never edited by hand. |
-| `translations/fields.json` | Translations for the short lists (type, ground cover…). Edit by hand. |
-| `translations/scientific_name.json` | Species: match key → clean name and English name. Edit by hand. |
-| `properties.ts` | Property map: output name, tile or details, translate or parse. |
-| `utils.ts` | `toMatchKey`, `toNumber`, `toIsoDate`. |
-| `data/output/trees.geojson` | Generated. Tile fields only. Input for tippecanoe. |
+| Path                                | What it is                                                            |
+| ----------------------------------- | --------------------------------------------------------------------- |
+| `data/input/trad.geojson`           | Raw export from the city. Never edited by hand.                       |
+| `translations/fields.json`          | Translations for the short lists (type, ground cover…). Edit by hand. |
+| `translations/scientific_name.json` | Species: match key → clean name and English name. Edit by hand.       |
+| `properties.ts`                     | Property map: output name, tile or details, translate or parse.       |
+| `utils.ts`                          | `toMatchKey`, `toNumber`, `toIsoDate`.                                |
+| `data/output/trees.geojson`         | Generated. Tile fields only. Input for tippecanoe.                    |
 
 Generated for the client (never edit by hand, overwritten on every run):
 
-| Path | What it is |
-| --- | --- |
-| `public/data/trees.pmtiles` | Map tiles built from `data/output/trees.geojson`. |
-| `public/data/details/{n}.json` | Detail chunks, `n = Math.floor(id / chunkSize)`, keyed by id. |
-| `public/data/locales/{sv,en}.json` | Code → label for every translated field. |
-| `public/data/meta.json` | `updated` (export date), `trees` (count) and `chunkSize`. |
+| Path                               | What it is                                                    |
+| ---------------------------------- | ------------------------------------------------------------- |
+| `public/data/trees.pmtiles`        | Map tiles built from `data/output/trees.geojson`.             |
+| `public/data/details/{n}.json`     | Detail chunks, `n = Math.floor(id / chunkSize)`, keyed by id. |
+| `public/data/locales/{sv,en}.json` | Code → label for every translated field.                      |
+| `public/data/meta.json`            | `updated` (export date), `trees` (count) and `chunkSize`.     |
 
 Paths, `chunkFor`, the `under_investigation` code and the `meta.json` type are shared with the client in `src/shared/tree-data.ts`. The chunk size is set in `import.ts` and written to `meta.json`, which is where the client reads it.
 

@@ -20,4 +20,5 @@ export type TreeMeta = {
   chunkSize: number;
 };
 
-export const chunkFor = (id: number, chunkSize: number) => Math.floor(id / chunkSize);
+export const chunkFor = (id: number, chunkSize: number) =>
+  Math.floor(id / chunkSize);

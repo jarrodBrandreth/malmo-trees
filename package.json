@@ -10,6 +10,7 @@
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "typecheck": "tsc -b",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck",
     "preview": "vite preview",
     "import:trees": "node scripts/trees/import.ts",
     "tiles:trees": "tippecanoe -o public/data/trees.pmtiles -l trees -Z10 -z14 -r1 --drop-densest-as-needed --extend-zooms-if-still-dropping -x id --force scripts/trees/data/output/trees.geojson"

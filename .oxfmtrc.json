@@ -2,5 +2,5 @@
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "singleQuote": true,
   "printWidth": 80,
-  "ignorePatterns": ["apps/client/public/sprites/", "packages/db/drizzle/"]
+  "ignorePatterns": ["public/sprites/"]
 }

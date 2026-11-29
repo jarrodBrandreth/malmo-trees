@@ -6,6 +6,7 @@ import { layers, namedFlavor } from '@protomaps/basemaps';
 // the parts of the map MapLibre builds out of HTML
 import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
+import { publicUrl } from '../../utils/public-url.ts';
 
 // Lets sources use `pmtiles://` URLs.
 const protocol = new Protocol();
@@ -33,12 +34,12 @@ export function MapView() {
       ],
       style: {
         version: 8,
-        glyphs: `${location.origin}/fonts/{fontstack}/{range}.pbf`,
-        sprite: `${location.origin}/sprites/light`,
+        glyphs: publicUrl('fonts/{fontstack}/{range}.pbf'),
+        sprite: publicUrl('sprites/light'),
         sources: {
           protomaps: {
             type: 'vector',
-            url: `pmtiles://${location.origin}/malmo.pmtiles`,
+            url: `pmtiles://${publicUrl('malmo.pmtiles')}`,
             attribution: '© OpenStreetMap',
           },
         },

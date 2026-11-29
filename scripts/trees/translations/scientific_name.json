@@ -1,0 +1,4274 @@
+{
+  "abies concolor": {
+    "scientificName": "Abies concolor",
+    "en": "White fir"
+  },
+  "abies grandis": {
+    "scientificName": "Abies grandis",
+    "en": "Grand fir"
+  },
+  "abies homolepis": {
+    "scientificName": "Abies homolepis",
+    "en": "Nikko fir"
+  },
+  "abies numidica": {
+    "scientificName": "Abies numidica",
+    "en": "Algerian fir"
+  },
+  "abies pinsapo glauca": {
+    "scientificName": "Abies pinsapo 'Glauca'",
+    "en": "Spanish fir 'Glauca'"
+  },
+  "abies procera glauca-gruppen syn a procera glauca": {
+    "scientificName": "Abies procera Glauca-Gruppen (syn. A. procera 'Glauca')",
+    "en": "Noble fir Glauca Group (syn. A. procera 'Glauca')"
+  },
+  "abies sp": {
+    "scientificName": "Abies sp.",
+    "en": "Fir (unknown species or cultivar)"
+  },
+  "acer": {
+    "scientificName": "Acer",
+    "en": "Name under investigation"
+  },
+  "acer buergerianum": {
+    "scientificName": "Acer buergerianum",
+    "en": "Trident maple"
+  },
+  "acer campestre": {
+    "scientificName": "Acer campestre",
+    "en": "Field maple"
+  },
+  "acer campestre elegant": {
+    "scientificName": "Acer campestre 'Elegant'",
+    "en": "Field maple 'Elegant'"
+  },
+  "acer campestre elsrijk": {
+    "scientificName": "Acer campestre 'Elsrijk'",
+    "en": "Field maple 'Elsrijk'"
+  },
+  "acer campestre evenley red": {
+    "scientificName": "Acer campestre 'Evenley Red'",
+    "en": "Field maple 'Evenley Red'"
+  },
+  "acer campestre fk aggarp": {
+    "scientificName": "Acer campestre fk AGGARP",
+    "en": "Field maple fk AGGARP"
+  },
+  "acer campestre fk uppsala e": {
+    "scientificName": "Acer campestre fk UPPSALA E",
+    "en": "Field maple fk UPPSALA E"
+  },
+  "acer campestre green column": {
+    "scientificName": "Acer campestre 'Green Column'",
+    "en": "Field maple 'Green Column'"
+  },
+  "acer campestre red shine": {
+    "scientificName": "Acer campestre 'Red Shine'",
+    "en": "Field maple 'Red Shine'"
+  },
+  "acer cappadocicum aureum": {
+    "scientificName": "Acer cappadocicum 'Aureum'",
+    "en": "Cappadocian maple 'Aureum'"
+  },
+  "acer cappadocicum rubrum": {
+    "scientificName": "Acer cappadocicum 'Rubrum'",
+    "en": "Cappadocian maple 'Rubrum'"
+  },
+  "acer carpinifolium": {
+    "scientificName": "Acer carpinifolium",
+    "en": "Hornbeam maple"
+  },
+  "acer griseum": {
+    "scientificName": "Acer griseum",
+    "en": "Paperbark maple"
+  },
+  "acer miyabei morton": {
+    "scientificName": "Acer miyabei Morton",
+    "en": "Name under investigation"
+  },
+  "acer miyabei state street morton": {
+    "scientificName": "Acer miyabei STATE STREET ('Morton')",
+    "en": "Miyabe maple STATE STREET ('Morton')"
+  },
+  "acer monspessulanum": {
+    "scientificName": "Acer monspessulanum",
+    "en": "Montpellier maple"
+  },
+  "acer negundo": {
+    "scientificName": "Acer negundo",
+    "en": "Box elder"
+  },
+  "acer negundo fk alnarp e": {
+    "scientificName": "Acer negundo fk ALNARP E",
+    "en": "Box elder fk ALNARP E"
+  },
+  "acer negundo ssp californicum": {
+    "scientificName": "Acer negundo ssp. californicum",
+    "en": "Box elder ssp. californicum"
+  },
+  "acer negundo variegatum": {
+    "scientificName": "Acer negundo 'Variegatum'",
+    "en": "Box elder 'Variegatum'"
+  },
+  "acer norwegian sunset keith s form": {
+    "scientificName": "Acer NORWEGIAN SUNSET ('Keith's Form')",
+    "en": "Maple NORWEGIAN SUNSET ('Keith's Form')"
+  },
+  "acer opalus": {
+    "scientificName": "Acer opalus",
+    "en": "Italian maple"
+  },
+  "acer palmatum": {
+    "scientificName": "Acer palmatum",
+    "en": "Japanese maple"
+  },
+  "acer pensylvanicum": {
+    "scientificName": "Acer pensylvanicum",
+    "en": "Striped maple"
+  },
+  "acer pensylvanicum fk vasteraker": {
+    "scientificName": "Acer pensylvanicum fk Västeråker",
+    "en": "Striped maple fk Västeråker"
+  },
+  "acer platanoides": {
+    "scientificName": "Acer platanoides",
+    "en": "Norway maple"
+  },
+  "acer platanoides cleveland": {
+    "scientificName": "Acer platanoides 'Cleveland'",
+    "en": "Norway maple 'Cleveland'"
+  },
+  "acer platanoides columnare": {
+    "scientificName": "Acer platanoides 'Columnare'",
+    "en": "Norway maple 'Columnare'"
+  },
+  "acer platanoides crimson king": {
+    "scientificName": "Acer platanoides 'Crimson King'",
+    "en": "Norway maple 'Crimson King'"
+  },
+  "acer platanoides deborah": {
+    "scientificName": "Acer platanoides 'Deborah'",
+    "en": "Norway maple 'Deborah'"
+  },
+  "acer platanoides drummondii": {
+    "scientificName": "Acer platanoides 'Drummondii'",
+    "en": "Norway maple 'Drummondii'"
+  },
+  "acer platanoides emerald queen": {
+    "scientificName": "Acer platanoides 'Emerald Queen'",
+    "en": "Norway maple 'Emerald Queen'"
+  },
+  "acer platanoides eurostar": {
+    "scientificName": "Acer platanoides 'Eurostar'",
+    "en": "Norway maple 'Eurostar'"
+  },
+  "acer platanoides faassen s black": {
+    "scientificName": "Acer platanoides 'Faassen's Black'",
+    "en": "Norway maple 'Faassen's Black'"
+  },
+  "acer platanoides farlake s green": {
+    "scientificName": "Acer platanoides 'Farlake's Green'",
+    "en": "Norway maple 'Farlake's Green'"
+  },
+  "acer platanoides fk pernilla e": {
+    "scientificName": "Acer platanoides fk PERNILLA E",
+    "en": "Norway maple fk PERNILLA E"
+  },
+  "acer platanoides fk ultuna e": {
+    "scientificName": "Acer platanoides fk ULTUNA E",
+    "en": "Norway maple fk ULTUNA E"
+  },
+  "acer platanoides globosum": {
+    "scientificName": "Acer platanoides 'Globosum'",
+    "en": "Norway maple 'Globosum'"
+  },
+  "acer platanoides royal red": {
+    "scientificName": "Acer platanoides 'Royal Red'",
+    "en": "Norway maple 'Royal Red'"
+  },
+  "acer platanoides schwedleri": {
+    "scientificName": "Acer platanoides 'Schwedleri'",
+    "en": "Norway maple 'Schwedleri'"
+  },
+  "acer pseudoplatanus": {
+    "scientificName": "Acer pseudoplatanus",
+    "en": "Sycamore"
+  },
+  "acer pseudoplatanus f purpureum": {
+    "scientificName": "Acer pseudoplatanus f. purpureum",
+    "en": "Sycamore f. purpureum"
+  },
+  "acer pseudoplatanus f variegatum leopoldii": {
+    "scientificName": "Acer pseudoplatanus f. variegatum 'Leopoldii'",
+    "en": "Sycamore f. variegatum 'Leopoldii'"
+  },
+  "acer rubrum": {
+    "scientificName": "Acer rubrum",
+    "en": "Red maple"
+  },
+  "acer rubrum brandywine": {
+    "scientificName": "Acer rubrum 'Brandywine'",
+    "en": "Red maple ’Brandywine’"
+  },
+  "acer rubrum red sunset franksred": {
+    "scientificName": "Acer rubrum RED SUNSET ('Franksred')",
+    "en": "Red maple RED SUNSET (’Franksred’)"
+  },
+  "acer rufinerve": {
+    "scientificName": "Acer rufinerve",
+    "en": "Red snake-bark maple"
+  },
+  "acer saccharinum": {
+    "scientificName": "Acer saccharinum",
+    "en": "Silver maple"
+  },
+  "acer saccharinum born s gracious": {
+    "scientificName": "Acer saccharinum 'Born's Gracious'",
+    "en": "Silver maple 'Born´s Gracious'"
+  },
+  "acer saccharinum laciniatum wieri": {
+    "scientificName": "Acer saccharinum 'Laciniatum Wieri'",
+    "en": "Silver maple 'Laciniatum Wieri'"
+  },
+  "acer saccharinum pyramidale": {
+    "scientificName": "Acer saccharinum 'Pyramidale'",
+    "en": "Silver maple 'Pyramidale'"
+  },
+  "acer saccharum": {
+    "scientificName": "Acer saccharum",
+    "en": "Sugar maple"
+  },
+  "acer saccharum ssp grandidentatum": {
+    "scientificName": "Acer saccharum ssp. grandidentatum",
+    "en": "Sugar maple ssp. grandidentatum"
+  },
+  "acer shirasawanum aureum": {
+    "scientificName": "Acer shirasawanum 'Aureum'",
+    "en": "Full moon maple 'Aureum'"
+  },
+  "acer sp okand art/sort": {
+    "scientificName": "Acer sp. (okänd art/sort)",
+    "en": "Maple (unknown species or cultivar)"
+  },
+  "acer state street morton miybelonn": {
+    "scientificName": "Acer State Street 'Morton' Miybelönn",
+    "en": "Name under investigation"
+  },
+  "acer tataricum": {
+    "scientificName": "Acer tataricum",
+    "en": "Tatar maple"
+  },
+  "acer tataricum fk falun e": {
+    "scientificName": "Acer tataricum fk FALUN E",
+    "en": "Tatar maple fk FALUN E"
+  },
+  "acer tataricum spp ginnala flame": {
+    "scientificName": "Acer tataricum spp. ginnala 'Flame'",
+    "en": "Tatar maple spp. ginnala 'Flame'"
+  },
+  "acer tataricum ssp ginnala": {
+    "scientificName": "Acer tataricum ssp. ginnala",
+    "en": "Tatar maple ssp. ginnala"
+  },
+  "acer tataricum ssp ginnala fk uppsala e": {
+    "scientificName": "Acer tataricum ssp. ginnala fk UPPSALA E",
+    "en": "Tatar maple ssp. ginnala fk UPPSALA E"
+  },
+  "acer tegmentosum": {
+    "scientificName": "Acer tegmentosum",
+    "en": "Manchurian striped maple"
+  },
+  "acer tegmentosum fk joutsa": {
+    "scientificName": "Acer tegmentosum fk JOUTSA",
+    "en": "Manchurian striped maple fk JOUTSA"
+  },
+  "acer x freemanii autumn blaze jeffersred": {
+    "scientificName": "Acer x freemanii AUTUMN BLAZE ('Jeffersred')",
+    "en": "Freeman maple AUTUMN BLAZE ('Jeffersred')"
+  },
+  "acer x zoeschense annae": {
+    "scientificName": "Acer x zoeschense 'Annae'",
+    "en": "Zoeschen maple 'Annae'"
+  },
+  "aesculus": {
+    "scientificName": "Aesculus",
+    "en": "Name under investigation"
+  },
+  "aesculus carnea": {
+    "scientificName": "Aesculus carnea",
+    "en": "Red horse chestnut"
+  },
+  "aesculus carnea briotii": {
+    "scientificName": "Aesculus carnea 'Briotii'",
+    "en": "Red horse chestnut 'Briotii'"
+  },
+  "aesculus flava": {
+    "scientificName": "Aesculus flava",
+    "en": "Yellow buckeye"
+  },
+  "aesculus hippocastanum": {
+    "scientificName": "Aesculus hippocastanum",
+    "en": "Horse chestnut"
+  },
+  "aesculus hippocastanum baumannii": {
+    "scientificName": "Aesculus hippocastanum 'Baumannii'",
+    "en": "Horse chestnut 'Baumannii'"
+  },
+  "aesculus hippocastanum pyramidalis": {
+    "scientificName": "Aesculus hippocastanum 'Pyramidalis'",
+    "en": "Horse chestnut 'Pyramidalis'"
+  },
+  "aesculus parviflora": {
+    "scientificName": "Aesculus parviflora",
+    "en": "Bottlebrush buckeye"
+  },
+  "aesculus sp": {
+    "scientificName": "Aesculus sp.",
+    "en": "Horse chestnut (unknown species or cultivar)"
+  },
+  "aesculus x hybrida": {
+    "scientificName": "Aesculus x hybrida",
+    "en": "Hybrid buckeye"
+  },
+  "albizia julibrissin ernest wilson": {
+    "scientificName": "Albizia julibrissin 'Ernest Wilson'",
+    "en": "Persian silk tree 'Ernest Wilson'"
+  },
+  "albizia julibrissin ombrella bourbi": {
+    "scientificName": "Albizia julibrissin OMBRELLA ('Bourbi')",
+    "en": "Persian silk tree OMBRELLA ('Bourbi')"
+  },
+  "albizia julibrissin rosea": {
+    "scientificName": "Albizia julibrissin 'Rosea'",
+    "en": "Persian silk tree 'Rosea'"
+  },
+  "albizia julibrissin tropical dream pos1": {
+    "scientificName": "Albizia julibrissin TROPICAL DREAM ('Pos1')",
+    "en": "Persian silk tree TROPICAL DREAM ('Pos1')"
+  },
+  "albizia kalkora": {
+    "scientificName": "Albizia kalkora",
+    "en": "Kalkora silk tree"
+  },
+  "alnus alnobetula ssp sinuata fk alnarp e": {
+    "scientificName": "Alnus alnobetula ssp. sinuata fk ALNARP E",
+    "en": "Green alder ssp. sinuata fk ALNARP E"
+  },
+  "alnus alnobetula syn a viridis": {
+    "scientificName": "Alnus alnobetula (syn. A. viridis)",
+    "en": "Green alder (syn. A. viridis)"
+  },
+  "alnus cordata": {
+    "scientificName": "Alnus cordata",
+    "en": "Italian alder"
+  },
+  "alnus glutinosa": {
+    "scientificName": "Alnus glutinosa",
+    "en": "Common alder"
+  },
+  "alnus glutinosa fk fyris e": {
+    "scientificName": "Alnus glutinosa fk FYRIS E",
+    "en": "Common alder fk FYRIS E"
+  },
+  "alnus glutinosa flikbladiga gruppen laciniata": {
+    "scientificName": "Alnus glutinosa (Flikbladiga Gruppen) 'Laciniata'",
+    "en": "Common alder (Flikbladiga Group) 'Laciniata'"
+  },
+  "alnus glutinosa pyramidalis-gruppen pyramidalis": {
+    "scientificName": "Alnus glutinosa (Pyramidalis-Gruppen) 'Pyramidalis'",
+    "en": "Common alder (Pyramidalis Group) 'Pyramidalis'"
+  },
+  "alnus incana": {
+    "scientificName": "Alnus incana",
+    "en": "Grey alder"
+  },
+  "alnus incana fk deje e": {
+    "scientificName": "Alnus incana fk DEJE E",
+    "en": "Grey alder fk DEJE E"
+  },
+  "alnus incana laciniata": {
+    "scientificName": "Alnus incana 'Laciniata'",
+    "en": "Grey alder 'Laciniata'"
+  },
+  "alnus sp": {
+    "scientificName": "Alnus sp.",
+    "en": "Alder (unknown species or cultivar)"
+  },
+  "alnus subcordata": {
+    "scientificName": "Alnus subcordata",
+    "en": "Caucasian alder"
+  },
+  "alnus x spaethii": {
+    "scientificName": "Alnus x spaethii",
+    "en": "Spaeth's alder"
+  },
+  "alnus x spaethii spaeth": {
+    "scientificName": "Alnus x spaethii 'Spaeth'",
+    "en": "Spaeth's alder 'Spaeth'"
+  },
+  "amelanchier alnifolia": {
+    "scientificName": "Amelanchier alnifolia",
+    "en": "Name under investigation"
+  },
+  "amelanchier alnifolia fk alvdal e": {
+    "scientificName": "Amelanchier alnifolia fk ALVDAL E",
+    "en": "Saskatoon serviceberry fk ALVDAL E"
+  },
+  "amelanchier alnifolia obelisk": {
+    "scientificName": "Amelanchier alnifolia 'Obelisk'",
+    "en": "Saskatoon serviceberry 'Obelisk'"
+  },
+  "amelanchier canadensis": {
+    "scientificName": "Amelanchier canadensis",
+    "en": "Canadian serviceberry"
+  },
+  "amelanchier laevis": {
+    "scientificName": "Amelanchier laevis",
+    "en": "Allegheny serviceberry"
+  },
+  "amelanchier laevis fk backlosa e": {
+    "scientificName": "Amelanchier laevis fk BÄCKLÖSA E",
+    "en": "Allegheny serviceberry fk BÄCKLÖSA E"
+  },
+  "amelanchier lamarckii": {
+    "scientificName": "Amelanchier lamarckii",
+    "en": "Juneberry"
+  },
+  "amelanchier lamarckii fk ultuna": {
+    "scientificName": "Amelanchier lamarckii fk ULTUNA",
+    "en": "Juneberry fk ULTUNA"
+  },
+  "amelanchier spicata": {
+    "scientificName": "Amelanchier spicata",
+    "en": "Dwarf serviceberry"
+  },
+  "amelanchier x grandiflora robin hill": {
+    "scientificName": "Amelanchier x grandiflora 'Robin Hill'",
+    "en": "Apple serviceberry 'Robin Hill'"
+  },
+  "araucaria araucana": {
+    "scientificName": "Araucaria araucana",
+    "en": "Monkey puzzle"
+  },
+  "arbutus unedo": {
+    "scientificName": "Arbutus unedo",
+    "en": "Strawberry tree"
+  },
+  "arbutus x reyorum marina": {
+    "scientificName": "Arbutus x reyorum 'Marina'",
+    "en": "Hybrid strawberry tree 'Marina'"
+  },
+  "argyrocytisus battandieri": {
+    "scientificName": "Argyrocytisus battandieri",
+    "en": "Pineapple broom"
+  },
+  "asimina triloba": {
+    "scientificName": "Asimina triloba",
+    "en": "Pawpaw"
+  },
+  "betula alleghaniensis": {
+    "scientificName": "Betula alleghaniensis",
+    "en": "Yellow birch"
+  },
+  "betula ermanii": {
+    "scientificName": "Betula ermanii",
+    "en": "Erman's birch"
+  },
+  "betula ermanii blush": {
+    "scientificName": "Betula ermanii 'Blush'",
+    "en": "Erman's birch ’Blush’"
+  },
+  "betula maximowicziana": {
+    "scientificName": "Betula maximowicziana",
+    "en": "Monarch birch"
+  },
+  "betula nigra": {
+    "scientificName": "Betula nigra",
+    "en": "River birch"
+  },
+  "betula papyrifera": {
+    "scientificName": "Betula papyrifera",
+    "en": "Paper birch"
+  },
+  "betula pendula": {
+    "scientificName": "Betula pendula",
+    "en": "Silver birch"
+  },
+  "betula pendula boghs": {
+    "scientificName": "Betula pendula 'Böghs'",
+    "en": "Silver birch 'Böghs'"
+  },
+  "betula pendula crispa": {
+    "scientificName": "Betula pendula 'Crispa'",
+    "en": "Silver birch 'Crispa'"
+  },
+  "betula pendula dalecarlica": {
+    "scientificName": "Betula pendula 'Dalecarlica'",
+    "en": "Silver birch 'Dalecarlica'"
+  },
+  "betula pendula dalecarlica e": {
+    "scientificName": "Betula pendula 'Dalecarlica' E",
+    "en": "Silver birch 'Dalecarlica' E"
+  },
+  "betula pendula fk ekebo": {
+    "scientificName": "Betula pendula fk EKEBO",
+    "en": "Silver birch fk EKEBO"
+  },
+  "betula pendula fk julita e": {
+    "scientificName": "Betula pendula fk JULITA E",
+    "en": "Silver birch fk JULITA E"
+  },
+  "betula pendula fk penla": {
+    "scientificName": "Betula pendula fk PENLA",
+    "en": "Silver birch fk PENLA"
+  },
+  "betula pendula fk savolaksie": {
+    "scientificName": "Betula pendula fk SAVOLAKSIE",
+    "en": "Silver birch fk SAVOLAKSIE"
+  },
+  "betula pendula splendor white": {
+    "scientificName": "Betula pendula 'Splendor White'",
+    "en": "Silver birch 'Splendor White'"
+  },
+  "betula pendula tristis": {
+    "scientificName": "Betula pendula 'Tristis'",
+    "en": "Silver birch 'Tristis'"
+  },
+  "betula pendula youngii": {
+    "scientificName": "Betula pendula 'Youngii'",
+    "en": "Silver birch 'Youngii'"
+  },
+  "betula pubescens": {
+    "scientificName": "Betula pubescens",
+    "en": "Downy birch"
+  },
+  "betula sp": {
+    "scientificName": "Betula sp.",
+    "en": "Birch (unknown species or cultivar)"
+  },
+  "betula utilis": {
+    "scientificName": "Betula utilis",
+    "en": "Himalayan birch"
+  },
+  "betula utilis ssp albosinensis": {
+    "scientificName": "Betula utilis ssp. albosinensis",
+    "en": "Himalayan birch ssp. albosinensis"
+  },
+  "betula utilis ssp albosinensis fascination": {
+    "scientificName": "Betula utilis ssp. albosinensis 'Fascination'",
+    "en": "Himalayan birch ssp. albosinensis ’Fascination’"
+  },
+  "betula utilis ssp jacquemontii": {
+    "scientificName": "Betula utilis ssp. jacquemontii",
+    "en": "Himalayan birch ssp. jacquemontii"
+  },
+  "betula utilis ssp jacquemontii doorenbos": {
+    "scientificName": "Betula utilis ssp. jacquemontii 'Doorenbos'",
+    "en": "Himalayan birch ssp. jacquemontii 'Doorenbos'"
+  },
+  "broussonetia papyrifera": {
+    "scientificName": "Broussonetia papyrifera",
+    "en": "Paper mulberry"
+  },
+  "buxus sempervirens": {
+    "scientificName": "Buxus sempervirens",
+    "en": "Common box"
+  },
+  "buxus sempervirens arborescens": {
+    "scientificName": "Buxus sempervirens 'Arborescens'",
+    "en": "Common box 'Arborescens'"
+  },
+  "buxus sempervirens handsworthiensis": {
+    "scientificName": "Buxus sempervirens 'Handsworthiensis'",
+    "en": "Common box 'Handsworthiensis'"
+  },
+  "buxus sempervirens rotundifolia": {
+    "scientificName": "Buxus sempervirens 'Rotundifolia'",
+    "en": "Common box 'Rotundifolia'"
+  },
+  "calocedrus decurrens": {
+    "scientificName": "Calocedrus decurrens",
+    "en": "Incense cedar"
+  },
+  "carpinus betulus": {
+    "scientificName": "Carpinus betulus",
+    "en": "Hornbeam"
+  },
+  "carpinus betulus fastigiata": {
+    "scientificName": "Carpinus betulus 'Fastigiata'",
+    "en": "Hornbeam 'Fastigiata'"
+  },
+  "carpinus betulus fk carin e": {
+    "scientificName": "Carpinus betulus fk CARIN E",
+    "en": "Hornbeam fk CARIN E"
+  },
+  "carpinus betulus fk stenshuvud e": {
+    "scientificName": "Carpinus betulus fk STENSHUVUD E",
+    "en": "Hornbeam fk STENSHUVUD E"
+  },
+  "carpinus betulus flikbladiga gruppen asplenifolia": {
+    "scientificName": "Carpinus betulus (Flikbladiga Gruppen) 'Asplenifolia'",
+    "en": "Hornbeam (Flikbladiga Group) 'Asplenifolia'"
+  },
+  "carpinus betulus frans fontaine": {
+    "scientificName": "Carpinus betulus 'Frans Fontaine'",
+    "en": "Hornbeam 'Frans Fontaine'"
+  },
+  "carpinus betulus lucas": {
+    "scientificName": "Carpinus betulus 'Lucas'",
+    "en": "Hornbeam 'Lucas'"
+  },
+  "carpinus betulus rockhampton red lochglow": {
+    "scientificName": "Carpinus betulus ROCKHAMPTON RED ('Lochglow')",
+    "en": "Hornbeam ROCKHAMPTON RED ('Lochglow')"
+  },
+  "carpinus caroliniana": {
+    "scientificName": "Carpinus caroliniana",
+    "en": "American hornbeam"
+  },
+  "carpinus caroliniana autumn fire": {
+    "scientificName": "Carpinus caroliniana 'Autumn Fire'",
+    "en": "American hornbeam 'Autumn Fire'"
+  },
+  "carpinus caroliniana red fall": {
+    "scientificName": "Carpinus caroliniana 'Red Fall'",
+    "en": "American hornbeam 'Red Fall'"
+  },
+  "carpinus caroliniana walter": {
+    "scientificName": "Carpinus caroliniana 'Walter'",
+    "en": "American hornbeam 'Walter'"
+  },
+  "carpinus cordata": {
+    "scientificName": "Carpinus cordata",
+    "en": "Heartleaf hornbeam"
+  },
+  "carpinus japonica": {
+    "scientificName": "Carpinus japonica",
+    "en": "Japanese hornbeam"
+  },
+  "carpinus japonica chinese lantern": {
+    "scientificName": "Carpinus japonica 'Chinese Lantern'",
+    "en": "Japanese hornbeam 'Chinese Lantern'"
+  },
+  "carpinus orientalis": {
+    "scientificName": "Carpinus orientalis",
+    "en": "Oriental hornbeam"
+  },
+  "carpinus turczaninowii": {
+    "scientificName": "Carpinus turczaninowii",
+    "en": "Korean hornbeam"
+  },
+  "carpinus turczaninowii var coreana": {
+    "scientificName": "Carpinus turczaninowii var. coreana",
+    "en": "Korean hornbeam var. coreana"
+  },
+  "carpinus virginiana red fall": {
+    "scientificName": "Carpinus virginiana Red Fall",
+    "en": "Name under investigation"
+  },
+  "carrpinus virginiana red fall": {
+    "scientificName": "Carrpinus Virginiana Red Fall",
+    "en": "Name under investigation"
+  },
+  "carya cordiformis": {
+    "scientificName": "Carya cordiformis",
+    "en": "Bitternut hickory"
+  },
+  "carya illinoinensis": {
+    "scientificName": "Carya illinoinensis",
+    "en": "Pecan"
+  },
+  "carya ovata": {
+    "scientificName": "Carya ovata",
+    "en": "Shagbark hickory"
+  },
+  "castanea crenata x sativa bournette": {
+    "scientificName": "Castanea crenata x sativa 'Bournette'",
+    "en": "Japanese chestnut x sativa 'Bournette'"
+  },
+  "castanea crenata x sativa precoce migoule": {
+    "scientificName": "Castanea crenata x sativa 'Précoce Migoule'",
+    "en": "Japanese chestnut x sativa 'Précoce Migoule'"
+  },
+  "castanea sativa": {
+    "scientificName": "Castanea sativa",
+    "en": "Sweet chestnut"
+  },
+  "catalpa bignonioides": {
+    "scientificName": "Catalpa bignonioides",
+    "en": "Indian bean tree"
+  },
+  "catalpa bignonioides aurea": {
+    "scientificName": "Catalpa bignonioides 'Aurea'",
+    "en": "Indian bean tree 'Aurea'"
+  },
+  "catalpa bignonioides nana": {
+    "scientificName": "Catalpa bignonioides 'Nana'",
+    "en": "Indian bean tree 'Nana'"
+  },
+  "catalpa fargesii f duclouxii": {
+    "scientificName": "Catalpa fargesii f. duclouxii",
+    "en": "Farges' catalpa f. duclouxii"
+  },
+  "catalpa ovata": {
+    "scientificName": "Catalpa ovata",
+    "en": "Chinese catalpa"
+  },
+  "catalpa sp": {
+    "scientificName": "Catalpa sp.",
+    "en": "Catalpa (unknown species or cultivar)"
+  },
+  "catalpa speciosa": {
+    "scientificName": "Catalpa speciosa",
+    "en": "Northern catalpa"
+  },
+  "catalpa x erubescens purpurea": {
+    "scientificName": "Catalpa x erubescens 'Purpurea'",
+    "en": "Hybrid catalpa 'Purpurea'"
+  },
+  "cedrus atlantica": {
+    "scientificName": "Cedrus atlantica",
+    "en": "Atlas cedar"
+  },
+  "cedrus atlantica glauca-gruppen syn c atlantica glauca": {
+    "scientificName": "Cedrus atlantica Glauca-Gruppen (syn. C. atlantica 'Glauca')",
+    "en": "Atlas cedar Glauca Group (syn. C. atlantica 'Glauca')"
+  },
+  "cedrus deodara": {
+    "scientificName": "Cedrus deodara",
+    "en": "Deodar cedar"
+  },
+  "cedrus deodara bush s electra": {
+    "scientificName": "Cedrus deodara 'Bush's Electra'",
+    "en": "Deodar cedar 'Bush´s Electra'"
+  },
+  "cedrus deodara karl fuchs": {
+    "scientificName": "Cedrus deodara 'Karl Fuchs'",
+    "en": "Deodar cedar 'Karl Fuchs'"
+  },
+  "cedrus deodara robusta glauca": {
+    "scientificName": "Cedrus deodara 'Robusta Glauca'",
+    "en": "Deodar cedar 'Robusta Glauca'"
+  },
+  "cedrus libani": {
+    "scientificName": "Cedrus libani",
+    "en": "Cedar of Lebanon"
+  },
+  "cedrus libani glauca": {
+    "scientificName": "Cedrus libani 'Glauca'",
+    "en": "Cedar of Lebanon 'Glauca'"
+  },
+  "cedrus sp": {
+    "scientificName": "Cedrus sp.",
+    "en": "Cedar (unknown species or cultivar)"
+  },
+  "celtis australis": {
+    "scientificName": "Celtis australis",
+    "en": "European nettle tree"
+  },
+  "celtis bungeana": {
+    "scientificName": "Celtis bungeana",
+    "en": "Bunge's hackberry"
+  },
+  "celtis occidentalis": {
+    "scientificName": "Celtis occidentalis",
+    "en": "Common hackberry"
+  },
+  "cercidiphyllum japonicum": {
+    "scientificName": "Cercidiphyllum japonicum",
+    "en": "Katsura tree"
+  },
+  "cercidiphyllum japonicum f pendulum": {
+    "scientificName": "Cercidiphyllum japonicum f. pendulum",
+    "en": "Katsura tree f. pendulum"
+  },
+  "cercidiphyllum japonicum fk goteborg e": {
+    "scientificName": "Cercidiphyllum japonicum fk GÖTEBORG E",
+    "en": "Katsura tree fk GÖTEBORG E"
+  },
+  "cercis canadensis": {
+    "scientificName": "Cercis canadensis",
+    "en": "Eastern redbud"
+  },
+  "cercis canadensis forest pansy": {
+    "scientificName": "Cercis canadensis 'Forest Pansy'",
+    "en": "Eastern redbud 'Forest Pansy'"
+  },
+  "cercis chinensis shirobana": {
+    "scientificName": "Cercis chinensis 'Shirobana'",
+    "en": "Chinese redbud 'Shirobana'"
+  },
+  "cercis siliquastrum": {
+    "scientificName": "Cercis siliquastrum",
+    "en": "Judas tree"
+  },
+  "cercis siliquastrum alba": {
+    "scientificName": "Cercis siliquastrum 'Alba'",
+    "en": "Judas tree 'Alba'"
+  },
+  "chamaecyparis": {
+    "scientificName": "Chamaecyparis",
+    "en": "Name under investigation"
+  },
+  "chamaecyparis lawsoniana": {
+    "scientificName": "Chamaecyparis lawsoniana",
+    "en": "Lawson cypress"
+  },
+  "chamaecyparis lawsoniana alumii": {
+    "scientificName": "Chamaecyparis lawsoniana 'Alumii'",
+    "en": "Lawson cypress 'Alumii'"
+  },
+  "chamaecyparis lawsoniana columnaris": {
+    "scientificName": "Chamaecyparis lawsoniana 'Columnaris'",
+    "en": "Lawson cypress 'Columnaris'"
+  },
+  "chamaecyparis lawsoniana kelleriis gold": {
+    "scientificName": "Chamaecyparis lawsoniana 'Kelleriis Gold'",
+    "en": "Lawson cypress 'Kelleriis Gold'"
+  },
+  "chamaecyparis pisifera squarrosa": {
+    "scientificName": "Chamaecyparis pisifera 'Squarrosa'",
+    "en": "Sawara cypress 'Squarrosa'"
+  },
+  "chamaecyparis sp": {
+    "scientificName": "Chamaecyparis sp.",
+    "en": "False cypress (unknown species or cultivar)"
+  },
+  "chionanthus retusus": {
+    "scientificName": "Chionanthus retusus",
+    "en": "Chinese fringe tree"
+  },
+  "citrus trifoliata syn poncirus trifoliata": {
+    "scientificName": "Citrus trifoliata (syn. Poncirus trifoliata)",
+    "en": "Japanese bitter orange (syn. Poncirus trifoliata)"
+  },
+  "cladrastis delavayi": {
+    "scientificName": "Cladrastis delavayi",
+    "en": "Name under investigation"
+  },
+  "cladrastis kentukea": {
+    "scientificName": "Cladrastis kentukea",
+    "en": "Kentucky yellowwood"
+  },
+  "cornus alternifolia": {
+    "scientificName": "Cornus alternifolia",
+    "en": "Pagoda dogwood"
+  },
+  "cornus controversa": {
+    "scientificName": "Cornus controversa",
+    "en": "Wedding cake tree"
+  },
+  "cornus eddie s white wonder": {
+    "scientificName": "Cornus 'Eddie's White Wonder'",
+    "en": "Dogwood 'Eddie's White Wonder'"
+  },
+  "cornus florida": {
+    "scientificName": "Cornus florida",
+    "en": "Flowering dogwood"
+  },
+  "cornus kousa": {
+    "scientificName": "Cornus kousa",
+    "en": "Kousa dogwood"
+  },
+  "cornus kousa milky way": {
+    "scientificName": "Cornus kousa 'Milky Way'",
+    "en": "Kousa dogwood 'Milky Way'"
+  },
+  "cornus kousa var chinensis": {
+    "scientificName": "Cornus kousa var. chinensis",
+    "en": "Kousa dogwood var. chinensis"
+  },
+  "cornus mas": {
+    "scientificName": "Cornus mas",
+    "en": "Cornelian cherry"
+  },
+  "cornus mas golden glory": {
+    "scientificName": "Cornus mas 'Golden Glory'",
+    "en": "Cornelian cherry 'Golden Glory'"
+  },
+  "cornus mas jolico": {
+    "scientificName": "Cornus mas 'Jolico'",
+    "en": "Cornelian cherry 'Jolico'"
+  },
+  "cornus mas macrocarpa": {
+    "scientificName": "Cornus mas 'Macrocarpa'",
+    "en": "Cornelian cherry 'Macrocarpa'"
+  },
+  "cornus officinalis": {
+    "scientificName": "Cornus officinalis",
+    "en": "Japanese cornel"
+  },
+  "cornus officinalis kintoki": {
+    "scientificName": "Cornus officinalis 'Kintoki'",
+    "en": "Japanese cornel 'Kintoki'"
+  },
+  "cornus officinalis robin s pride": {
+    "scientificName": "Cornus officinalis 'Robin's Pride'",
+    "en": "Japanese cornel 'Robin's Pride'"
+  },
+  "cornus sp": {
+    "scientificName": "Cornus sp.",
+    "en": "Dogwood (unknown species or cultivar)"
+  },
+  "cornus x elwinortonii venus": {
+    "scientificName": "Cornus x elwinortonii 'Venus'",
+    "en": "Hybrid dogwood 'Venus'"
+  },
+  "corylus avellana": {
+    "scientificName": "Corylus avellana",
+    "en": "Common hazel"
+  },
+  "corylus avellana aurea": {
+    "scientificName": "Corylus avellana 'Aurea'",
+    "en": "Common hazel 'Aurea'"
+  },
+  "corylus avellana fk garpenberg": {
+    "scientificName": "Corylus avellana fk Garpenberg",
+    "en": "Name under investigation"
+  },
+  "corylus avellana fk oglunda e": {
+    "scientificName": "Corylus avellana fk ÖGLUNDA E",
+    "en": "Common hazel fk ÖGLUNDA E"
+  },
+  "corylus colurna": {
+    "scientificName": "Corylus colurna",
+    "en": "Turkish hazel"
+  },
+  "corylus colurna granat": {
+    "scientificName": "Corylus colurna 'Granat'",
+    "en": "Turkish hazel 'Granat'"
+  },
+  "corylus hasselnot-gruppen cosford": {
+    "scientificName": "Corylus (Hasselnöt-Gruppen) 'Cosford'",
+    "en": "Hazel (Hasselnöt Group) 'Cosford'"
+  },
+  "corylus hasselnot-gruppen jattenot fran halle halle sche riesennuss": {
+    "scientificName": "Corylus (Hasselnöt-Gruppen) JÄTTENÖT FRÅN HALLE ('Halle'sche Riesennuss')",
+    "en": "Hazel (Hasselnöt Group) JÄTTENÖT FRÅN HALLE ('Halle'sche Riesennuss')"
+  },
+  "corylus maxima": {
+    "scientificName": "Corylus maxima",
+    "en": "Filbert"
+  },
+  "corylus maxima purpurea": {
+    "scientificName": "Corylus maxima 'Purpurea'",
+    "en": "Filbert 'Purpurea'"
+  },
+  "corylus sp": {
+    "scientificName": "Corylus sp.",
+    "en": "Hazel (unknown species or cultivar)"
+  },
+  "cotinus coggygria": {
+    "scientificName": "Cotinus coggygria",
+    "en": "Smoke tree"
+  },
+  "cotinus coggygria rubrifolius-gruppen royal purple": {
+    "scientificName": "Cotinus coggygria (Rubrifolius-Gruppen) 'Royal Purple'",
+    "en": "Smoke tree (Rubrifolius Group) 'Royal Purple'"
+  },
+  "cotinus coggygria smokey joe lisjo": {
+    "scientificName": "Cotinus coggygria SMOKEY JOE ('Lisjo')",
+    "en": "Smoke tree SMOKEY JOE ('Lisjo')"
+  },
+  "cotinus coggygria young lady": {
+    "scientificName": "Cotinus coggygria 'Young Lady'",
+    "en": "Smoke tree 'Young Lady'"
+  },
+  "cotinus grace": {
+    "scientificName": "Cotinus 'Grace'",
+    "en": "Smoke tree 'Grace'"
+  },
+  "cotinus obovatus": {
+    "scientificName": "Cotinus obovatus",
+    "en": "American smoke tree"
+  },
+  "cotoneaster salicifolius var floccosus": {
+    "scientificName": "Cotoneaster salicifolius var. floccosus",
+    "en": "Willow-leaved cotoneaster var. floccosus"
+  },
+  "crataegus coccinea": {
+    "scientificName": "Crataegus coccinea",
+    "en": "Scarlet hawthorn"
+  },
+  "crataegus crus-galli": {
+    "scientificName": "Crataegus crus-galli",
+    "en": "Cockspur thorn"
+  },
+  "crataegus flabellata var grayana": {
+    "scientificName": "Crataegus flabellata var. grayana",
+    "en": "Fanleaf hawthorn var. grayana"
+  },
+  "crataegus intricata": {
+    "scientificName": "Crataegus intricata",
+    "en": "Copenhagen hawthorn"
+  },
+  "crataegus laevigata": {
+    "scientificName": "Crataegus laevigata",
+    "en": "Midland hawthorn"
+  },
+  "crataegus mexicana stipulacea": {
+    "scientificName": "Crataegus mexicana 'Stipulacea'",
+    "en": "Mexican hawthorn 'Stipulacea'"
+  },
+  "crataegus monogyna": {
+    "scientificName": "Crataegus monogyna",
+    "en": "Common hawthorn"
+  },
+  "crataegus monogyna f fastigiata": {
+    "scientificName": "Crataegus monogyna f. fastigiata",
+    "en": "Common hawthorn f. fastigiata"
+  },
+  "crataegus monogyna stricta": {
+    "scientificName": "Crataegus monogyna 'Stricta'",
+    "en": "Common hawthorn 'Stricta'"
+  },
+  "crataegus orientalis": {
+    "scientificName": "Crataegus orientalis",
+    "en": "Oriental hawthorn"
+  },
+  "crataegus orientalis strapats e": {
+    "scientificName": "Crataegus orientalis 'Strapats' E",
+    "en": "Oriental hawthorn 'Strapats' E"
+  },
+  "crataegus punctata aurea": {
+    "scientificName": "Crataegus punctata 'Aurea'",
+    "en": "Dotted hawthorn 'Aurea'"
+  },
+  "crataegus punctata ohio pioneer": {
+    "scientificName": "Crataegus punctata 'Ohio Pioneer'",
+    "en": "Dotted hawthorn 'Ohio Pioneer'"
+  },
+  "crataegus rhipidophylla": {
+    "scientificName": "Crataegus rhipidophylla",
+    "en": "Large-sepalled hawthorn"
+  },
+  "crataegus sp": {
+    "scientificName": "Crataegus sp.",
+    "en": "Hawthorn (unknown species or cultivar)"
+  },
+  "crataegus stipulacea": {
+    "scientificName": "Crataegus stipulacea",
+    "en": "Mexican hawthorn"
+  },
+  "crataegus succulenta jubilee": {
+    "scientificName": "Crataegus succulenta 'Jubilee'",
+    "en": "Fleshy hawthorn 'Jubilee'"
+  },
+  "crataegus x lavallei": {
+    "scientificName": "Crataegus x lavallei",
+    "en": "Lavalle hawthorn"
+  },
+  "crataegus x lavallei carrierei": {
+    "scientificName": "Crataegus x lavallei 'Carrierei'",
+    "en": "Lavalle hawthorn 'Carrierei'"
+  },
+  "crataegus x media paul s scarlet": {
+    "scientificName": "Crataegus x media 'Paul's Scarlet'",
+    "en": "Hybrid hawthorn 'Paul's Scarlet'"
+  },
+  "crataegus x media punicea": {
+    "scientificName": "Crataegus x media 'Punicea'",
+    "en": "Hybrid hawthorn 'Punicea'"
+  },
+  "crataegus x mordenensis toba": {
+    "scientificName": "Crataegus x mordenensis 'Toba'",
+    "en": "Morden hawthorn 'Toba'"
+  },
+  "crataegus x persimilis splendens": {
+    "scientificName": "Crataegus x persimilis 'Splendens'",
+    "en": "Broad-leaved cockspur thorn 'Splendens'"
+  },
+  "cryptomeria japonica": {
+    "scientificName": "Cryptomeria japonica",
+    "en": "Japanese cedar"
+  },
+  "cupressocyparis": {
+    "scientificName": "Cupressocyparis",
+    "en": "Name under investigation"
+  },
+  "cupressus arizonica glauca": {
+    "scientificName": "Cupressus arizonica 'Glauca'",
+    "en": "Arizona cypress 'Glauca'"
+  },
+  "cupressus arizonica glauca fastigiata": {
+    "scientificName": "Cupressus arizonica 'Glauca Fastigiata'",
+    "en": "Arizona cypress 'Glauca Fastigiata'"
+  },
+  "cydonia oblonga": {
+    "scientificName": "Cydonia oblonga",
+    "en": "Quince"
+  },
+  "cydonia oblonga leskovacka": {
+    "scientificName": "Cydonia oblonga 'Leskovacka'",
+    "en": "Quince ’Leskovacka'"
+  },
+  "cydonia oblonga portugal": {
+    "scientificName": "Cydonia oblonga 'Portugal'",
+    "en": "Quince 'Portugal'"
+  },
+  "cydonia oblonga rea s mammouth": {
+    "scientificName": "Cydonia oblonga 'Rea's Mammouth'",
+    "en": "Quince 'Rea's Mammouth'"
+  },
+  "cydonia oblonga vranja": {
+    "scientificName": "Cydonia oblonga 'Vranja'",
+    "en": "Quince 'Vranja'"
+  },
+  "davidia involucrata": {
+    "scientificName": "Davidia involucrata",
+    "en": "Handkerchief tree"
+  },
+  "decaisnea fargesii": {
+    "scientificName": "Decaisnea fargesii",
+    "en": "Blue sausage fruit"
+  },
+  "diospyros kaki": {
+    "scientificName": "Diospyros kaki",
+    "en": "Japanese persimmon"
+  },
+  "diospyros virginiana": {
+    "scientificName": "Diospyros virginiana",
+    "en": "American persimmon"
+  },
+  "elaeagnus angustifolia": {
+    "scientificName": "Elaeagnus angustifolia",
+    "en": "Russian olive"
+  },
+  "elaeagnus multiflora": {
+    "scientificName": "Elaeagnus multiflora",
+    "en": "Cherry silverberry"
+  },
+  "elaeagnus x ebbingei": {
+    "scientificName": "Elaeagnus x ebbingei",
+    "en": "Ebbinge's silverberry"
+  },
+  "eounymus europaeus evert e": {
+    "scientificName": "Euonymus europaeus 'Evert' E",
+    "en": "Name under investigation"
+  },
+  "eucommia ulmoides": {
+    "scientificName": "Eucommia ulmoides",
+    "en": "Hardy rubber tree"
+  },
+  "eucommia ulmoides emerald pointe empozam": {
+    "scientificName": "Eucommia ulmoides EMERALD POINTE ('Empozam')",
+    "en": "Hardy rubber tree EMERALD POINTE ('Empozam')"
+  },
+  "euonymus alatus": {
+    "scientificName": "Euonymus alatus",
+    "en": "Winged spindle"
+  },
+  "euonymus europaeus": {
+    "scientificName": "Euonymus europaeus",
+    "en": "Spindle"
+  },
+  "euonymus europaeus fk ultuna e": {
+    "scientificName": "Euonymus europaeus fk ULTUNA E",
+    "en": "Spindle fk ULTUNA E"
+  },
+  "euonymus hamiltonianus indian summer": {
+    "scientificName": "Euonymus hamiltonianus 'Indian summer'",
+    "en": "Hamilton's spindle 'Indian summer'"
+  },
+  "fagus engleriana": {
+    "scientificName": "Fagus engleriana",
+    "en": "Chinese beech"
+  },
+  "fagus grandifolia": {
+    "scientificName": "Fagus grandifolia",
+    "en": "American beech"
+  },
+  "fagus orientalis": {
+    "scientificName": "Fagus orientalis",
+    "en": "Oriental beech"
+  },
+  "fagus orientalis fk beijers park": {
+    "scientificName": "Fagus orientalis fk BEIJERS PARK",
+    "en": "Oriental beech fk BEIJERS PARK"
+  },
+  "fagus sp": {
+    "scientificName": "Fagus sp.",
+    "en": "Beech (unknown species or cultivar)"
+  },
+  "fagus sylvatica": {
+    "scientificName": "Fagus sylvatica",
+    "en": "Beech"
+  },
+  "fagus sylvatica black swan": {
+    "scientificName": "Fagus sylvatica 'Black Swan'",
+    "en": "Beech 'Black Swan'"
+  },
+  "fagus sylvatica dawyck": {
+    "scientificName": "Fagus sylvatica 'Dawyck'",
+    "en": "Beech 'Dawyck'"
+  },
+  "fagus sylvatica f tortuosa": {
+    "scientificName": "Fagus sylvatica f. tortuosa",
+    "en": "Beech f. tortuosa"
+  },
+  "fagus sylvatica fk gottasa e": {
+    "scientificName": "Fagus sylvatica fk GOTTÅSA E",
+    "en": "Beech fk GOTTÅSA E"
+  },
+  "fagus sylvatica fk hallandsad/pendula": {
+    "scientificName": "Fagus sylvatica FK Hallandsåd/Pendula",
+    "en": "Name under investigation"
+  },
+  "fagus sylvatica fk skaralid": {
+    "scientificName": "Fagus sylvatica fk SKÄRALID",
+    "en": "Beech fk SKÄRALID"
+  },
+  "fagus sylvatica flikbladiga gruppen aspleniifolia": {
+    "scientificName": "Fagus sylvatica (Flikbladiga Gruppen) 'Aspleniifolia'",
+    "en": "Beech (Flikbladiga Group) 'Aspleniifolia'"
+  },
+  "fagus sylvatica flikbladiga gruppen laciniata": {
+    "scientificName": "Fagus sylvatica (Flikbladiga Gruppen) 'Laciniata'",
+    "en": "Beech (Flikbladiga Group) 'Laciniata'"
+  },
+  "fagus sylvatica pendula": {
+    "scientificName": "Fagus sylvatica 'Pendula'",
+    "en": "Beech 'Pendula'"
+  },
+  "fagus sylvatica purpurbladiga gruppen atropunicea": {
+    "scientificName": "Fagus sylvatica (Purpurbladiga Gruppen) 'Atropunicea'",
+    "en": "Beech (Purpurbladiga Group) 'Atropunicea'"
+  },
+  "fagus sylvatica purpurbladiga gruppen purpurea": {
+    "scientificName": "Fagus sylvatica (Purpurbladiga Gruppen) 'Purpurea'",
+    "en": "Beech (Purpurbladiga Group) 'Purpurea'"
+  },
+  "fagus sylvatica purpurbladiga gruppen swat magret": {
+    "scientificName": "Fagus sylvatica (Purpurbladiga Gruppen) 'Swat Magret'",
+    "en": "Beech (Purpurbladiga Group) 'Swat Magret'"
+  },
+  "fagus sylvatica purpurea latifolia": {
+    "scientificName": "Fagus sylvatica 'Purpurea Latifolia'",
+    "en": "Beech 'Purpurea Latifolia'"
+  },
+  "fagus sylvatica purpurea pendula": {
+    "scientificName": "Fagus sylvatica 'Purpurea Pendula'",
+    "en": "Beech 'Purpurea Pendula'"
+  },
+  "ficus carica": {
+    "scientificName": "Ficus carica",
+    "en": "Common fig"
+  },
+  "ficus carica adriafikon-gruppen precoce de dalmatie": {
+    "scientificName": "Ficus carica (Adriafikon-Gruppen) 'Précoce de Dalmatie'",
+    "en": "Common fig (Adriafikon Group) 'Précoce de Dalmatie'"
+  },
+  "ficus carica adriafikon-gruppen rosnaes": {
+    "scientificName": "Ficus carica (Adriafikon-Gruppen) 'Rösnaes'",
+    "en": "Common fig (Adriafikon Group) 'Rösnaes'"
+  },
+  "ficus carica adriafikon-gruppen samsoe": {
+    "scientificName": "Ficus carica (Adriafikon-Gruppen) 'Samsoe'",
+    "en": "Common fig (Adriafikon Group) 'Samsoe'"
+  },
+  "ficus carica fioroma": {
+    "scientificName": "Ficus carica 'Fioroma'",
+    "en": "Common fig 'Fioroma'"
+  },
+  "ficus carica king": {
+    "scientificName": "Ficus carica 'King'",
+    "en": "Common fig 'King'"
+  },
+  "ficus carica turca": {
+    "scientificName": "Ficus carica 'Turca'",
+    "en": "Common fig 'Turca'"
+  },
+  "franklinia alatamaha": {
+    "scientificName": "Franklinia alatamaha",
+    "en": "Franklin tree"
+  },
+  "fraxinus americana": {
+    "scientificName": "Fraxinus americana",
+    "en": "White ash"
+  },
+  "fraxinus americana autumn applause": {
+    "scientificName": "Fraxinus americana 'Autumn Applause'",
+    "en": "White ash 'Autumn Applause'"
+  },
+  "fraxinus americana autumn purple": {
+    "scientificName": "Fraxinus americana 'Autumn Purple'",
+    "en": "White ash 'Autumn Purple'"
+  },
+  "fraxinus americana skyline": {
+    "scientificName": "Fraxinus americana 'Skyline'",
+    "en": "White ash 'Skyline'"
+  },
+  "fraxinus angustifolia raywood": {
+    "scientificName": "Fraxinus angustifolia 'Raywood'",
+    "en": "Narrow-leaved ash 'Raywood'"
+  },
+  "fraxinus excelsior": {
+    "scientificName": "Fraxinus excelsior",
+    "en": "Ash"
+  },
+  "fraxinus excelsior aurea": {
+    "scientificName": "Fraxinus excelsior 'Aurea'",
+    "en": "Ash 'Aurea'"
+  },
+  "fraxinus excelsior fk uppsala e": {
+    "scientificName": "Fraxinus excelsior fk UPPSALA E",
+    "en": "Ash fk UPPSALA E"
+  },
+  "fraxinus excelsior pendula": {
+    "scientificName": "Fraxinus excelsior 'Pendula'",
+    "en": "Ash 'Pendula'"
+  },
+  "fraxinus excelsior westhof s glorie": {
+    "scientificName": "Fraxinus excelsior 'Westhof's Glorie'",
+    "en": "Ash 'Westhof´s Glorie'"
+  },
+  "fraxinus mandshurica mancana": {
+    "scientificName": "Fraxinus mandshurica 'Mancana'",
+    "en": "Manchurian ash ’Mancana’"
+  },
+  "fraxinus ornus": {
+    "scientificName": "Fraxinus ornus",
+    "en": "Manna ash"
+  },
+  "fraxinus ornus arie peters": {
+    "scientificName": "Fraxinus ornus 'Arie Peters'",
+    "en": "Manna ash 'Arie Peters'"
+  },
+  "fraxinus ornus louisa lady": {
+    "scientificName": "Fraxinus ornus 'Louisa Lady'",
+    "en": "Manna ash 'Louisa Lady'"
+  },
+  "fraxinus pennsylvanica cimmaron cimmzam": {
+    "scientificName": "Fraxinus pennsylvanica CIMMARON ('Cimmzam')",
+    "en": "Green ash CIMMARON ('Cimmzam')"
+  },
+  "fraxinus pennsylvanica patmore": {
+    "scientificName": "Fraxinus pennsylvanica 'Patmore'",
+    "en": "Green ash 'Patmore'"
+  },
+  "fraxinus pennsylvanica summit": {
+    "scientificName": "Fraxinus pennsylvanica 'Summit'",
+    "en": "Green ash 'Summit'"
+  },
+  "fraxinus pennsylvanica zundert": {
+    "scientificName": "Fraxinus pennsylvanica 'Zundert'",
+    "en": "Green ash 'Zundert'"
+  },
+  "fraxinus sp": {
+    "scientificName": "Fraxinus sp.",
+    "en": "Ash (unknown species or cultivar)"
+  },
+  "fraxinus velutina": {
+    "scientificName": "Fraxinus velutina",
+    "en": "Velvet ash"
+  },
+  "gingko biloba fastigiata": {
+    "scientificName": "Gingko biloba 'Fastigiata'",
+    "en": "Ginkgo 'Fastigiata'"
+  },
+  "ginkgo biloba": {
+    "scientificName": "Ginkgo biloba",
+    "en": "Ginkgo"
+  },
+  "ginkgo biloba autumn gold": {
+    "scientificName": "Ginkgo biloba 'Autumn Gold'",
+    "en": "Ginkgo 'Autumn Gold'"
+  },
+  "ginkgo biloba blagon": {
+    "scientificName": "Ginkgo biloba 'Blagon'",
+    "en": "Ginkgo 'Blagon'"
+  },
+  "ginkgo biloba eiffel": {
+    "scientificName": "Ginkgo biloba 'Eiffel'",
+    "en": "Ginkgo 'Eiffel'"
+  },
+  "ginkgo biloba magyar": {
+    "scientificName": "Ginkgo biloba 'Magyar'",
+    "en": "Ginkgo 'Magyar'"
+  },
+  "ginkgo biloba princeton sentry": {
+    "scientificName": "Ginkgo biloba 'Princeton Sentry'",
+    "en": "Ginkgo 'Princeton Sentry'"
+  },
+  "ginkgo biloba tremonia": {
+    "scientificName": "Ginkgo biloba 'Tremonia'",
+    "en": "Ginkgo 'Tremonia'"
+  },
+  "gleditsia caspica": {
+    "scientificName": "Gleditsia caspica",
+    "en": "Caspian locust"
+  },
+  "gleditsia sp": {
+    "scientificName": "Gleditsia sp.",
+    "en": "Honey locust (unknown species or cultivar)"
+  },
+  "gleditsia triacanthos": {
+    "scientificName": "Gleditsia triacanthos",
+    "en": "Honey locust"
+  },
+  "gleditsia triacanthos elegantissima": {
+    "scientificName": "Gleditsia triacanthos 'Elegantissima'",
+    "en": "Honey locust 'Elegantissima'"
+  },
+  "gleditsia triacanthos green glory": {
+    "scientificName": "Gleditsia triacanthos 'Green Glory'",
+    "en": "Honey locust 'Green Glory'"
+  },
+  "gleditsia triacanthos halka christie": {
+    "scientificName": "Gleditsia triacanthos HALKA ('Christie')",
+    "en": "Honey locust HALKA ('Christie')"
+  },
+  "gleditsia triacanthos imperial": {
+    "scientificName": "Gleditsia triacanthos 'Imperial'",
+    "en": "Honey locust 'Imperial'"
+  },
+  "gleditsia triacanthos inermis": {
+    "scientificName": "Gleditsia triacanthos 'Inermis'",
+    "en": "Honey locust 'Inermis'"
+  },
+  "gleditsia triacanthos moraine": {
+    "scientificName": "Gleditsia triacanthos 'Moraine'",
+    "en": "Honey locust 'Moraine'"
+  },
+  "gleditsia triacanthos rubylace": {
+    "scientificName": "Gleditsia triacanthos 'Rubylace'",
+    "en": "Honey locust 'Rubylace'"
+  },
+  "gleditsia triacanthos shademaster": {
+    "scientificName": "Gleditsia triacanthos 'Shademaster'",
+    "en": "Honey locust 'Shademaster'"
+  },
+  "gleditsia triacanthos skyline": {
+    "scientificName": "Gleditsia triacanthos 'Skyline'",
+    "en": "Honey locust 'Skyline'"
+  },
+  "gleditsia triacanthos spectrum speczam": {
+    "scientificName": "Gleditsia triacanthos SPECTRUM ('Speczam')",
+    "en": "Honey locust SPECTRUM ('Speczam')"
+  },
+  "gleditsia triacanthos street keeper draves": {
+    "scientificName": "Gleditsia triacanthos STREET KEEPER ('Draves')",
+    "en": "Honey locust STREET KEEPER ('Draves')"
+  },
+  "gleditsia triacanthos sunburst": {
+    "scientificName": "Gleditsia triacanthos 'Sunburst'",
+    "en": "Honey locust 'Sunburst'"
+  },
+  "gymnocladus dioicus": {
+    "scientificName": "Gymnocladus dioicus",
+    "en": "Kentucky coffeetree"
+  },
+  "halesia carolina monticola-gruppen syn h monticola": {
+    "scientificName": "Halesia carolina Monticola-Gruppen (syn. H. monticola)",
+    "en": "Carolina silverbell Monticola Group (syn. H. monticola)"
+  },
+  "hamamelis x intermedia arnold promise": {
+    "scientificName": "Hamamelis x intermedia 'Arnold Promise'",
+    "en": "Hybrid witch hazel 'Arnold Promise'"
+  },
+  "heptacodium miconioides": {
+    "scientificName": "Heptacodium miconioides",
+    "en": "Seven-son flower"
+  },
+  "heptacodium miconioides tianshan minhep": {
+    "scientificName": "Heptacodium miconioides TIANSHAN ('Minhep')",
+    "en": "Seven-son flower TIANSHAN ('Minhep')"
+  },
+  "hippophae salicifolia robert": {
+    "scientificName": "Hippophae salicifolia 'Robert'",
+    "en": "Willow-leaved sea buckthorn 'Robert'"
+  },
+  "idesia polycarpa": {
+    "scientificName": "Idesia polycarpa",
+    "en": "Idesia"
+  },
+  "ilex aquifolium": {
+    "scientificName": "Ilex aquifolium",
+    "en": "Common holly"
+  },
+  "ilex dragon lady meschick": {
+    "scientificName": "Ilex DRAGON LADY ('Meschick')",
+    "en": "Holly DRAGON LADY ('Meschick')"
+  },
+  "ilex nellie r stevens": {
+    "scientificName": "Ilex 'Nellie R. Stevens'",
+    "en": "Holly 'Nellie R. Stevens'"
+  },
+  "ilex sp": {
+    "scientificName": "Ilex sp.",
+    "en": "Holly (unknown species or cultivar)"
+  },
+  "ilex x koehneana chestnut leaf": {
+    "scientificName": "Ilex x koehneana 'Chestnut Leaf'",
+    "en": "Koehne's holly 'Chestnut Leaf'"
+  },
+  "ilex x meserveae blue prince": {
+    "scientificName": "Ilex x meserveae 'Blue Prince'",
+    "en": "Blue holly 'Blue Prince'"
+  },
+  "ilex x meserveae heckenpracht": {
+    "scientificName": "Ilex x meserveae 'Heckenpracht'",
+    "en": "Blue holly 'Heckenpracht'"
+  },
+  "juglans ailantifolia": {
+    "scientificName": "Juglans ailantifolia",
+    "en": "Japanese walnut"
+  },
+  "juglans cinerea": {
+    "scientificName": "Juglans cinerea",
+    "en": "Butternut"
+  },
+  "juglans cinerea e": {
+    "scientificName": "Juglans cinerea E",
+    "en": "Butternut E"
+  },
+  "juglans cinerea fk orebro e": {
+    "scientificName": "Juglans cinerea fk ÖREBRO E",
+    "en": "Butternut fk ÖREBRO E"
+  },
+  "juglans mandshurica": {
+    "scientificName": "Juglans mandshurica",
+    "en": "Manchurian walnut"
+  },
+  "juglans nigra": {
+    "scientificName": "Juglans nigra",
+    "en": "Black walnut"
+  },
+  "juglans regia": {
+    "scientificName": "Juglans regia",
+    "en": "Common walnut"
+  },
+  "juglans regia broadview": {
+    "scientificName": "Juglans regia 'Broadview'",
+    "en": "Common walnut 'Broadview'"
+  },
+  "juglans regia buccaneer": {
+    "scientificName": "Juglans regia 'Buccaneer'",
+    "en": "Common walnut 'Buccaneer'"
+  },
+  "juglans regia franquette": {
+    "scientificName": "Juglans regia 'Franquette'",
+    "en": "Common walnut 'Franquette'"
+  },
+  "juglans regia lara": {
+    "scientificName": "Juglans regia 'Lara'",
+    "en": "Common walnut 'Lara'"
+  },
+  "juglans regia parisienne": {
+    "scientificName": "Juglans regia 'Parisienne'",
+    "en": "Common walnut 'Parisienne'"
+  },
+  "juglans regis mars": {
+    "scientificName": "Juglans regis 'Mars'",
+    "en": "Common walnut 'Mars'"
+  },
+  "juglans sp": {
+    "scientificName": "Juglans sp.",
+    "en": "Walnut (unknown species or cultivar)"
+  },
+  "juniperus chinensis": {
+    "scientificName": "Juniperus chinensis",
+    "en": "Chinese juniper"
+  },
+  "juniperus communis f suecica": {
+    "scientificName": "Juniperus communis f. suecica",
+    "en": "Common juniper f. suecica"
+  },
+  "juniperus scopulorum blue arrow": {
+    "scientificName": "Juniperus scopulorum 'Blue Arrow'",
+    "en": "Rocky Mountain juniper 'Blue Arrow'"
+  },
+  "juniperus sp": {
+    "scientificName": "Juniperus sp.",
+    "en": "Juniper (unknown species or cultivar)"
+  },
+  "juniperus virginiana": {
+    "scientificName": "Juniperus virginiana",
+    "en": "Eastern red cedar"
+  },
+  "kalopanax septemlobus": {
+    "scientificName": "Kalopanax septemlobus",
+    "en": "Castor aralia"
+  },
+  "kalopanax septemlobus var maximowiczii": {
+    "scientificName": "Kalopanax septemlobus var. maximowiczii",
+    "en": "Castor aralia var. maximowiczii"
+  },
+  "koelreuteria bipinnata": {
+    "scientificName": "Koelreuteria bipinnata",
+    "en": "Chinese flame tree"
+  },
+  "koelreuteria paniculata": {
+    "scientificName": "Koelreuteria paniculata",
+    "en": "Golden rain tree"
+  },
+  "koelreuteria paniculata rosseels": {
+    "scientificName": "Koelreuteria paniculata 'Rosseels'",
+    "en": "Golden rain tree 'Rosseels'"
+  },
+  "koelreuteria paniculata september": {
+    "scientificName": "Koelreuteria paniculata 'September'",
+    "en": "Golden rain tree 'September'"
+  },
+  "laburnum alpinum": {
+    "scientificName": "Laburnum alpinum",
+    "en": "Scotch laburnum"
+  },
+  "laburnum anagyroides": {
+    "scientificName": "Laburnum anagyroides",
+    "en": "Common laburnum"
+  },
+  "laburnum sp": {
+    "scientificName": "Laburnum sp.",
+    "en": "Laburnum (unknown species or cultivar)"
+  },
+  "laburnum x watereri": {
+    "scientificName": "Laburnum x watereri",
+    "en": "Voss's laburnum"
+  },
+  "laburnum x watereri vossii": {
+    "scientificName": "Laburnum x watereri 'Vossii'",
+    "en": "Voss's laburnum 'Vossii'"
+  },
+  "lagerstroemia natchez": {
+    "scientificName": "Lagerstroemia 'Natchez'",
+    "en": "Crape myrtle 'Natchez'"
+  },
+  "larix decidua": {
+    "scientificName": "Larix decidua",
+    "en": "European larch"
+  },
+  "larix kaempferi": {
+    "scientificName": "Larix kaempferi",
+    "en": "Japanese larch"
+  },
+  "larix sp": {
+    "scientificName": "Larix sp.",
+    "en": "Larch (unknown species or cultivar)"
+  },
+  "larix x marschlinsii": {
+    "scientificName": "Larix x marschlinsii",
+    "en": "Dunkeld larch"
+  },
+  "ligustrum vulgare": {
+    "scientificName": "Ligustrum vulgare",
+    "en": "Wild privet"
+  },
+  "liquidambar styraciflua": {
+    "scientificName": "Liquidambar styraciflua",
+    "en": "Sweetgum"
+  },
+  "liquidambar styraciflua brosman": {
+    "scientificName": "Liquidambar styraciflua 'Brosman'",
+    "en": "Name under investigation"
+  },
+  "liquidambar styraciflua emereld sentinel clydesform": {
+    "scientificName": "Liquidambar styraciflua EMERELD SENTINEL ('Clydesform')",
+    "en": "Sweetgum EMERELD SENTINEL ('Clydesform')"
+  },
+  "liquidambar styraciflua lane roberts": {
+    "scientificName": "Liquidambar styraciflua 'Lane Roberts'",
+    "en": "Sweetgum 'Lane Roberts'"
+  },
+  "liquidambar styraciflua moraine": {
+    "scientificName": "Liquidambar styraciflua 'Moraine'",
+    "en": "Sweetgum 'Moraine'"
+  },
+  "liquidambar styraciflua slender silhouette": {
+    "scientificName": "Liquidambar styraciflua 'Slender Silhouette'",
+    "en": "Sweetgum ’Slender Silhouette’"
+  },
+  "liquidambar styraciflua stared": {
+    "scientificName": "Liquidambar styraciflua 'Stared'",
+    "en": "Sweetgum 'Stared'"
+  },
+  "liquidambar styraciflua worplesdon": {
+    "scientificName": "Liquidambar styraciflua 'Worplesdon'",
+    "en": "Sweetgum 'Worplesdon'"
+  },
+  "liriodendron tulipifera": {
+    "scientificName": "Liriodendron tulipifera",
+    "en": "Tulip tree"
+  },
+  "liriodendron tulipifera fastigiatum": {
+    "scientificName": "Liriodendron tulipifera 'Fastigiatum'",
+    "en": "Tulip tree 'Fastigiatum'"
+  },
+  "lonicera maackii": {
+    "scientificName": "Lonicera maackii",
+    "en": "Amur honeysuckle"
+  },
+  "maackia amurensis": {
+    "scientificName": "Maackia amurensis",
+    "en": "Amur maackia"
+  },
+  "maackia amurensis summertime": {
+    "scientificName": "Maackia amurensis 'Summertime'",
+    "en": "Amur maackia 'Summertime'"
+  },
+  "maclura pomifera": {
+    "scientificName": "Maclura pomifera",
+    "en": "Osage orange"
+  },
+  "magnolia acuminata": {
+    "scientificName": "Magnolia acuminata",
+    "en": "Cucumber tree"
+  },
+  "magnolia alnarp": {
+    "scientificName": "Magnolia 'Alnarp'",
+    "en": "Magnolia 'Alnarp'"
+  },
+  "magnolia biondii": {
+    "scientificName": "Magnolia biondii",
+    "en": "Biond's magnolia"
+  },
+  "magnolia black tulip jurmag1": {
+    "scientificName": "Magnolia BLACK TULIP ('Jurmag1')",
+    "en": "Magnolia BLACK TULIP ('Jurmag1')"
+  },
+  "magnolia denudata": {
+    "scientificName": "Magnolia denudata",
+    "en": "Yulan magnolia"
+  },
+  "magnolia denudata yellow river fei huang": {
+    "scientificName": "Magnolia denudata YELLOW RIVER ('Fei Huang')",
+    "en": "Yulan magnolia YELLOW RIVER ('Fei Huang')"
+  },
+  "magnolia elizabeth": {
+    "scientificName": "Magnolia 'Elizabeth'",
+    "en": "Magnolia 'Elizabeth'"
+  },
+  "magnolia grandiflora alta tmgh": {
+    "scientificName": "Magnolia grandiflora ALTA ('Tmgh')",
+    "en": "Southern magnolia ALTA ('Tmgh')"
+  },
+  "magnolia grandiflora gallisonniere": {
+    "scientificName": "Magnolia grandiflora 'Gallisonnière'",
+    "en": "Southern magnolia 'Gallisonnière'"
+  },
+  "magnolia kobus": {
+    "scientificName": "Magnolia kobus",
+    "en": "Kobushi magnolia"
+  },
+  "magnolia liliiflora-gruppen galaxy": {
+    "scientificName": "Magnolia (Liliiflora-Gruppen) 'Galaxy'",
+    "en": "Magnolia (Liliiflora Group) 'Galaxy'"
+  },
+  "magnolia liliiflora-gruppen susan": {
+    "scientificName": "Magnolia (Liliiflora-Gruppen) 'Susan'",
+    "en": "Magnolia (Liliiflora Group) 'Susan'"
+  },
+  "magnolia macrophylla": {
+    "scientificName": "Magnolia macrophylla",
+    "en": "Bigleaf magnolia"
+  },
+  "magnolia obovata": {
+    "scientificName": "Magnolia obovata",
+    "en": "Japanese bigleaf magnolia"
+  },
+  "magnolia sieboldii": {
+    "scientificName": "Magnolia sieboldii",
+    "en": "Siebold's magnolia"
+  },
+  "magnolia sp": {
+    "scientificName": "Magnolia sp.",
+    "en": "Magnolia (unknown species or cultivar)"
+  },
+  "magnolia stellata": {
+    "scientificName": "Magnolia stellata",
+    "en": "Star magnolia"
+  },
+  "magnolia tripetala": {
+    "scientificName": "Magnolia tripetala",
+    "en": "Umbrella magnolia"
+  },
+  "magnolia wada s memory": {
+    "scientificName": "Magnolia 'Wada's Memory'",
+    "en": "Magnolia 'Wada's Memory'"
+  },
+  "magnolia x loebneri leonard messel": {
+    "scientificName": "Magnolia x loebneri 'Leonard Messel'",
+    "en": "Loebner's magnolia 'Leonard Messel'"
+  },
+  "magnolia x loebneri merrill": {
+    "scientificName": "Magnolia x loebneri 'Merrill'",
+    "en": "Loebner's magnolia 'Merrill'"
+  },
+  "magnolia x soulangeana": {
+    "scientificName": "Magnolia x soulangeana",
+    "en": "Saucer magnolia"
+  },
+  "magnolia x soulangeana alba superba": {
+    "scientificName": "Magnolia x soulangeana 'Alba Superba'",
+    "en": "Saucer magnolia 'Alba Superba'"
+  },
+  "magnolia x soulangeana alexandrina": {
+    "scientificName": "Magnolia x soulangeana 'Alexandrina'",
+    "en": "Saucer magnolia 'Alexandrina'"
+  },
+  "magnolia x soulangeana lennei alba": {
+    "scientificName": "Magnolia x soulangeana 'Lennei Alba'",
+    "en": "Saucer magnolia 'Lennei Alba'"
+  },
+  "magnolia yellow lantern": {
+    "scientificName": "Magnolia 'Yellow Lantern'",
+    "en": "Magnolia 'Yellow Lantern'"
+  },
+  "malus baccata": {
+    "scientificName": "Malus baccata",
+    "en": "Siberian crabapple"
+  },
+  "malus baccata columnaris": {
+    "scientificName": "Malus baccata 'Columnaris'",
+    "en": "Siberian crabapple 'Columnaris'"
+  },
+  "malus baccata purpurea pendula": {
+    "scientificName": "Malus baccata 'Purpurea Pendula'",
+    "en": "Siberian crabapple 'Purpurea Pendula'"
+  },
+  "malus baccata street parade": {
+    "scientificName": "Malus baccata 'Street Parade'",
+    "en": "Siberian crabapple 'Street Parade'"
+  },
+  "malus butterball": {
+    "scientificName": "Malus 'Butterball'",
+    "en": "Crabapple 'Butterball'"
+  },
+  "malus coronaria charlottae": {
+    "scientificName": "Malus coronaria 'Charlottae'",
+    "en": "Sweet crabapple 'Charlottae'"
+  },
+  "malus crittenden": {
+    "scientificName": "Malus 'Crittenden'",
+    "en": "Crabapple 'Crittenden'"
+  },
+  "malus domestica": {
+    "scientificName": "Malus domestica",
+    "en": "Apple"
+  },
+  "malus domestica agnes slubgd1377": {
+    "scientificName": "Malus domestica AGNES ('SLUBGD1377')",
+    "en": "Apple AGNES (’SLUBGD1377')"
+  },
+  "malus domestica agnes slubgd1377 e": {
+    "scientificName": "Malus domestica AGNES ('SLUBGD1377') E",
+    "en": "Apple AGNES (’SLUBGD1377') E"
+  },
+  "malus domestica akero": {
+    "scientificName": "Malus domestica 'Åkerö'",
+    "en": "Apple 'Åkerö'"
+  },
+  "malus domestica amorosa": {
+    "scientificName": "Malus domestica 'Amorosa'",
+    "en": "Apple 'Amorosa'"
+  },
+  "malus domestica amorosa e": {
+    "scientificName": "Malus domestica 'Amorosa' E",
+    "en": "Apple 'Amorosa' E"
+  },
+  "malus domestica aroma": {
+    "scientificName": "Malus domestica 'Aroma'",
+    "en": "Apple 'Aroma'"
+  },
+  "malus domestica aroma e": {
+    "scientificName": "Malus domestica 'Aroma' E",
+    "en": "Apple 'Aroma' E"
+  },
+  "malus domestica belle de boskoop e": {
+    "scientificName": "Malus domestica 'Belle de Boskoop' E",
+    "en": "Apple 'Belle de Boskoop' E"
+  },
+  "malus domestica bolero tuscan": {
+    "scientificName": "Malus domestica BOLERO 'Tuscan'",
+    "en": "Apple BOLERO 'Tuscan'"
+  },
+  "malus domestica cox s orange pippin": {
+    "scientificName": "Malus domestica 'Cox's Orange Pippin'",
+    "en": "Apple 'Cox's Orange Pippin'"
+  },
+  "malus domestica discovery": {
+    "scientificName": "Malus domestica 'Discovery'",
+    "en": "Apple 'Discovery'"
+  },
+  "malus domestica discovery e": {
+    "scientificName": "Malus domestica 'Discovery' E",
+    "en": "Apple 'Discovery' E"
+  },
+  "malus domestica filippa": {
+    "scientificName": "Malus domestica 'Filippa'",
+    "en": "Apple 'Filippa'"
+  },
+  "malus domestica filippa e": {
+    "scientificName": "Malus domestica 'Filippa' E",
+    "en": "Apple 'Filippa' E"
+  },
+  "malus domestica folke slubgd1016 e": {
+    "scientificName": "Malus domestica FOLKE ('SLUBGD1016') E",
+    "en": "Apple FOLKE ('SLUBGD1016') E"
+  },
+  "malus domestica fredrik e": {
+    "scientificName": "Malus domestica 'Fredrik' E",
+    "en": "Apple 'Fredrik' E"
+  },
+  "malus domestica gravensteiner": {
+    "scientificName": "Malus domestica 'Gravensteiner'",
+    "en": "Apple 'Gravensteiner'"
+  },
+  "malus domestica gravensteiner e": {
+    "scientificName": "Malus domestica 'Gravensteiner' E",
+    "en": "Apple 'Gravensteiner' E"
+  },
+  "malus domestica gyllenkroks astrakan": {
+    "scientificName": "Malus domestica 'Gyllenkroks Astrakan'",
+    "en": "Apple 'Gyllenkroks Astrakan'"
+  },
+  "malus domestica gyllenkroks astrakan e": {
+    "scientificName": "Malus domestica 'Gyllenkroks Astrakan' E",
+    "en": "Apple 'Gyllenkroks Astrakan' E"
+  },
+  "malus domestica ingrid marie": {
+    "scientificName": "Malus domestica 'Ingrid Marie'",
+    "en": "Apple 'Ingrid Marie'"
+  },
+  "malus domestica ingrid marie e": {
+    "scientificName": "Malus domestica 'Ingrid Marie' E",
+    "en": "Apple 'Ingrid Marie' E"
+  },
+  "malus domestica james grieve e": {
+    "scientificName": "Malus domestica 'James Grieve' E",
+    "en": "Apple 'James Grieve' E"
+  },
+  "malus domestica kaniker": {
+    "scientificName": "Malus domestica 'Kaniker'",
+    "en": "Apple 'Kaniker'"
+  },
+  "malus domestica katja": {
+    "scientificName": "Malus domestica 'Katja'",
+    "en": "Apple 'Katja'"
+  },
+  "malus domestica katja e": {
+    "scientificName": "Malus domestica 'Katja' E",
+    "en": "Apple 'Katja' E"
+  },
+  "malus domestica lockarp": {
+    "scientificName": "Malus domestica 'Lockarp'",
+    "en": "Apple 'Lockarp'"
+  },
+  "malus domestica lovisa slubgd1160 e": {
+    "scientificName": "Malus domestica LOVISA ('SLUBGD1160') E",
+    "en": "Apple LOVISA ('SLUBGD1160') E"
+  },
+  "malus domestica mio": {
+    "scientificName": "Malus domestica 'Mio'",
+    "en": "Apple 'Mio'"
+  },
+  "malus domestica mio e": {
+    "scientificName": "Malus domestica 'Mio' E",
+    "en": "Apple 'Mio' E"
+  },
+  "malus domestica oranie": {
+    "scientificName": "Malus domestica 'Oranie'",
+    "en": "Apple 'Oranie'"
+  },
+  "malus domestica ringstad": {
+    "scientificName": "Malus domestica 'Ringstad'",
+    "en": "Apple 'Ringstad'"
+  },
+  "malus domestica rodluvan": {
+    "scientificName": "Malus domestica 'Rödluvan'",
+    "en": "Apple 'Rödluvan'"
+  },
+  "malus domestica rossvik": {
+    "scientificName": "Malus domestica 'Rossvik'",
+    "en": "Apple 'Rossvik'"
+  },
+  "malus domestica rubinola": {
+    "scientificName": "Malus domestica 'Rubinola'",
+    "en": "Apple 'Rubinola'"
+  },
+  "malus domestica savstaholm": {
+    "scientificName": "Malus domestica 'Sävstaholm'",
+    "en": "Apple 'Sävstaholm'"
+  },
+  "malus domestica signe tillisch e": {
+    "scientificName": "Malus domestica 'Signe Tillisch' E",
+    "en": "Apple 'Signe Tillisch' E"
+  },
+  "malus domestica silva e": {
+    "scientificName": "Malus domestica 'Silva' E",
+    "en": "Apple 'Silva' E"
+  },
+  "malus domestica stenkyrke": {
+    "scientificName": "Malus domestica 'Stenkyrke'",
+    "en": "Apple 'Stenkyrke'"
+  },
+  "malus domestica summerred": {
+    "scientificName": "Malus domestica 'Summerred'",
+    "en": "Apple 'Summerred'"
+  },
+  "malus domestica transparente blanche": {
+    "scientificName": "Malus domestica 'Transparente Blanche'",
+    "en": "Apple 'Transparente Blanche'"
+  },
+  "malus domestica trulsa": {
+    "scientificName": "Malus domestica 'Trulsa'",
+    "en": "Apple 'Trulsa'"
+  },
+  "malus domestica varnanasapple": {
+    "scientificName": "Malus domestica 'Värnanäsäpple'",
+    "en": "Apple 'Värnanäsäpple'"
+  },
+  "malus evereste": {
+    "scientificName": "Malus 'Evereste'",
+    "en": "Crabapple 'Evereste'"
+  },
+  "malus floribunda": {
+    "scientificName": "Malus floribunda",
+    "en": "Japanese crabapple"
+  },
+  "malus golden hornet": {
+    "scientificName": "Malus 'Golden Hornet'",
+    "en": "Crabapple 'Golden Hornet'"
+  },
+  "malus hupehensis": {
+    "scientificName": "Malus hupehensis",
+    "en": "Tea crabapple"
+  },
+  "malus hupehensis arie mauritz": {
+    "scientificName": "Malus hupehensis 'Arie Mauritz'",
+    "en": "Tea crabapple 'Arie Mauritz'"
+  },
+  "malus john downie": {
+    "scientificName": "Malus 'John Downie'",
+    "en": "Crabapple 'John Downie'"
+  },
+  "malus madonna mazam": {
+    "scientificName": "Malus MADONNA ('Mazam')",
+    "en": "Crabapple MADONNA ('Mazam')"
+  },
+  "malus purpurapel-gruppen eleyi": {
+    "scientificName": "Malus (Purpurapel-Gruppen) 'Eleyi'",
+    "en": "Crabapple (Purpurapel Group) 'Eleyi'"
+  },
+  "malus purpurapel-gruppen hopa": {
+    "scientificName": "Malus (Purpurapel-Gruppen) 'Hopa'",
+    "en": "Crabapple (Purpurapel Group) 'Hopa'"
+  },
+  "malus purpurapel-gruppen makamik": {
+    "scientificName": "Malus (Purpurapel-Gruppen) 'Makamik'",
+    "en": "Crabapple (Purpurapel Group) 'Makamik'"
+  },
+  "malus purpurapel-gruppen royalty": {
+    "scientificName": "Malus (Purpurapel-Gruppen) 'Royalty'",
+    "en": "Crabapple (Purpurapel Group) 'Royalty'"
+  },
+  "malus red sentinel": {
+    "scientificName": "Malus 'Red Sentinel'",
+    "en": "Crabapple 'Red Sentinel'"
+  },
+  "malus rescue": {
+    "scientificName": "Malus 'Rescue'",
+    "en": "Crabapple 'Rescue'"
+  },
+  "malus sp": {
+    "scientificName": "Malus sp.",
+    "en": "Apple (unknown species or cultivar)"
+  },
+  "malus sylvestris": {
+    "scientificName": "Malus sylvestris",
+    "en": "European crabapple"
+  },
+  "malus toringo": {
+    "scientificName": "Malus toringo",
+    "en": "Toringo crabapple"
+  },
+  "malus toringo fk goteborg e": {
+    "scientificName": "Malus toringo fk GÖTEBORG E",
+    "en": "Toringo crabapple fk GÖTEBORG E"
+  },
+  "malus toringo scarlett": {
+    "scientificName": "Malus toringo 'Scarlett'",
+    "en": "Toringo crabapple 'Scarlett'"
+  },
+  "malus toringo var sargentii fk eskilstuna e": {
+    "scientificName": "Malus toringo var. sargentii fk ESKILSTUNA E",
+    "en": "Toringo crabapple var. sargentii fk ESKILSTUNA E"
+  },
+  "malus trilobata": {
+    "scientificName": "Malus trilobata",
+    "en": "Lebanese wild apple"
+  },
+  "malus tschonoskii": {
+    "scientificName": "Malus tschonoskii",
+    "en": "Chonosuki crabapple"
+  },
+  "malus van eseltine": {
+    "scientificName": "Malus 'Van Eseltine'",
+    "en": "Crabapple 'Van Eseltine'"
+  },
+  "malus white angel": {
+    "scientificName": "Malus 'White Angel'",
+    "en": "Crabapple 'White Angel'"
+  },
+  "malus x purpurea": {
+    "scientificName": "Malus x purpurea",
+    "en": "Purple crabapple"
+  },
+  "malus x scheideckeri hillieri": {
+    "scientificName": "Malus x scheideckeri 'Hillieri'",
+    "en": "Scheidecker crabapple 'Hillieri'"
+  },
+  "malus x zumi": {
+    "scientificName": "Malus x zumi",
+    "en": "Zumi crabapple"
+  },
+  "malus x zumi calocarpa": {
+    "scientificName": "Malus x zumi 'Calocarpa'",
+    "en": "Zumi crabapple 'Calocarpa'"
+  },
+  "malus x zumi professor sprenger": {
+    "scientificName": "Malus x zumi 'Professor Sprenger'",
+    "en": "Zumi crabapple 'Professor Sprenger'"
+  },
+  "mespilus germanica": {
+    "scientificName": "Mespilus germanica",
+    "en": "Medlar"
+  },
+  "mespilus germanica bredase reus": {
+    "scientificName": "Mespilus germanica 'Bredase Reus'",
+    "en": "Medlar 'Bredase Reus'"
+  },
+  "mespilus germanica westerveld": {
+    "scientificName": "Mespilus germanica 'Westerveld'",
+    "en": "Medlar 'Westerveld'"
+  },
+  "metasequoia glyptostroboides": {
+    "scientificName": "Metasequoia glyptostroboides",
+    "en": "Dawn redwood"
+  },
+  "metasequoia glyptostroboides sheridan spire": {
+    "scientificName": "Metasequoia glyptostroboides 'Sheridan Spire'",
+    "en": "Dawn redwood 'Sheridan Spire'"
+  },
+  "morus alba": {
+    "scientificName": "Morus alba",
+    "en": "White mulberry"
+  },
+  "morus alba fruitless": {
+    "scientificName": "Morus alba 'Fruitless'",
+    "en": "White mulberry 'Fruitless'"
+  },
+  "morus mulle": {
+    "scientificName": "Morus 'Mulle'",
+    "en": "Mulberry 'Mulle'"
+  },
+  "morus nigra": {
+    "scientificName": "Morus nigra",
+    "en": "Black mulberry"
+  },
+  "morus sp": {
+    "scientificName": "Morus sp.",
+    "en": "Mulberry (unknown species or cultivar)"
+  },
+  "nothofagus antarctica": {
+    "scientificName": "Nothofagus antarctica",
+    "en": "Antarctic beech"
+  },
+  "nyssa sylvatica": {
+    "scientificName": "Nyssa sylvatica",
+    "en": "Black tupelo"
+  },
+  "nyssa sylvatica autumn burst": {
+    "scientificName": "Nyssa sylvatica 'Autumn Burst'",
+    "en": "Black tupelo 'Autumn Burst'"
+  },
+  "osmanthus heterophyllus": {
+    "scientificName": "Osmanthus heterophyllus",
+    "en": "Holly olive"
+  },
+  "osmanthus x burkwoodii": {
+    "scientificName": "Osmanthus x burkwoodii",
+    "en": "Burkwood osmanthus"
+  },
+  "ostrya carpinifolia": {
+    "scientificName": "Ostrya carpinifolia",
+    "en": "Hop hornbeam"
+  },
+  "ostrya carpinifolia f c moree": {
+    "scientificName": "Ostrya carpinifolia 'F.C. Moree'",
+    "en": "Hop hornbeam 'F.C. Moree'"
+  },
+  "ostrya japonica": {
+    "scientificName": "Ostrya japonica",
+    "en": "Japanese hop hornbeam"
+  },
+  "ostrya virginiana": {
+    "scientificName": "Ostrya virginiana",
+    "en": "American hop hornbeam"
+  },
+  "parrotia persica": {
+    "scientificName": "Parrotia persica",
+    "en": "Persian ironwood"
+  },
+  "parrotia persica bella": {
+    "scientificName": "Parrotia persica 'Bella'",
+    "en": "Persian ironwood 'Bella'"
+  },
+  "parrotia persica persian spire jlpn01": {
+    "scientificName": "Parrotia persica PERSIAN SPIRE ('Jlpn01')",
+    "en": "Persian ironwood PERSIAN SPIRE ('Jlpn01')"
+  },
+  "parrotia persica vanessa": {
+    "scientificName": "Parrotia persica 'Vanessa'",
+    "en": "Persian ironwood ’Vanessa’"
+  },
+  "parrotia subaequalis": {
+    "scientificName": "Parrotia subaequalis",
+    "en": "Chinese ironwood"
+  },
+  "parrotiopsis jacquemontiana": {
+    "scientificName": "Parrotiopsis jacquemontiana",
+    "en": "Parrotiopsis"
+  },
+  "paulownia elongata": {
+    "scientificName": "Paulownia elongata",
+    "en": "Paulownia"
+  },
+  "paulownia fortunei": {
+    "scientificName": "Paulownia fortunei",
+    "en": "Name under investigation"
+  },
+  "paulownia fortunei april light minpaul": {
+    "scientificName": "Paulownia fortunei APRIL LIGHT ('Minpaul')",
+    "en": "Fortune's paulownia APRIL LIGHT ('Minpaul')"
+  },
+  "paulownia fortunei fast blue minfast": {
+    "scientificName": "Paulownia fortunei FAST BLUE ('Minfast')",
+    "en": "Fortune's paulownia FAST BLUE ('Minfast')"
+  },
+  "paulownia shantong": {
+    "scientificName": "Paulownia 'Shantong'",
+    "en": "Paulownia ’Shantong’"
+  },
+  "paulownia tomentosa": {
+    "scientificName": "Paulownia tomentosa",
+    "en": "Foxglove tree"
+  },
+  "paulownia tomentosa hulsdonk": {
+    "scientificName": "Paulownia tomentosa 'Hulsdonk'",
+    "en": "Foxglove tree 'Hulsdonk'"
+  },
+  "phellodendron amurense": {
+    "scientificName": "Phellodendron amurense",
+    "en": "Amur cork tree"
+  },
+  "phellodendron lavallei eye stopper longenecker": {
+    "scientificName": "Phellodendron lavallei EYE STOPPER ('Longenecker')",
+    "en": "Lavallée's cork tree EYE STOPPER ('Longenecker')"
+  },
+  "picea abies": {
+    "scientificName": "Picea abies",
+    "en": "Norway spruce"
+  },
+  "picea abies virgata": {
+    "scientificName": "Picea abies 'Virgata'",
+    "en": "Norway spruce 'Virgata'"
+  },
+  "picea glauca": {
+    "scientificName": "Picea glauca",
+    "en": "White spruce"
+  },
+  "picea omorika": {
+    "scientificName": "Picea omorika",
+    "en": "Serbian spruce"
+  },
+  "picea orientalis": {
+    "scientificName": "Picea orientalis",
+    "en": "Oriental spruce"
+  },
+  "picea orientalis aureospicata": {
+    "scientificName": "Picea orientalis 'Aureospicata'",
+    "en": "Oriental spruce 'Aureospicata'"
+  },
+  "picea pungens glauca-gruppen": {
+    "scientificName": "Picea pungens Glauca-Gruppen",
+    "en": "Blue spruce Glauca Group"
+  },
+  "picea pungens glauca-gruppen hoopsii": {
+    "scientificName": "Picea pungens (Glauca-Gruppen) 'Hoopsii'",
+    "en": "Blue spruce (Glauca Group) 'Hoopsii'"
+  },
+  "picea sitchensis": {
+    "scientificName": "Picea sitchensis",
+    "en": "Sitka spruce"
+  },
+  "picea sp": {
+    "scientificName": "Picea sp.",
+    "en": "Spruce (unknown species or cultivar)"
+  },
+  "pinus bungeana": {
+    "scientificName": "Pinus bungeana",
+    "en": "Lacebark pine"
+  },
+  "pinus cembra": {
+    "scientificName": "Pinus cembra",
+    "en": "Arolla pine"
+  },
+  "pinus contorta": {
+    "scientificName": "Pinus contorta",
+    "en": "Lodgepole pine"
+  },
+  "pinus heldreichii": {
+    "scientificName": "Pinus heldreichii",
+    "en": "Bosnian pine"
+  },
+  "pinus heldreichii satellit": {
+    "scientificName": "Pinus heldreichii 'Satellit'",
+    "en": "Bosnian pine 'Satellit'"
+  },
+  "pinus jeffreyi": {
+    "scientificName": "Pinus jeffreyi",
+    "en": "Jeffrey pine"
+  },
+  "pinus koraiensis glauca": {
+    "scientificName": "Pinus koraiensis 'Glauca'",
+    "en": "Korean pine 'Glauca'"
+  },
+  "pinus leucodermis": {
+    "scientificName": "Pinus leucodermis",
+    "en": "Name under investigation"
+  },
+  "pinus mugo": {
+    "scientificName": "Pinus mugo",
+    "en": "Mountain pine"
+  },
+  "pinus mugo mops": {
+    "scientificName": "Pinus mugo 'Mops'",
+    "en": "Mountain pine 'Mops'"
+  },
+  "pinus mugo ssp mugo": {
+    "scientificName": "Pinus mugo ssp. mugo",
+    "en": "Name under investigation"
+  },
+  "pinus mugo subsp uncinata": {
+    "scientificName": "Pinus mugo subsp. uncinata",
+    "en": "Mountain pine subsp. uncinata"
+  },
+  "pinus nigra": {
+    "scientificName": "Pinus nigra",
+    "en": "Black pine"
+  },
+  "pinus nigra pyramidalis": {
+    "scientificName": "Pinus nigra 'Pyramidalis'",
+    "en": "Black pine 'Pyramidalis'"
+  },
+  "pinus nigra ssp laricio": {
+    "scientificName": "Pinus nigra ssp. laricio",
+    "en": "Black pine ssp. laricio"
+  },
+  "pinus nigra ssp pallasiana pyramidata": {
+    "scientificName": "Pinus nigra ssp. pallasiana 'Pyramidata'",
+    "en": "Black pine ssp. pallasiana 'Pyramidata'"
+  },
+  "pinus peuce": {
+    "scientificName": "Pinus peuce",
+    "en": "Macedonian pine"
+  },
+  "pinus pinea": {
+    "scientificName": "Pinus pinea",
+    "en": "Stone pine"
+  },
+  "pinus ponderosa": {
+    "scientificName": "Pinus ponderosa",
+    "en": "Ponderosa pine"
+  },
+  "pinus sp": {
+    "scientificName": "Pinus sp.",
+    "en": "Pine (unknown species or cultivar)"
+  },
+  "pinus sylvestris": {
+    "scientificName": "Pinus sylvestris",
+    "en": "Scots pine"
+  },
+  "pinus sylvestris fastigiata": {
+    "scientificName": "Pinus sylvestris 'Fastigiata'",
+    "en": "Scots pine 'Fastigiata'"
+  },
+  "pinus sylvestris fk skogskyrkogarden": {
+    "scientificName": "Pinus sylvestris fk SKOGSKYRKOGÅRDEN",
+    "en": "Scots pine fk SKOGSKYRKOGÅRDEN"
+  },
+  "pinus sylvestris fk veikonmaki": {
+    "scientificName": "Pinus sylvestris fk VEIKONMÄKI",
+    "en": "Scots pine fk VEIKONMÄKI"
+  },
+  "pinus sylvestris glauca": {
+    "scientificName": "Pinus sylvestris 'Glauca'",
+    "en": "Scots pine 'Glauca'"
+  },
+  "pinus sylvestris norske typ": {
+    "scientificName": "Pinus sylvestris 'Norske typ'",
+    "en": "Scots pine 'Norske typ'"
+  },
+  "pinus sylvestris watereri": {
+    "scientificName": "Pinus sylvestris 'Watereri'",
+    "en": "Scots pine 'Watereri'"
+  },
+  "pinus thunbergii": {
+    "scientificName": "Pinus thunbergii",
+    "en": "Japanese black pine"
+  },
+  "pinus wallichiana": {
+    "scientificName": "Pinus wallichiana",
+    "en": "Bhutan pine"
+  },
+  "pinus x schwerinii": {
+    "scientificName": "Pinus x schwerinii",
+    "en": "Schwerin's pine"
+  },
+  "platanus occidentalis": {
+    "scientificName": "Platanus occidentalis",
+    "en": "American sycamore"
+  },
+  "platanus orientalis": {
+    "scientificName": "Platanus orientalis",
+    "en": "Oriental plane"
+  },
+  "platanus orientalis digitata": {
+    "scientificName": "Platanus orientalis 'Digitata'",
+    "en": "Oriental plane 'Digitata'"
+  },
+  "platanus orientalis minaret": {
+    "scientificName": "Platanus orientalis 'Minaret'",
+    "en": "Oriental plane 'Minaret'"
+  },
+  "platanus orientalis var cuneata": {
+    "scientificName": "Platanus orientalis var. cuneata",
+    "en": "Oriental plane var. cuneata"
+  },
+  "platanus sp": {
+    "scientificName": "Platanus sp.",
+    "en": "Plane (unknown species or cultivar)"
+  },
+  "platanus x hispanica": {
+    "scientificName": "Platanus x hispanica",
+    "en": "London plane"
+  },
+  "platanus x hispanica hakon": {
+    "scientificName": "Platanus x hispanica 'Håkon'",
+    "en": "London plane 'Håkon'"
+  },
+  "platanus x hispanica malburg": {
+    "scientificName": "Platanus x hispanica 'Malburg'",
+    "en": "London plane 'Malburg'"
+  },
+  "platanus x hispanica stockholm": {
+    "scientificName": "Platanus x hispanica 'Stockholm'",
+    "en": "London plane 'Stockholm'"
+  },
+  "platanus x hispanica tremonia": {
+    "scientificName": "Platanus x hispanica 'Tremonia'",
+    "en": "London plane 'Tremonia'"
+  },
+  "populus alba": {
+    "scientificName": "Populus alba",
+    "en": "White poplar"
+  },
+  "populus alba nivea": {
+    "scientificName": "Populus alba 'Nivea'",
+    "en": "White poplar 'Nivea'"
+  },
+  "populus balsamifera": {
+    "scientificName": "Populus balsamifera",
+    "en": "Balsam poplar"
+  },
+  "populus canescens de moffart": {
+    "scientificName": "Populus canescens 'De Moffart'",
+    "en": "Grey poplar 'De Moffart'"
+  },
+  "populus deltoides purple tower": {
+    "scientificName": "Populus deltoides 'Purple Tower'",
+    "en": "Eastern cottonwood 'Purple Tower'"
+  },
+  "populus lasiocarpa": {
+    "scientificName": "Populus lasiocarpa",
+    "en": "Chinese necklace poplar"
+  },
+  "populus nigra": {
+    "scientificName": "Populus nigra",
+    "en": "Black poplar"
+  },
+  "populus nigra italica": {
+    "scientificName": "Populus nigra 'Italica'",
+    "en": "Black poplar 'Italica'"
+  },
+  "populus nigra plantierensis": {
+    "scientificName": "Populus nigra 'Plantierensis'",
+    "en": "Black poplar 'Plantierensis'"
+  },
+  "populus simonii": {
+    "scientificName": "Populus simonii",
+    "en": "Simon's poplar"
+  },
+  "populus simonii fastigiata": {
+    "scientificName": "Populus simonii 'Fastigiata'",
+    "en": "Simon's poplar 'Fastigiata'"
+  },
+  "populus simonii stockholm": {
+    "scientificName": "Populus simonii 'Stockholm'",
+    "en": "Simon's poplar 'Stockholm'"
+  },
+  "populus sp": {
+    "scientificName": "Populus sp.",
+    "en": "Poplar (unknown species or cultivar)"
+  },
+  "populus tremula": {
+    "scientificName": "Populus tremula",
+    "en": "Aspen"
+  },
+  "populus tremula erecta": {
+    "scientificName": "Populus tremula 'Erecta'",
+    "en": "Aspen 'Erecta'"
+  },
+  "populus trichocarpa": {
+    "scientificName": "Populus trichocarpa",
+    "en": "Western balsam poplar"
+  },
+  "populus x berolinensis": {
+    "scientificName": "Populus x berolinensis",
+    "en": "Berlin poplar"
+  },
+  "populus x canadensis robusta": {
+    "scientificName": "Populus x canadensis 'Robusta'",
+    "en": "Hybrid black poplar 'Robusta'"
+  },
+  "populus x canescens": {
+    "scientificName": "Populus x canescens",
+    "en": "Grey poplar"
+  },
+  "populus x wilsocarpa beloni": {
+    "scientificName": "Populus x wilsocarpa 'Beloni'",
+    "en": "Hybrid poplar 'Beloni'"
+  },
+  "prunus accolade": {
+    "scientificName": "Prunus 'Accolade'",
+    "en": "Cherry 'Accolade'"
+  },
+  "prunus armeniaca nancy": {
+    "scientificName": "Prunus armeniaca 'Nancy'",
+    "en": "Apricot 'Nancy'"
+  },
+  "prunus armeniaca ungarische beste": {
+    "scientificName": "Prunus armeniaca 'Ungarische Beste'",
+    "en": "Apricot 'Ungarische Beste'"
+  },
+  "prunus avium": {
+    "scientificName": "Prunus avium",
+    "en": "Wild cherry"
+  },
+  "prunus avium allman gulrod bigarra": {
+    "scientificName": "Prunus avium 'Allmän Gulröd Bigarrå'",
+    "en": "Wild cherry 'Allmän Gulröd Bigarrå'"
+  },
+  "prunus avium buttners spate rote knorpelkirsche": {
+    "scientificName": "Prunus avium 'Büttners Späte Rote Knorpelkirsche'",
+    "en": "Wild cherry 'Büttners Späte Rote Knorpelkirsche'"
+  },
+  "prunus avium e": {
+    "scientificName": "Prunus avium E",
+    "en": "Wild cherry E"
+  },
+  "prunus avium fk svea e": {
+    "scientificName": "Prunus avium fk SVEA E",
+    "en": "Wild cherry fk SVEA E"
+  },
+  "prunus avium gardebo e": {
+    "scientificName": "Prunus avium 'Gårdebo' E",
+    "en": "Wild cherry 'Gårdebo' E"
+  },
+  "prunus avium heidi e": {
+    "scientificName": "Prunus avium 'Heidi' E",
+    "en": "Wild cherry 'Heidi' E"
+  },
+  "prunus avium merton glory e": {
+    "scientificName": "Prunus avium 'Merton Glory' E",
+    "en": "Wild cherry 'Merton Glory' E"
+  },
+  "prunus avium plena": {
+    "scientificName": "Prunus avium 'Plena'",
+    "en": "Wild cherry 'Plena'"
+  },
+  "prunus avium regina": {
+    "scientificName": "Prunus avium 'Regina'",
+    "en": "Wild cherry 'Regina'"
+  },
+  "prunus avium sam": {
+    "scientificName": "Prunus avium 'Sam'",
+    "en": "Wild cherry 'Sam'"
+  },
+  "prunus avium stella": {
+    "scientificName": "Prunus avium 'Stella'",
+    "en": "Wild cherry 'Stella'"
+  },
+  "prunus avium stor svart bigarra grosse schwarze knorpelkirsche": {
+    "scientificName": "Prunus avium 'Stor Svart Bigarrå' (Grosse Schwarze Knorpelkirsche')",
+    "en": "Wild cherry 'Stor Svart Bigarrå' (Grosse Schwarze Knorpelkirsche')"
+  },
+  "prunus avium sunburst e": {
+    "scientificName": "Prunus avium 'Sunburst' E",
+    "en": "Wild cherry 'Sunburst' E"
+  },
+  "prunus cerasifera": {
+    "scientificName": "Prunus cerasifera",
+    "en": "Cherry plum"
+  },
+  "prunus cerasifera fk cecilia e": {
+    "scientificName": "Prunus cerasifera fk CECILIA E",
+    "en": "Cherry plum fk CECILIA E"
+  },
+  "prunus cerasifera nigra": {
+    "scientificName": "Prunus cerasifera 'Nigra'",
+    "en": "Cherry plum 'Nigra'"
+  },
+  "prunus cerasifera pissardii": {
+    "scientificName": "Prunus cerasifera 'Pissardii'",
+    "en": "Cherry plum 'Pissardii'"
+  },
+  "prunus cerasus": {
+    "scientificName": "Prunus cerasus",
+    "en": "Sour cherry"
+  },
+  "prunus cerasus rhexii": {
+    "scientificName": "Prunus cerasus 'Rhexii'",
+    "en": "Sour cherry 'Rhexii'"
+  },
+  "prunus cerasus skuggmorell morello": {
+    "scientificName": "Prunus cerasus SKUGGMORELL ('Morello')",
+    "en": "Sour cherry SKUGGMORELL ('Morello')"
+  },
+  "prunus davidiana": {
+    "scientificName": "Prunus davidiana",
+    "en": "David's peach"
+  },
+  "prunus domestica": {
+    "scientificName": "Prunus domestica",
+    "en": "Plum"
+  },
+  "prunus domestica allmant rodplommon": {
+    "scientificName": "Prunus domestica 'Allmänt Rödplommon'",
+    "en": "Plum 'Allmänt Rödplommon'"
+  },
+  "prunus domestica lockarp": {
+    "scientificName": "Prunus domestica 'Lockarp'",
+    "en": "Plum 'Lockarp'"
+  },
+  "prunus domestica opal": {
+    "scientificName": "Prunus domestica 'Opal'",
+    "en": "Plum 'Opal'"
+  },
+  "prunus domestica opal e": {
+    "scientificName": "Prunus domestica 'Opal' E",
+    "en": "Plum 'Opal' E"
+  },
+  "prunus domestica reine claude d oullins": {
+    "scientificName": "Prunus domestica 'Reine Claude d'Oullins'",
+    "en": "Plum 'Reine Claude d´Oullins'"
+  },
+  "prunus domestica ssp insititia": {
+    "scientificName": "Prunus domestica ssp. insititia",
+    "en": "Plum ssp. insititia"
+  },
+  "prunus domestica victoria": {
+    "scientificName": "Prunus domestica 'Victoria'",
+    "en": "Plum 'Victoria'"
+  },
+  "prunus dulcis robijn": {
+    "scientificName": "Prunus dulcis 'Robijn'",
+    "en": "Almond 'Robijn'"
+  },
+  "prunus grayana fk goteborg e": {
+    "scientificName": "Prunus grayana fk Göteborg E",
+    "en": "Japanese bird cherry fk Göteborg E"
+  },
+  "prunus itosakura beni-shidare": {
+    "scientificName": "Prunus itosakura 'Beni-shidare'",
+    "en": "Itosakura cherry 'Beni-shidare'"
+  },
+  "prunus laurocerasus etna anbri": {
+    "scientificName": "Prunus laurocerasus ETNA ('Anbri')",
+    "en": "Cherry laurel ETNA ('Anbri')"
+  },
+  "prunus lusitanica angustifolia": {
+    "scientificName": "Prunus lusitanica 'Angustifolia'",
+    "en": "Portugal laurel 'Angustifolia'"
+  },
+  "prunus lusitanica subsp azorica tico ybrazo01": {
+    "scientificName": "Prunus lusitanica subsp. azorica TICO ('Ybrazo01')",
+    "en": "Portugal laurel subsp. azorica TICO ('Ybrazo01')"
+  },
+  "prunus lusitanica tico": {
+    "scientificName": "Prunus lusitanica Tico",
+    "en": "Name under investigation"
+  },
+  "prunus maackii": {
+    "scientificName": "Prunus maackii",
+    "en": "Manchurian cherry"
+  },
+  "prunus maackii amber beauty": {
+    "scientificName": "Prunus maackii 'Amber Beauty'",
+    "en": "Manchurian cherry 'Amber Beauty'"
+  },
+  "prunus maackii honey": {
+    "scientificName": "Prunus maackii 'Honey'",
+    "en": "Manchurian cherry 'Honey'"
+  },
+  "prunus maackii lina": {
+    "scientificName": "Prunus maackii 'Lina'",
+    "en": "Manchurian cherry 'Lina'"
+  },
+  "prunus mahaleb": {
+    "scientificName": "Prunus mahaleb",
+    "en": "St Lucie cherry"
+  },
+  "prunus mahogany lustre": {
+    "scientificName": "Prunus 'Mahogany Lustre'",
+    "en": "Cherry 'Mahogany Lustre'"
+  },
+  "prunus padus": {
+    "scientificName": "Prunus padus",
+    "en": "Bird cherry"
+  },
+  "prunus padus colorata": {
+    "scientificName": "Prunus padus 'Colorata'",
+    "en": "Bird cherry 'Colorata'"
+  },
+  "prunus padus fk ultuna e": {
+    "scientificName": "Prunus padus fk ULTUNA E",
+    "en": "Bird cherry fk ULTUNA E"
+  },
+  "prunus padus ssp borealis laila e": {
+    "scientificName": "Prunus padus ssp. borealis 'Laila' E",
+    "en": "Bird cherry ssp. borealis 'Laila' E"
+  },
+  "prunus padus watereri": {
+    "scientificName": "Prunus padus 'Watereri'",
+    "en": "Bird cherry 'Watereri'"
+  },
+  "prunus pandora": {
+    "scientificName": "Prunus 'Pandora'",
+    "en": "Cherry 'Pandora'"
+  },
+  "prunus persica kernechter vom vorgebirge": {
+    "scientificName": "Prunus persica 'Kernechter Vom Vorgebirge'",
+    "en": "Peach 'Kernechter Vom Vorgebirge'"
+  },
+  "prunus persica rekord aus alfter": {
+    "scientificName": "Prunus persica 'Rekord Aus Alfter'",
+    "en": "Peach 'Rekord Aus Alfter'"
+  },
+  "prunus persica riga": {
+    "scientificName": "Prunus persica 'Riga'",
+    "en": "Peach 'Riga'"
+  },
+  "prunus persica taoflora white mintao2": {
+    "scientificName": "Prunus persica TAOFLORA WHITE ('Mintao2')",
+    "en": "Peach TAOFLORA WHITE (’Mintao2’)"
+  },
+  "prunus sargentii": {
+    "scientificName": "Prunus sargentii",
+    "en": "Sargent's cherry"
+  },
+  "prunus sargentii charles sargent": {
+    "scientificName": "Prunus sargentii 'Charles Sargent'",
+    "en": "Sargent's cherry 'Charles Sargent'"
+  },
+  "prunus sargentii rancho": {
+    "scientificName": "Prunus sargentii 'Rancho'",
+    "en": "Sargent's cherry 'Rancho'"
+  },
+  "prunus sargentii rosensky": {
+    "scientificName": "Prunus sargentii 'Rosensky'",
+    "en": "Sargent's cherry 'Rosensky'"
+  },
+  "prunus sato-zakura-gruppen ama-no-gawa": {
+    "scientificName": "Prunus (Sato-zakura-Gruppen) 'Ama-no-gawa'",
+    "en": "Cherry (Sato-zakura Group) 'Ama-no-gawa'"
+  },
+  "prunus sato-zakura-gruppen fugenzo": {
+    "scientificName": "Prunus (Sato-zakura-Gruppen) 'Fugenzo'",
+    "en": "Cherry (Sato-zakura Group) 'Fugenzo'"
+  },
+  "prunus sato-zakura-gruppen kanzan": {
+    "scientificName": "Prunus (Sato-zakura-Gruppen) 'Kanzan'",
+    "en": "Cherry (Sato-zakura Group) 'Kanzan'"
+  },
+  "prunus sato-zakura-gruppen royal burgundy": {
+    "scientificName": "Prunus (Sato-zakura-Gruppen) 'Royal Burgundy'",
+    "en": "Cherry (Sato-zakura Group) 'Royal Burgundy'"
+  },
+  "prunus sato-zakura-gruppen shirotae": {
+    "scientificName": "Prunus (Sato-zakura-Gruppen) 'Shirotae'",
+    "en": "Cherry (Sato-zakura Group) 'Shirotae'"
+  },
+  "prunus sato-zakura-gruppen tai-haku": {
+    "scientificName": "Prunus (Sato-zakura-Gruppen) 'Tai-haku'",
+    "en": "Cherry (Sato-zakura Group) 'Tai-haku'"
+  },
+  "prunus serotina": {
+    "scientificName": "Prunus serotina",
+    "en": "Black cherry"
+  },
+  "prunus serrula": {
+    "scientificName": "Prunus serrula",
+    "en": "Tibetan cherry"
+  },
+  "prunus serrulata": {
+    "scientificName": "Prunus serrulata",
+    "en": "Japanese cherry"
+  },
+  "prunus sp": {
+    "scientificName": "Prunus sp.",
+    "en": "Cherry or plum (unknown species or cultivar)"
+  },
+  "prunus spinosa": {
+    "scientificName": "Prunus spinosa",
+    "en": "Blackthorn"
+  },
+  "prunus spinosa fk vasteraker e": {
+    "scientificName": "Prunus spinosa fk VÄSTERÅKER E",
+    "en": "Blackthorn fk VÄSTERÅKER E"
+  },
+  "prunus spire": {
+    "scientificName": "Prunus 'Spire'",
+    "en": "Cherry 'Spire'"
+  },
+  "prunus subhirtella autumnalis": {
+    "scientificName": "Prunus subhirtella 'Autumnalis'",
+    "en": "Higan cherry 'Autumnalis'"
+  },
+  "prunus subhirtella autumnalis rosea": {
+    "scientificName": "Prunus subhirtella 'Autumnalis Rosea'",
+    "en": "Higan cherry 'Autumnalis Rosea'"
+  },
+  "prunus subhirtella fukubana": {
+    "scientificName": "Prunus subhirtella 'Fukubana'",
+    "en": "Higan cherry 'Fukubana'"
+  },
+  "prunus sunset boulevard": {
+    "scientificName": "Prunus 'Sunset Boulevard'",
+    "en": "Cherry 'Sunset Boulevard'"
+  },
+  "prunus the bride": {
+    "scientificName": "Prunus 'The Bride'",
+    "en": "Cherry 'The Bride'"
+  },
+  "prunus umineko": {
+    "scientificName": "Prunus 'Umineko'",
+    "en": "Cherry 'Umineko'"
+  },
+  "prunus virginiana": {
+    "scientificName": "Prunus virginiana",
+    "en": "Chokecherry"
+  },
+  "prunus virginiana shubert": {
+    "scientificName": "Prunus virginiana 'Shubert'",
+    "en": "Chokecherry 'Shubert'"
+  },
+  "prunus x eminens umbraculifera": {
+    "scientificName": "Prunus x eminens 'Umbraculifera'",
+    "en": "Globe cherry 'Umbraculifera'"
+  },
+  "prunus x gondouinii schnee": {
+    "scientificName": "Prunus x gondouinii 'Schnee'",
+    "en": "Duke cherry 'Schnee'"
+  },
+  "prunus x persicoides": {
+    "scientificName": "Prunus x persicoides",
+    "en": "Peach-almond hybrid"
+  },
+  "prunus x persicoides faerskenmandel": {
+    "scientificName": "Prunus x persicoides 'Faerskenmandel'",
+    "en": "Peach-almond hybrid ’Faerskenmandel’"
+  },
+  "prunus x persicoides malmo": {
+    "scientificName": "Prunus x persicoides MALMÖ",
+    "en": "Peach-almond hybrid MALMÖ"
+  },
+  "prunus x persicoides spring glow": {
+    "scientificName": "Prunus x persicoides 'Spring Glow'",
+    "en": "Peach-almond hybrid ’Spring Glow’"
+  },
+  "prunus x persicoides tyskland": {
+    "scientificName": "Prunus x persicoides TYSKLAND",
+    "en": "Peach-almond hybrid TYSKLAND"
+  },
+  "prunus x schmittii": {
+    "scientificName": "Prunus x schmittii",
+    "en": "Schmitt's cherry"
+  },
+  "prunus x yedoensis": {
+    "scientificName": "Prunus x yedoensis",
+    "en": "Yoshino cherry"
+  },
+  "prunus x yedoensis yoshino": {
+    "scientificName": "Prunus x yedoensis 'Yoshino'",
+    "en": "Yoshino cherry 'Yoshino'"
+  },
+  "pseudotsuga menziesii": {
+    "scientificName": "Pseudotsuga menziesii",
+    "en": "Douglas fir"
+  },
+  "pseudotsuga menziesii var glauca": {
+    "scientificName": "Pseudotsuga menziesii var. glauca",
+    "en": "Douglas fir var. glauca"
+  },
+  "ptelea trifoliata": {
+    "scientificName": "Ptelea trifoliata",
+    "en": "Hoptree"
+  },
+  "pterocarya fraxinifolia": {
+    "scientificName": "Pterocarya fraxinifolia",
+    "en": "Caucasian wingnut"
+  },
+  "pterocarya fraxinifolia fk uppsala e": {
+    "scientificName": "Pterocarya fraxinifolia fk UPPSALA E",
+    "en": "Caucasian wingnut fk UPPSALA E"
+  },
+  "pterocarya rhoifolia": {
+    "scientificName": "Pterocarya rhoifolia",
+    "en": "Japanese wingnut"
+  },
+  "pterocarya rhoifolia fk mejlan": {
+    "scientificName": "Pterocarya rhoifolia fk MEJLAN",
+    "en": "Japanese wingnut fk MEJLAN"
+  },
+  "pterocarya stenoptera": {
+    "scientificName": "Pterocarya stenoptera",
+    "en": "Chinese wingnut"
+  },
+  "pterocarya stenoptera fernleaf": {
+    "scientificName": "Pterocarya stenoptera 'Fernleaf'",
+    "en": "Chinese wingnut 'Fernleaf'"
+  },
+  "pterocarya x rehderiana": {
+    "scientificName": "Pterocarya x rehderiana",
+    "en": "Rehder's wingnut"
+  },
+  "pyrus calleryana autumn blaze": {
+    "scientificName": "Pyrus calleryana 'Autumn Blaze'",
+    "en": "Callery pear 'Autumn Blaze'"
+  },
+  "pyrus calleryana capital": {
+    "scientificName": "Pyrus calleryana 'Capital'",
+    "en": "Callery pear 'Capital'"
+  },
+  "pyrus calleryana chanticleer": {
+    "scientificName": "Pyrus calleryana 'Chanticleer'",
+    "en": "Callery pear 'Chanticleer'"
+  },
+  "pyrus calleryana red spire": {
+    "scientificName": "Pyrus calleryana 'Red Spire'",
+    "en": "Callery pear 'Red Spire'"
+  },
+  "pyrus communis": {
+    "scientificName": "Pyrus communis",
+    "en": "Pear"
+  },
+  "pyrus communis beech hill": {
+    "scientificName": "Pyrus communis 'Beech Hill'",
+    "en": "Pear 'Beech Hill'"
+  },
+  "pyrus communis carola e": {
+    "scientificName": "Pyrus communis 'Carola' E",
+    "en": "Pear 'Carola' E"
+  },
+  "pyrus communis clapp s favourite": {
+    "scientificName": "Pyrus communis 'clapp's Favourite'",
+    "en": "Name under investigation"
+  },
+  "pyrus communis clara frijs": {
+    "scientificName": "Pyrus communis 'Clara Frijs'",
+    "en": "Pear 'Clara Frijs'"
+  },
+  "pyrus communis conference": {
+    "scientificName": "Pyrus communis 'Conference'",
+    "en": "Pear 'Conference'"
+  },
+  "pyrus communis doyenne du comice": {
+    "scientificName": "Pyrus communis 'Doyenné du Comice'",
+    "en": "Pear 'Doyenné du Comice'"
+  },
+  "pyrus communis esperens herre belle lucrative": {
+    "scientificName": "Pyrus communis ESPERENS HERRE ('Belle Lucrative')",
+    "en": "Pear ESPERENS HERRE ('Belle Lucrative')"
+  },
+  "pyrus communis frithiof e": {
+    "scientificName": "Pyrus communis 'Frithiof' E",
+    "en": "Pear 'Frithiof' E"
+  },
+  "pyrus communis goteborgs diamant": {
+    "scientificName": "Pyrus communis 'Göteborgs Diamant'",
+    "en": "Pear 'Göteborgs Diamant'"
+  },
+  "pyrus communis graparon jut": {
+    "scientificName": "Pyrus communis GRÅPÄRON ('Jut')",
+    "en": "Pear GRÅPÄRON ('Jut')"
+  },
+  "pyrus communis herzogin elsa e": {
+    "scientificName": "Pyrus communis 'Herzogin Elsa' E",
+    "en": "Pear 'Herzogin Elsa' E"
+  },
+  "pyrus communis louisa anna syn p caucasica hort": {
+    "scientificName": "Pyrus communis 'Louisa Anna' (syn. P. caucasica hort.)",
+    "en": "Pear 'Louisa Anna' (syn. P. caucasica hort.)"
+  },
+  "pyrus communis moltke grev moltke": {
+    "scientificName": "Pyrus communis MOLTKE ('Grev Moltke')",
+    "en": "Pear MOLTKE ('Grev Moltke')"
+  },
+  "pyrus communis ssp caucasica": {
+    "scientificName": "Pyrus communis ssp. caucasica",
+    "en": "Pear ssp. caucasica"
+  },
+  "pyrus communis willimas williams bon chretien e": {
+    "scientificName": "Pyrus communis WILLIMAS ('Williams') Bon Chrétien') E",
+    "en": "Pear WILLIMAS ('Williams') Bon Chrétien') E"
+  },
+  "pyrus elaeagrifolia silver sails": {
+    "scientificName": "Pyrus elaeagrifolia 'Silver Sails'",
+    "en": "Oleaster-leaved pear 'Silver Sails'"
+  },
+  "pyrus nivalis": {
+    "scientificName": "Pyrus nivalis",
+    "en": "Snow pear"
+  },
+  "pyrus pyraster": {
+    "scientificName": "Pyrus pyraster",
+    "en": "Wild pear"
+  },
+  "pyrus salicifolia": {
+    "scientificName": "Pyrus salicifolia",
+    "en": "Willow-leaved pear"
+  },
+  "pyrus salicifolia pendula": {
+    "scientificName": "Pyrus salicifolia 'Pendula'",
+    "en": "Willow-leaved pear 'Pendula'"
+  },
+  "pyrus sp": {
+    "scientificName": "Pyrus sp.",
+    "en": "Pear (unknown species or cultivar)"
+  },
+  "quercus acutissima": {
+    "scientificName": "Quercus acutissima",
+    "en": "Sawtooth oak"
+  },
+  "quercus bear creek ranch": {
+    "scientificName": "Quercus 'Bear Creek Ranch'",
+    "en": "Oak 'Bear Creek Ranch'"
+  },
+  "quercus belle d aquitaine": {
+    "scientificName": "Quercus 'Belle d'Aquitaine'",
+    "en": "Oak 'Belle d'Aquitaine'"
+  },
+  "quercus bicolor": {
+    "scientificName": "Quercus bicolor",
+    "en": "Swamp white oak"
+  },
+  "quercus buckleyi": {
+    "scientificName": "Quercus buckleyi",
+    "en": "Texas red oak"
+  },
+  "quercus buckleyi dazzling red": {
+    "scientificName": "Quercus buckleyi 'Dazzling Red'",
+    "en": "Texas red oak 'Dazzling Red'"
+  },
+  "quercus buckleyi nacona": {
+    "scientificName": "Quercus buckleyi 'Nacona'",
+    "en": "Texas red oak ’Nacona'"
+  },
+  "quercus buksenrake mystery": {
+    "scientificName": "Quercus 'Buksenrake Mystery'",
+    "en": "Oak 'Buksenrake Mystery'"
+  },
+  "quercus castaneifolia": {
+    "scientificName": "Quercus castaneifolia",
+    "en": "Chestnut-leaved oak"
+  },
+  "quercus casteneifolia green spire": {
+    "scientificName": "Quercus casteneifolia 'Green Spire'",
+    "en": "Chestnut-leaved oak 'Green Spire'"
+  },
+  "quercus cerris": {
+    "scientificName": "Quercus cerris",
+    "en": "Turkey oak"
+  },
+  "quercus cerris fk alnarp e": {
+    "scientificName": "Quercus cerris fk Alnarp E",
+    "en": "Turkey oak fk Alnarp E"
+  },
+  "quercus cerris marvellous": {
+    "scientificName": "Quercus cerris 'Marvellous'",
+    "en": "Turkey oak 'Marvellous'"
+  },
+  "quercus cerris summer veil": {
+    "scientificName": "Quercus cerris 'Summer Veil'",
+    "en": "Turkey oak 'Summer Veil'"
+  },
+  "quercus cerris wodan": {
+    "scientificName": "Quercus cerris 'Wodan'",
+    "en": "Turkey oak 'Wodan'"
+  },
+  "quercus coccinea": {
+    "scientificName": "Quercus coccinea",
+    "en": "Scarlet oak"
+  },
+  "quercus coccinea splendens": {
+    "scientificName": "Quercus coccinea 'Splendens'",
+    "en": "Scarlet oak 'Splendens'"
+  },
+  "quercus dentata carl ferris miller": {
+    "scientificName": "Quercus dentata 'Carl Ferris Miller'",
+    "en": "Daimyo oak 'Carl Ferris Miller'"
+  },
+  "quercus ellipsodalis hemelrijk": {
+    "scientificName": "Quercus ellipsodalis Hemelrijk",
+    "en": "Name under investigation"
+  },
+  "quercus frainetto": {
+    "scientificName": "Quercus frainetto",
+    "en": "Hungarian oak"
+  },
+  "quercus frainetto forest green schmidt": {
+    "scientificName": "Quercus frainetto FOREST GREEN ('Schmidt')",
+    "en": "Hungarian oak FOREST GREEN ('Schmidt')"
+  },
+  "quercus frainetto hungarian crown": {
+    "scientificName": "Quercus frainetto 'Hungarian Crown'",
+    "en": "Hungarian oak 'Hungarian Crown'"
+  },
+  "quercus frainetto trump": {
+    "scientificName": "Quercus frainetto 'Trump'",
+    "en": "Hungarian oak 'Trump'"
+  },
+  "quercus garden briliant": {
+    "scientificName": "Quercus 'Garden briliant'",
+    "en": "Name under investigation"
+  },
+  "quercus garryana": {
+    "scientificName": "Quercus garryana",
+    "en": "Oregon white oak"
+  },
+  "quercus hinbra": {
+    "scientificName": "Quercus 'Hinbra'",
+    "en": "Oak 'Hinbra'"
+  },
+  "quercus ilex": {
+    "scientificName": "Quercus ilex",
+    "en": "Holm oak"
+  },
+  "quercus ilex foxhill strain": {
+    "scientificName": "Quercus ilex 'Foxhill Strain'",
+    "en": "Holm oak 'Foxhill Strain'"
+  },
+  "quercus ilex mont ventoux strain": {
+    "scientificName": "Quercus ilex 'Mont Ventoux Strain'",
+    "en": "Holm oak 'Mont Ventoux Strain'"
+  },
+  "quercus imbricaria": {
+    "scientificName": "Quercus imbricaria",
+    "en": "Shingle oak"
+  },
+  "quercus ithaburensis ssp macrolepis hemelrijk silver": {
+    "scientificName": "Quercus ithaburensis ssp. macrolepis 'Hemelrijk Silver'",
+    "en": "Mount Tabor oak ssp. macrolepis 'Hemelrijk Silver'"
+  },
+  "quercus kelloggii grey ghost": {
+    "scientificName": "Quercus kelloggii 'Grey Ghost'",
+    "en": "California black oak 'Grey Ghost'"
+  },
+  "quercus libani": {
+    "scientificName": "Quercus libani",
+    "en": "Lebanon oak"
+  },
+  "quercus macon": {
+    "scientificName": "Quercus 'Macon'",
+    "en": "Oak 'Macon'"
+  },
+  "quercus macranthera": {
+    "scientificName": "Quercus macranthera",
+    "en": "Caucasian oak"
+  },
+  "quercus macrocarpa": {
+    "scientificName": "Quercus macrocarpa",
+    "en": "Bur oak"
+  },
+  "quercus marilandica": {
+    "scientificName": "Quercus marilandica",
+    "en": "Blackjack oak"
+  },
+  "quercus marilandica var ashei": {
+    "scientificName": "Quercus marilandica var. ashei",
+    "en": "Blackjack oak var. ashei"
+  },
+  "quercus maya": {
+    "scientificName": "Quercus 'Maya'",
+    "en": "Oak 'Maya'"
+  },
+  "quercus muehlenbergii": {
+    "scientificName": "Quercus muehlenbergii",
+    "en": "Chinkapin oak"
+  },
+  "quercus nuttallii": {
+    "scientificName": "Quercus nuttallii",
+    "en": "Nuttall's oak"
+  },
+  "quercus ooti": {
+    "scientificName": "Quercus 'Ooti'",
+    "en": "Oak 'Ooti'"
+  },
+  "quercus palustris": {
+    "scientificName": "Quercus palustris",
+    "en": "Pin oak"
+  },
+  "quercus palustris green pillar pringreen": {
+    "scientificName": "Quercus palustris GREEN PILLAR ('Pringreen')",
+    "en": "Pin oak GREEN PILLAR ('Pringreen')"
+  },
+  "quercus petraea": {
+    "scientificName": "Quercus petraea",
+    "en": "Sessile oak"
+  },
+  "quercus petraea fk agder": {
+    "scientificName": "Quercus petraea fk AGDER",
+    "en": "Sessile oak fk AGDER"
+  },
+  "quercus petraea fk norge": {
+    "scientificName": "Quercus petraea fk NORGE",
+    "en": "Sessile oak fk NORGE"
+  },
+  "quercus petraea ryan": {
+    "scientificName": "Quercus petraea 'Ryan'",
+    "en": "Sessile oak 'Ryan'"
+  },
+  "quercus phellos": {
+    "scientificName": "Quercus phellos",
+    "en": "Willow oak"
+  },
+  "quercus phellos hightower": {
+    "scientificName": "Quercus phellos Hightower",
+    "en": "Name under investigation"
+  },
+  "quercus pubescens": {
+    "scientificName": "Quercus pubescens",
+    "en": "Downy oak"
+  },
+  "quercus pyrenaica": {
+    "scientificName": "Quercus pyrenaica",
+    "en": "Pyrenean oak"
+  },
+  "quercus robur": {
+    "scientificName": "Quercus robur",
+    "en": "English oak"
+  },
+  "quercus robur fastigiata tortuosa": {
+    "scientificName": "Quercus robur 'Fastigiata Tortuosa'",
+    "en": "English oak 'Fastigiata Tortuosa'"
+  },
+  "quercus robur fastigiata-gruppen koster syn quercus robur f fastigiata fastigiate koster": {
+    "scientificName": "Quercus robur (Fastigiata-Gruppen) 'Koster' (syn. Quercus robur f. fastigiata Fastigiate Koster')",
+    "en": "English oak (Fastigiata Group) 'Koster' (syn. Quercus robur f. fastigiata Fastigiate Koster')"
+  },
+  "quercus robur fastigiata-gruppen syn quercus robur f fastigiata": {
+    "scientificName": "Quercus robur Fastigiata-Gruppen (syn. Quercus robur f. fastigiata)",
+    "en": "English oak Fastigiata Group (syn. Quercus robur f. fastigiata)"
+  },
+  "quercus robur fastigiate dila": {
+    "scientificName": "Quercus robur 'Fastigiate Dila'",
+    "en": "English oak 'Fastigiate Dila'"
+  },
+  "quercus robur fk linkoping e": {
+    "scientificName": "Quercus robur fk LINKÖPING E",
+    "en": "English oak fk LINKÖPING E"
+  },
+  "quercus robur fk trust/ultuna": {
+    "scientificName": "Quercus Robur fk Trust/Ultuna",
+    "en": "Name under investigation"
+  },
+  "quercus robur fk trust/ultuna e": {
+    "scientificName": "Quercus robur fk TRUST/ULTUNA E",
+    "en": "Name under investigation"
+  },
+  "quercus robur fk truust": {
+    "scientificName": "Quercus robur fk TRUUST",
+    "en": "English oak fk TRUUST"
+  },
+  "quercus robur fk ultuna e": {
+    "scientificName": "Quercus robur fk ULTUNA E",
+    "en": "English oak fk ULTUNA E"
+  },
+  "quercus robur pendula-gruppen": {
+    "scientificName": "Quercus robur Pendula-Gruppen",
+    "en": "English oak Pendula Group"
+  },
+  "quercus robur timuki": {
+    "scientificName": "Quercus robur 'Timuki'",
+    "en": "English oak 'Timuki'"
+  },
+  "quercus rubra": {
+    "scientificName": "Quercus rubra",
+    "en": "Red oak"
+  },
+  "quercus rubra aurea-gruppen aurea": {
+    "scientificName": "Quercus rubra (Aurea-Gruppen) 'Aurea'",
+    "en": "Red oak (Aurea Group) 'Aurea'"
+  },
+  "quercus rubra aurea-gruppen bolte s gold": {
+    "scientificName": "Quercus rubra (Aurea-Gruppen) 'Bolte's Gold'",
+    "en": "Red oak (Aurea Group) 'Bolte's Gold'"
+  },
+  "quercus rubra fk backlosa e": {
+    "scientificName": "Quercus rubra fk BÄCKLÖSA E",
+    "en": "Red oak fk BÄCKLÖSA E"
+  },
+  "quercus rubra fk enkoping e": {
+    "scientificName": "Quercus rubra fk ENKÖPING E",
+    "en": "Red oak fk ENKÖPING E"
+  },
+  "quercus sargentii thomas": {
+    "scientificName": "Quercus sargentii 'Thomas'",
+    "en": "Sargent's oak 'Thomas'"
+  },
+  "quercus serrata leon": {
+    "scientificName": "Quercus serrata 'Leon'",
+    "en": "Konara oak 'Leon'"
+  },
+  "quercus shumardii": {
+    "scientificName": "Quercus shumardii",
+    "en": "Shumard oak"
+  },
+  "quercus shumardii mocha lace": {
+    "scientificName": "Quercus shumardii 'Mocha Lace'",
+    "en": "Shumard oak 'Mocha Lace'"
+  },
+  "quercus sp": {
+    "scientificName": "Quercus sp.",
+    "en": "Oak (unknown species or cultivar)"
+  },
+  "quercus stellata": {
+    "scientificName": "Quercus stellata",
+    "en": "Post oak"
+  },
+  "quercus suber sopron": {
+    "scientificName": "Quercus suber 'Sopron'",
+    "en": "Cork oak 'Sopron'"
+  },
+  "quercus variabilis": {
+    "scientificName": "Quercus variabilis",
+    "en": "Chinese cork oak"
+  },
+  "quercus velutina": {
+    "scientificName": "Quercus velutina",
+    "en": "Black oak"
+  },
+  "quercus velutina albertsii": {
+    "scientificName": "Quercus velutina 'Albertsii'",
+    "en": "Black oak 'Albertsii'"
+  },
+  "quercus x bimundorum crimson spire crimschmidt": {
+    "scientificName": "Quercus x bimundorum CRIMSON SPIRE ('Crimschmidt')",
+    "en": "Hybrid oak CRIMSON SPIRE ('Crimschmidt')"
+  },
+  "quercus x bushii seattle trident": {
+    "scientificName": "Quercus x bushii 'Seattle Trident'",
+    "en": "Bush's oak 'Seattle Trident'"
+  },
+  "quercus x hastingsii": {
+    "scientificName": "Quercus x hastingsii",
+    "en": "Hastings oak"
+  },
+  "quercus x hispanica bloemendale": {
+    "scientificName": "Quercus x hispanica 'Bloemendale'",
+    "en": "Lucombe oak 'Bloemendale'"
+  },
+  "quercus x hispanica diversifolia": {
+    "scientificName": "Quercus x hispanica 'Diversifolia'",
+    "en": "Lucombe oak 'Diversifolia'"
+  },
+  "quercus x hispanica fulhamensis": {
+    "scientificName": "Quercus x hispanica 'Fulhamensis'",
+    "en": "Lucombe oak ’Fulhamensis’"
+  },
+  "quercus x hispanica pseudoturneri": {
+    "scientificName": "Quercus x hispanica 'Pseudoturneri'",
+    "en": "Lucombe oak 'Pseudoturneri'"
+  },
+  "quercus x libanerris": {
+    "scientificName": "Quercus x libanerris",
+    "en": "Hybrid oak"
+  },
+  "quercus x macdanielii heritage clemons": {
+    "scientificName": "Quercus x macdanielii HERITAGE ('Clemons')",
+    "en": "Hybrid oak HERITAGE ('Clemons')"
+  },
+  "quercus x macdanielli": {
+    "scientificName": "Quercus x macdanielli",
+    "en": "Hybrid oak"
+  },
+  "quercus x schochiana": {
+    "scientificName": "Quercus x schochiana",
+    "en": "Schoch's oak"
+  },
+  "quercus x streimii kortrijk": {
+    "scientificName": "Quercus x streimii 'Kortrijk'",
+    "en": "Hybrid oak 'Kortrijk'"
+  },
+  "quercus x texana new madrid": {
+    "scientificName": "Quercus x texana 'New Madrid'",
+    "en": "Texas oak 'New Madrid'"
+  },
+  "quercus x warei kindred spirit nadler": {
+    "scientificName": "Quercus x warei KINDRED SPIRIT ('Nadler')",
+    "en": "Hybrid oak KINDRED SPIRIT ('Nadler')"
+  },
+  "quercus x warei regal prince long": {
+    "scientificName": "Quercus x warei REGAL PRINCE ('Long')",
+    "en": "Hybrid oak REGAL PRINCE ('Long')"
+  },
+  "quercus zehra": {
+    "scientificName": "Quercus 'Zehra'",
+    "en": "Oak 'Zehra'"
+  },
+  "rhamnus cathartica": {
+    "scientificName": "Rhamnus cathartica",
+    "en": "Common buckthorn"
+  },
+  "rhamnus cathartica fk toppmyra e": {
+    "scientificName": "Rhamnus cathartica fk TOPPMYRA E",
+    "en": "Common buckthorn fk TOPPMYRA E"
+  },
+  "rhus glabra laciniata": {
+    "scientificName": "Rhus glabra 'Laciniata'",
+    "en": "Smooth sumac 'Laciniata'"
+  },
+  "rhus punjabensis": {
+    "scientificName": "Rhus punjabensis",
+    "en": "Punjab sumac"
+  },
+  "rhus typhina": {
+    "scientificName": "Rhus typhina",
+    "en": "Stag's horn sumac"
+  },
+  "rhus typhina f laciniata dissecta": {
+    "scientificName": "Rhus typhina f. laciniata 'Dissecta'",
+    "en": "Stag's horn sumac f. laciniata 'Dissecta'"
+  },
+  "rhus typhina tiger eyes bailtiger": {
+    "scientificName": "Rhus typhina TIGER EYES ('Bailtiger')",
+    "en": "Stag's horn sumac TIGER EYES ('Bailtiger')"
+  },
+  "robinia casque rose": {
+    "scientificName": "Robinia Casque Rose",
+    "en": "Name under investigation"
+  },
+  "robinia pseudoacacia": {
+    "scientificName": "Robinia pseudoacacia",
+    "en": "Black locust"
+  },
+  "robinia pseudoacacia appalachia": {
+    "scientificName": "Robinia pseudoacacia 'Appalachia'",
+    "en": "Black locust 'Appalachia'"
+  },
+  "robinia pseudoacacia bessoniana": {
+    "scientificName": "Robinia pseudoacacia 'Bessoniana'",
+    "en": "Black locust 'Bessoniana'"
+  },
+  "robinia pseudoacacia frisia": {
+    "scientificName": "Robinia pseudoacacia 'Frisia'",
+    "en": "Black locust 'Frisia'"
+  },
+  "robinia pseudoacacia nyirsegi": {
+    "scientificName": "Robinia pseudoacacia 'Nyirségi'",
+    "en": "Black locust 'Nyirségi'"
+  },
+  "robinia pseudoacacia sandraudiga": {
+    "scientificName": "Robinia pseudoacacia 'Sandraudiga'",
+    "en": "Black locust 'Sandraudiga'"
+  },
+  "robinia pseudoacacia semperflorens": {
+    "scientificName": "Robinia pseudoacacia 'Semperflorens'",
+    "en": "Black locust 'Semperflorens'"
+  },
+  "robinia pseudoacacia umbraculifera": {
+    "scientificName": "Robinia pseudoacacia 'Umbraculifera'",
+    "en": "Black locust 'Umbraculifera'"
+  },
+  "robinia pseudoacacia unifoliola": {
+    "scientificName": "Robinia pseudoacacia 'Unifoliola'",
+    "en": "Black locust 'Unifoliola'"
+  },
+  "robinia sp": {
+    "scientificName": "Robinia sp.",
+    "en": "Locust (unknown species or cultivar)"
+  },
+  "robinia viscosa": {
+    "scientificName": "Robinia viscosa",
+    "en": "Clammy locust"
+  },
+  "robinia x margaretta casque rouge flemor": {
+    "scientificName": "Robinia x margaretta CASQUE ROUGE ('Flemor')",
+    "en": "Hybrid locust CASQUE ROUGE ('Flemor')"
+  },
+  "robinia x slavinii hillieri": {
+    "scientificName": "Robinia x slavinii 'Hillieri'",
+    "en": "Slavin's locust 'Hillieri'"
+  },
+  "salix acutifolia": {
+    "scientificName": "Salix acutifolia",
+    "en": "Sharp-leaf willow"
+  },
+  "salix alba": {
+    "scientificName": "Salix alba",
+    "en": "White willow"
+  },
+  "salix alba benders": {
+    "scientificName": "Salix alba Benders",
+    "en": "Name under investigation"
+  },
+  "salix alba liempde": {
+    "scientificName": "Salix alba 'Liempde'",
+    "en": "White willow 'Liempde'"
+  },
+  "salix alba saba": {
+    "scientificName": "Salix alba 'Saba'",
+    "en": "White willow 'Saba'"
+  },
+  "salix alba var chermesina vinterglod e": {
+    "scientificName": "Salix alba var. chermesina 'Vinterglöd' E",
+    "en": "Name under investigation"
+  },
+  "salix alba var sericea": {
+    "scientificName": "Salix alba var. sericea",
+    "en": "White willow var. sericea"
+  },
+  "salix alba var sericea boden silver e ep salbosi": {
+    "scientificName": "Salix alba var. sericea BODEN SILVER e ('Ep Salbosi')",
+    "en": "White willow var. sericea BODEN SILVER e ('Ep Salbosi')"
+  },
+  "salix babylonica var pekinensis tortuosa": {
+    "scientificName": "Salix babylonica var. pekinensis 'Tortuosa'",
+    "en": "Weeping willow var. pekinensis 'Tortuosa'"
+  },
+  "salix caprea": {
+    "scientificName": "Salix caprea",
+    "en": "Goat willow"
+  },
+  "salix caprea mas": {
+    "scientificName": "Salix caprea MAS",
+    "en": "Goat willow MAS"
+  },
+  "salix eleagnos angustifolia": {
+    "scientificName": "Salix eleagnos 'Angustifolia'",
+    "en": "Rosemary willow 'Angustifolia'"
+  },
+  "salix euxina": {
+    "scientificName": "Salix euxina",
+    "en": "Brittle willow"
+  },
+  "salix euxina bullata": {
+    "scientificName": "Salix euxina 'Bullata'",
+    "en": "Brittle willow 'Bullata'"
+  },
+  "salix pendulina f salamonii oeresundiana syn salix alba oresund": {
+    "scientificName": "Salix pendulina f. salamonii 'Oeresundiana' (syn. Salix alba ÖRESUND)",
+    "en": "Wisconsin weeping willow f. salamonii 'Oeresundiana' (syn. Salix alba ÖRESUND)"
+  },
+  "salix pendulina f salamonii vitellina-tristis syn salix alba tristis": {
+    "scientificName": "Salix pendulina f. salamonii 'Vitellina-Tristis' (syn. Salix alba 'Tristis')",
+    "en": "Wisconsin weeping willow f. salamonii 'Vitellina-Tristis' (syn. Salix alba 'Tristis')"
+  },
+  "salix pentandra": {
+    "scientificName": "Salix pentandra",
+    "en": "Bay willow"
+  },
+  "salix phylicifolia": {
+    "scientificName": "Salix phylicifolia",
+    "en": "Name under investigation"
+  },
+  "salix sp": {
+    "scientificName": "Salix sp.",
+    "en": "Willow (unknown species or cultivar)"
+  },
+  "salix udensis": {
+    "scientificName": "Salix udensis",
+    "en": "Japanese fantail willow"
+  },
+  "salix viminalis": {
+    "scientificName": "Salix viminalis",
+    "en": "Osier"
+  },
+  "salix x fragilis f vitellina": {
+    "scientificName": "Salix x fragilis f. vitellina",
+    "en": "Crack willow f. vitellina"
+  },
+  "salix x fragilis f vitellina britzensis": {
+    "scientificName": "Salix x fragilis f. vitellina 'Britzensis'",
+    "en": "Crack willow f. vitellina 'Britzensis'"
+  },
+  "salix x fragilis f vitellina vinterglod e": {
+    "scientificName": "Salix x fragilis f. vitellina 'Vinterglöd' E",
+    "en": "Crack willow f. vitellina 'Vinterglöd’ E"
+  },
+  "salix x pendulina elegantissima": {
+    "scientificName": "Salix x pendulina 'Elegantissima'",
+    "en": "Wisconsin weeping willow 'Elegantissima'"
+  },
+  "salix x pendulina f salamonii chrysocoma syn salix x sepulcralis chrysocoma": {
+    "scientificName": "Salix x pendulina f. salamonii 'Chrysocoma' (syn. Salix x sepulcralis 'Chrysocoma')",
+    "en": "Wisconsin weeping willow f. salamonii 'Chrysocoma' (syn. Salix x sepulcralis 'Chrysocoma')"
+  },
+  "salix x pendulina f salamonii sepulcralis syn salix x sepulcralis": {
+    "scientificName": "Salix x pendulina f. salamonii 'Sepulcralis' (syn. Salix x sepulcralis)",
+    "en": "Wisconsin weeping willow f. salamonii 'Sepulcralis' (syn. Salix x sepulcralis)"
+  },
+  "salix x pendulina f salamonii vitelina-tristis resistenta syn salix x sepulcralis tristis resistenta": {
+    "scientificName": "Salix x pendulina f. salamonii 'Vitelina-Tristis' 'Resistenta' (syn. Salix x sepulcralis 'Tristis Resistenta')",
+    "en": "Wisconsin weeping willow f. salamonii 'Vitelina-Tristis' 'Resistenta' (syn. Salix x sepulcralis 'Tristis Resistenta')"
+  },
+  "salix x sepulcralis chrysocoma": {
+    "scientificName": "Salix x sepulcralis 'Chrysocoma'",
+    "en": "Name under investigation"
+  },
+  "salix x sepulcralis tristis": {
+    "scientificName": "Salix x sepulcralis tristis",
+    "en": "Name under investigation"
+  },
+  "sambucus nigra": {
+    "scientificName": "Sambucus nigra",
+    "en": "Elder"
+  },
+  "sambucus nigra f porphyrophylla black lace eva": {
+    "scientificName": "Sambucus nigra f. porphyrophylla BLACK LACE ('Eva')",
+    "en": "Elder f. porphyrophylla BLACK LACE ('Eva')"
+  },
+  "sambucus nigra fk balsta e": {
+    "scientificName": "Sambucus nigra fk BÅLSTA E",
+    "en": "Elder fk BÅLSTA E"
+  },
+  "sequoia sempervirens": {
+    "scientificName": "Sequoia sempervirens",
+    "en": "Coast redwood"
+  },
+  "sequoia sempervirens martin": {
+    "scientificName": "Sequoia sempervirens 'Martin'",
+    "en": "Coast redwood 'Martin'"
+  },
+  "sequoia sempervirens winter blue": {
+    "scientificName": "Sequoia sempervirens winter blue",
+    "en": "Name under investigation"
+  },
+  "sequoia sempervirens xeno": {
+    "scientificName": "Sequoia sempervirens xeno",
+    "en": "Name under investigation"
+  },
+  "sequoiadendron giganteum": {
+    "scientificName": "Sequoiadendron giganteum",
+    "en": "Giant sequoia"
+  },
+  "sequoiadendron giganteum glaucum": {
+    "scientificName": "Sequoiadendron giganteum 'Glaucum'",
+    "en": "Giant sequoia 'Glaucum'"
+  },
+  "sequoiadendron giganteum healthy mammoth": {
+    "scientificName": "Sequoiadendron giganteum 'Healthy Mammoth'",
+    "en": "Giant sequoia 'Healthy Mammoth'"
+  },
+  "sorbus alnifolia": {
+    "scientificName": "Sorbus alnifolia",
+    "en": "Korean whitebeam"
+  },
+  "sorbus alnifolia var submolis": {
+    "scientificName": "Sorbus alnifolia var submolis",
+    "en": "Name under investigation"
+  },
+  "sorbus alnifolia var sumbolis": {
+    "scientificName": "Sorbus Alnifolia var Sumbolis",
+    "en": "Name under investigation"
+  },
+  "sorbus americana": {
+    "scientificName": "Sorbus americana",
+    "en": "American mountain ash"
+  },
+  "sorbus aria": {
+    "scientificName": "Sorbus aria",
+    "en": "Common whitebeam"
+  },
+  "sorbus aria gigantea": {
+    "scientificName": "Sorbus aria 'Gigantea'",
+    "en": "Common whitebeam 'Gigantea'"
+  },
+  "sorbus aria lutescens": {
+    "scientificName": "Sorbus aria 'Lutescens'",
+    "en": "Common whitebeam 'Lutescens'"
+  },
+  "sorbus aria majestica": {
+    "scientificName": "Sorbus aria 'Majestica'",
+    "en": "Common whitebeam 'Majestica'"
+  },
+  "sorbus astrid": {
+    "scientificName": "Sorbus 'Astrid'",
+    "en": "Rowan 'Astrid'"
+  },
+  "sorbus aucuparia": {
+    "scientificName": "Sorbus aucuparia",
+    "en": "Rowan"
+  },
+  "sorbus aucuparia fastigiata": {
+    "scientificName": "Sorbus aucuparia 'Fastigiata'",
+    "en": "Rowan 'Fastigiata'"
+  },
+  "sorbus aucuparia fk vasteraker e": {
+    "scientificName": "Sorbus aucuparia fk VÄSTERÅKER E",
+    "en": "Rowan fk VÄSTERÅKER E"
+  },
+  "sorbus aucuparia var edulis": {
+    "scientificName": "Sorbus aucuparia var. edulis",
+    "en": "Rowan var. edulis"
+  },
+  "sorbus austriaca fk gottsunda e": {
+    "scientificName": "Sorbus austriaca fk GOTTSUNDA E",
+    "en": "Austrian whitebeam fk GOTTSUNDA E"
+  },
+  "sorbus commixta": {
+    "scientificName": "Sorbus commixta",
+    "en": "Japanese rowan"
+  },
+  "sorbus commixta-gruppen birgitta": {
+    "scientificName": "Sorbus (Commixta-Gruppen) 'Birgitta'",
+    "en": "Rowan (Commixta Group) 'Birgitta'"
+  },
+  "sorbus decora": {
+    "scientificName": "Sorbus decora",
+    "en": "Showy mountain ash"
+  },
+  "sorbus domestica": {
+    "scientificName": "Sorbus domestica",
+    "en": "Service tree"
+  },
+  "sorbus incana": {
+    "scientificName": "Sorbus incana",
+    "en": "Grey whitebeam"
+  },
+  "sorbus incana e": {
+    "scientificName": "Sorbus incana E",
+    "en": "Grey whitebeam E"
+  },
+  "sorbus intermedia": {
+    "scientificName": "Sorbus intermedia",
+    "en": "Swedish whitebeam"
+  },
+  "sorbus intermedia brouwers": {
+    "scientificName": "Sorbus intermedia 'Brouwers'",
+    "en": "Swedish whitebeam 'Brouwers'"
+  },
+  "sorbus intermedia e": {
+    "scientificName": "Sorbus intermedia E",
+    "en": "Swedish whitebeam E"
+  },
+  "sorbus intermedia fk bjorksater e": {
+    "scientificName": "Sorbus intermedia fk BJÖRKSÄTER E",
+    "en": "Swedish whitebeam fk BJÖRKSÄTER E"
+  },
+  "sorbus intermedia fk norrkoping": {
+    "scientificName": "Sorbus intermedia fk NORRKÖPING",
+    "en": "Swedish whitebeam fk NORRKÖPING"
+  },
+  "sorbus koehneana": {
+    "scientificName": "Sorbus koehneana",
+    "en": "Koehne's rowan"
+  },
+  "sorbus mougeotii": {
+    "scientificName": "Sorbus mougeotii",
+    "en": "Mougeot's whitebeam"
+  },
+  "sorbus rosmari": {
+    "scientificName": "Sorbus 'Rosmari'",
+    "en": "Rowan 'Rosmari'"
+  },
+  "sorbus sp": {
+    "scientificName": "Sorbus sp.",
+    "en": "Rowan or whitebeam (unknown species or cultivar)"
+  },
+  "sorbus torminalis": {
+    "scientificName": "Sorbus torminalis",
+    "en": "Wild service tree"
+  },
+  "sorbus ulleungensis": {
+    "scientificName": "Sorbus ulleungensis",
+    "en": "Ulleungdo rowan"
+  },
+  "sorbus ulleungensis dodong": {
+    "scientificName": "Sorbus ulleungensis 'Dodong'",
+    "en": "Ulleungdo rowan 'Dodong'"
+  },
+  "sorbus ulleungensis dodong e": {
+    "scientificName": "Sorbus ulleungensis 'Dodong' E",
+    "en": "Ulleungdo rowan 'Dodong' E"
+  },
+  "sorbus ulleungensis legend erik e": {
+    "scientificName": "Sorbus ulleungensis LEGEND ('Erik') E",
+    "en": "Ulleungdo rowan LEGEND ('Erik') E"
+  },
+  "sorbus vilmorinii": {
+    "scientificName": "Sorbus vilmorinii",
+    "en": "Vilmorin's rowan"
+  },
+  "sorbus x thuringiaca fastigiata": {
+    "scientificName": "Sorbus x thuringiaca 'Fastigiata'",
+    "en": "Bastard service tree 'Fastigiata'"
+  },
+  "stewartia pseudocamellia": {
+    "scientificName": "Stewartia pseudocamellia",
+    "en": "Japanese stewartia"
+  },
+  "stewartia rostrata": {
+    "scientificName": "Stewartia rostrata",
+    "en": "Beaked stewartia"
+  },
+  "styphnolobium japonicum": {
+    "scientificName": "Styphnolobium japonicum",
+    "en": "Japanese pagoda tree"
+  },
+  "styphnolobium japonicum golden standard": {
+    "scientificName": "Styphnolobium japonicum 'Golden Standard'",
+    "en": "Japanese pagoda tree 'Golden Standard'"
+  },
+  "styphnolobium japonicum millstone halka": {
+    "scientificName": "Styphnolobium japonicum MILLSTONE ('Halka')",
+    "en": "Japanese pagoda tree MILLSTONE ('Halka')"
+  },
+  "styphnolobium japonicum princeton upright fleright": {
+    "scientificName": "Styphnolobium japonicum PRINCETON UPRIGHT ('Fleright')",
+    "en": "Japanese pagoda tree PRINCETON UPRIGHT ('Fleright')"
+  },
+  "styphnolobium japonicum regent": {
+    "scientificName": "Styphnolobium japonicum 'Regent'",
+    "en": "Japanese pagoda tree 'Regent'"
+  },
+  "sycopsis sinensis": {
+    "scientificName": "Sycopsis sinensis",
+    "en": "Chinese fig hazel"
+  },
+  "syringa komarowii subsp reflexa": {
+    "scientificName": "Syringa komarowii subsp. reflexa",
+    "en": "Komarov's lilac subsp. reflexa"
+  },
+  "syringa reticulata fk angbatsangen": {
+    "scientificName": "Syringa reticulata fk ÅNGBÅTSÄNGEN",
+    "en": "Japanese tree lilac fk ÅNGBÅTSÄNGEN"
+  },
+  "syringa reticulata ivory silk": {
+    "scientificName": "Syringa reticulata 'Ivory Silk'",
+    "en": "Japanese tree lilac 'Ivory Silk'"
+  },
+  "syringa reticulata ssp pekinensis beijing gold": {
+    "scientificName": "Syringa reticulata ssp. pekinensis 'Beijing Gold'",
+    "en": "Japanese tree lilac ssp. pekinensis 'Beijing Gold'"
+  },
+  "syringa reticulata ssp pekinensis china snow morton": {
+    "scientificName": "Syringa reticulata ssp. pekinensis CHINA SNOW ('Morton')",
+    "en": "Japanese tree lilac ssp. pekinensis CHINA SNOW ('Morton')"
+  },
+  "syringa reticulata ssp pekinensis gimborn s china pearl": {
+    "scientificName": "Syringa reticulata ssp. pekinensis 'Gimborn's China Pearl'",
+    "en": "Japanese tree lilac ssp. pekinensis ’Gimborn’s China Pearl’"
+  },
+  "syringa sp": {
+    "scientificName": "Syringa sp.",
+    "en": "Lilac (unknown species or cultivar)"
+  },
+  "syringa vulgaris": {
+    "scientificName": "Syringa vulgaris",
+    "en": "Common lilac"
+  },
+  "syringa vulgaris andenken an ludwig spath": {
+    "scientificName": "Syringa vulgaris 'Andenken an Ludwig Späth'",
+    "en": "Common lilac 'Andenken an Ludwig Späth'"
+  },
+  "syringa vulgaris beauty of moscow krasavitsa moskvy": {
+    "scientificName": "Syringa vulgaris BEAUTY OF MOSCOW ('Krasavitsa Moskvy')",
+    "en": "Common lilac BEAUTY OF MOSCOW ('Krasavitsa Moskvy')"
+  },
+  "syringa vulgaris f alba fk veberod e": {
+    "scientificName": "Syringa vulgaris f. alba fk VEBERÖD E",
+    "en": "Common lilac f. alba fk VEBERÖD E"
+  },
+  "syringa vulgaris katherine havemeyer": {
+    "scientificName": "Syringa vulgaris 'Katherine Havemeyer'",
+    "en": "Common lilac 'Katherine Havemeyer'"
+  },
+  "syringa vulgaris mme lemoine": {
+    "scientificName": "Syringa vulgaris 'Mme Lemoine'",
+    "en": "Common lilac 'Mme Lemoine'"
+  },
+  "syringa vulgaris norrfjarden": {
+    "scientificName": "Syringa vulgaris 'Norrfjärden'",
+    "en": "Common lilac 'Norrfjärden'"
+  },
+  "syringa vulgaris president grevy": {
+    "scientificName": "Syringa vulgaris 'Président Grévy'",
+    "en": "Common lilac 'Président Grévy'"
+  },
+  "syringa x chinensis": {
+    "scientificName": "Syringa x chinensis",
+    "en": "Chinese lilac"
+  },
+  "syringa x chinensis saugeana": {
+    "scientificName": "Syringa x chinensis 'Saugeana'",
+    "en": "Chinese lilac ’Saugeana’"
+  },
+  "tamarix parviflora": {
+    "scientificName": "Tamarix parviflora",
+    "en": "Small-flowered tamarisk"
+  },
+  "tamarix ramosissima pink cascade": {
+    "scientificName": "Tamarix ramosissima 'Pink Cascade'",
+    "en": "Salt cedar 'Pink Cascade'"
+  },
+  "taxodium distichum": {
+    "scientificName": "Taxodium distichum",
+    "en": "Swamp cypress"
+  },
+  "taxodium distichum shawnee brave mickelson": {
+    "scientificName": "Taxodium distichum SHAWNEE BRAVE ('Mickelson')",
+    "en": "Swamp cypress SHAWNEE BRAVE ('Mickelson')"
+  },
+  "taxus baccata": {
+    "scientificName": "Taxus baccata",
+    "en": "Yew"
+  },
+  "taxus baccata dovastoniana": {
+    "scientificName": "Taxus baccata 'Dovastoniana'",
+    "en": "Yew 'Dovastoniana'"
+  },
+  "taxus baccata fastigiata": {
+    "scientificName": "Taxus baccata 'Fastigiata'",
+    "en": "Yew 'Fastigiata'"
+  },
+  "taxus baccata fastigiata robusta": {
+    "scientificName": "Taxus baccata 'Fastigiata Robusta'",
+    "en": "Yew 'Fastigiata Robusta'"
+  },
+  "taxus baccata splendor select": {
+    "scientificName": "Taxus baccata 'Splendor Select'",
+    "en": "Yew 'Splendor Select'"
+  },
+  "taxus sp": {
+    "scientificName": "Taxus sp.",
+    "en": "Yew (unknown species or cultivar)"
+  },
+  "tetradium daniellii": {
+    "scientificName": "Tetradium daniellii",
+    "en": "Bee-bee tree"
+  },
+  "thuja koraiensis kjole e eplkjo": {
+    "scientificName": "Thuja koraiensis KJÖLE E ('Eplkjö')",
+    "en": "Korean thuja KJÖLE E ('Eplkjö')"
+  },
+  "thuja occidentalis": {
+    "scientificName": "Thuja occidentalis",
+    "en": "White cedar"
+  },
+  "thuja occidentalis brabant": {
+    "scientificName": "Thuja occidentalis 'Brabant'",
+    "en": "White cedar 'Brabant'"
+  },
+  "thuja occidentalis fastigiata": {
+    "scientificName": "Thuja occidentalis 'Fastigiata'",
+    "en": "White cedar 'Fastigiata'"
+  },
+  "thuja plicata": {
+    "scientificName": "Thuja plicata",
+    "en": "Western red cedar"
+  },
+  "thuja plicata excelsa": {
+    "scientificName": "Thuja plicata 'Excelsa'",
+    "en": "Western red cedar 'Excelsa'"
+  },
+  "thuja plicata martin": {
+    "scientificName": "Thuja plicata 'Martin'",
+    "en": "Western red cedar ’Martin'"
+  },
+  "thuja sp": {
+    "scientificName": "Thuja sp.",
+    "en": "Thuja (unknown species or cultivar)"
+  },
+  "thujopsis dolobrata": {
+    "scientificName": "Thujopsis dolobrata",
+    "en": "Hiba"
+  },
+  "tilia cordata": {
+    "scientificName": "Tilia cordata",
+    "en": "Small-leaved lime"
+  },
+  "tilia cordata bohlje": {
+    "scientificName": "Tilia cordata 'Böhlje'",
+    "en": "Small-leaved lime 'Böhlje'"
+  },
+  "tilia cordata greenspire": {
+    "scientificName": "Tilia cordata 'Greenspire'",
+    "en": "Small-leaved lime 'Greenspire'"
+  },
+  "tilia cordata linn elin e": {
+    "scientificName": "Tilia cordata LINN ('Elin') E",
+    "en": "Small-leaved lime LINN ('Elin') E"
+  },
+  "tilia cordata rancho": {
+    "scientificName": "Tilia cordata 'Rancho'",
+    "en": "Small-leaved lime 'Rancho'"
+  },
+  "tilia henryana": {
+    "scientificName": "Tilia henryana",
+    "en": "Henry's lime"
+  },
+  "tilia mongolica": {
+    "scientificName": "Tilia mongolica",
+    "en": "Mongolian lime"
+  },
+  "tilia mongolica buda": {
+    "scientificName": "Tilia mongolica 'Buda'",
+    "en": "Mongolian lime 'Buda'"
+  },
+  "tilia platyphyllos": {
+    "scientificName": "Tilia platyphyllos",
+    "en": "Large-leaved lime"
+  },
+  "tilia platyphyllos orebro": {
+    "scientificName": "Tilia platyphyllos 'Örebro'",
+    "en": "Large-leaved lime 'Örebro'"
+  },
+  "tilia sp": {
+    "scientificName": "Tilia sp.",
+    "en": "Lime (unknown species or cultivar)"
+  },
+  "tilia tomentosa": {
+    "scientificName": "Tilia tomentosa",
+    "en": "Silver lime"
+  },
+  "tilia tomentosa brabant": {
+    "scientificName": "Tilia tomentosa 'Brabant'",
+    "en": "Silver lime 'Brabant'"
+  },
+  "tilia tomentosa doornik": {
+    "scientificName": "Tilia tomentosa 'Doornik'",
+    "en": "Silver lime 'Doornik'"
+  },
+  "tilia tomentosa pendula": {
+    "scientificName": "Tilia tomentosa 'Pendula'",
+    "en": "Silver lime 'Pendula'"
+  },
+  "tilia tomentosa sterling": {
+    "scientificName": "Tilia tomentosa 'Sterling'",
+    "en": "Silver lime 'Sterling'"
+  },
+  "tilia tomentosa szeleste": {
+    "scientificName": "Tilia tomentosa 'Szeleste'",
+    "en": "Silver lime 'Szeleste'"
+  },
+  "tilia x europaea": {
+    "scientificName": "Tilia x europaea",
+    "en": "Common lime"
+  },
+  "tilia x europaea euchlora": {
+    "scientificName": "Tilia x europaea 'Euchlora'",
+    "en": "Common lime 'Euchlora'"
+  },
+  "tilia x europaea kristina eleonora": {
+    "scientificName": "Tilia x europaea KRISTINA ('Eleonora')",
+    "en": "Common lime KRISTINA ('Eleonora')"
+  },
+  "tilia x europaea ovedskloster": {
+    "scientificName": "Tilia x europaea 'Övedskloster'",
+    "en": "Common lime 'Övedskloster'"
+  },
+  "tilia x europaea pallida": {
+    "scientificName": "Tilia x europaea 'Pallida'",
+    "en": "Common lime 'Pallida'"
+  },
+  "tilia x europaea siivonen": {
+    "scientificName": "Tilia x europaea 'Siivonen'",
+    "en": "Common lime ’Siivonen’"
+  },
+  "tilia x europaea zwarte linde": {
+    "scientificName": "Tilia x europaea 'Zwarte Linde'",
+    "en": "Common lime 'Zwarte Linde'"
+  },
+  "toona sinensis": {
+    "scientificName": "Toona sinensis",
+    "en": "Chinese mahogany"
+  },
+  "toona sinensis flamingo": {
+    "scientificName": "Toona sinensis 'Flamingo'",
+    "en": "Chinese mahogany 'Flamingo'"
+  },
+  "tsuga canadensis": {
+    "scientificName": "Tsuga canadensis",
+    "en": "Eastern hemlock"
+  },
+  "tsuga diversifolia fk mustila e": {
+    "scientificName": "Tsuga diversifolia fk MUSTILA E",
+    "en": "Northern Japanese hemlock fk MUSTILA E"
+  },
+  "tsuga heterophylla fk sodra hagunda e": {
+    "scientificName": "Tsuga heterophylla fk SÖDRA HAGUNDA E",
+    "en": "Western hemlock fk SÖDRA HAGUNDA E"
+  },
+  "ulmus columella": {
+    "scientificName": "Ulmus 'Columella'",
+    "en": "Name under investigation"
+  },
+  "ulmus fiorente": {
+    "scientificName": "Ulmus 'Fiorente'",
+    "en": "Elm 'Fiorente'"
+  },
+  "ulmus glabra": {
+    "scientificName": "Ulmus glabra",
+    "en": "Wych elm"
+  },
+  "ulmus glabra camperdownii": {
+    "scientificName": "Ulmus glabra 'Camperdownii'",
+    "en": "Wych elm 'Camperdownii'"
+  },
+  "ulmus laevis": {
+    "scientificName": "Ulmus laevis",
+    "en": "European white elm"
+  },
+  "ulmus minor": {
+    "scientificName": "Ulmus minor",
+    "en": "Field elm"
+  },
+  "ulmus minor hoersholmiensis": {
+    "scientificName": "Ulmus minor 'Hoersholmiensis'",
+    "en": "Field elm 'Hoersholmiensis'"
+  },
+  "ulmus minor var suberosa": {
+    "scientificName": "Ulmus minor var. suberosa",
+    "en": "Field elm var. suberosa"
+  },
+  "ulmus new horizon": {
+    "scientificName": "Ulmus 'New Horizon'",
+    "en": "Elm 'New Horizon'"
+  },
+  "ulmus rebona": {
+    "scientificName": "Ulmus 'Rebona'",
+    "en": "Elm 'Rebona'"
+  },
+  "ulmus regal": {
+    "scientificName": "Ulmus 'Regal'",
+    "en": "Elm 'Regal'"
+  },
+  "ulmus sapporo autumn gold": {
+    "scientificName": "Ulmus 'Sapporo Autumn Gold'",
+    "en": "Elm 'Sapporo Autumn Gold'"
+  },
+  "ulmus sp": {
+    "scientificName": "Ulmus sp.",
+    "en": "Elm (unknown species or cultivar)"
+  },
+  "viburnum lantana": {
+    "scientificName": "Viburnum lantana",
+    "en": "Wayfaring tree"
+  },
+  "viburnum opolus fk toppmyra e": {
+    "scientificName": "Viburnum opolus fk TOPPMYRA E",
+    "en": "Guelder rose fk TOPPMYRA E"
+  },
+  "viburnum rhytidophyllum": {
+    "scientificName": "Viburnum rhytidophyllum",
+    "en": "Leatherleaf viburnum"
+  },
+  "viburnum sp": {
+    "scientificName": "Viburnum sp.",
+    "en": "Viburnum (unknown species or cultivar)"
+  },
+  "x chitalpa tashkentensis morning cloud": {
+    "scientificName": "x Chitalpa tashkentensis 'Morning Cloud'",
+    "en": "Chitalpa 'Morning Cloud'"
+  },
+  "x chitalpa tashkentensis pink dawn": {
+    "scientificName": "x Chitalpa tashkentensis 'Pink Dawn'",
+    "en": "Chitalpa 'Pink Dawn'"
+  },
+  "x chitalpa tashkentensis summer bells minsum": {
+    "scientificName": "x Chitalpa tashkentensis SUMMER BELLS ('Minsum')",
+    "en": "Chitalpa SUMMER BELLS ('Minsum')"
+  },
+  "x cupressocyparis leylandii": {
+    "scientificName": "x Cupressocyparis leylandii",
+    "en": "Leyland cypress"
+  },
+  "x cupressocyparis leylandii blue jeans": {
+    "scientificName": "x Cupressocyparis leylandii 'Blue Jeans'",
+    "en": "Leyland cypress 'Blue Jeans'"
+  },
+  "x cupressocyparis leylandii typ 2001": {
+    "scientificName": "x Cupressocyparis leylandii 'Typ 2001'",
+    "en": "Leyland cypress 'Typ 2001'"
+  },
+  "x sycoparrotia semidecidua purple haze": {
+    "scientificName": "x Sycoparrotia semidecidua 'Purple Haze'",
+    "en": "Sycoparrotia 'Purple Haze'"
+  },
+  "xanthocyparis nootkatensis": {
+    "scientificName": "Xanthocyparis nootkatensis",
+    "en": "Nootka cypress"
+  },
+  "xanthocyparis nootkatensis glauca": {
+    "scientificName": "Xanthocyparis nootkatensis 'Glauca'",
+    "en": "Nootka cypress 'Glauca'"
+  },
+  "xanthocyparis nootkatensis pendula": {
+    "scientificName": "Xanthocyparis nootkatensis 'Pendula'",
+    "en": "Nootka cypress 'Pendula'"
+  },
+  "zelkova carpinifolia": {
+    "scientificName": "Zelkova carpinifolia",
+    "en": "Caucasian zelkova"
+  },
+  "zelkova schneideriana": {
+    "scientificName": "Zelkova schneideriana",
+    "en": "Schneider's zelkova"
+  },
+  "zelkova serrata": {
+    "scientificName": "Zelkova serrata",
+    "en": "Japanese zelkova"
+  },
+  "zelkova serrata fastigiata": {
+    "scientificName": "Zelkova serrata 'Fastigiata'",
+    "en": "Japanese zelkova 'Fastigiata'"
+  },
+  "zelkova serrata green vase flekova": {
+    "scientificName": "Zelkova serrata GREEN VASE ('Flekova')",
+    "en": "Japanese zelkova GREEN VASE ('Flekova')"
+  },
+  "zelkova serrata sartori": {
+    "scientificName": "Zelkova serrata 'Sartori'",
+    "en": "Japanese zelkova 'Sartori'"
+  },
+  "zelkova serrata urban ruby": {
+    "scientificName": "Zelkova serrata 'Urban Ruby'",
+    "en": "Japanese zelkova 'Urban Ruby'"
+  },
+  "zelkova serrata village green": {
+    "scientificName": "Zelkova serrata 'Village Green'",
+    "en": "Japanese zelkova 'Village Green'"
+  },
+  "zelkova sinica": {
+    "scientificName": "Zelkova sinica",
+    "en": "Chinese zelkova"
+  },
+  "under_investigation": {
+    "scientificName": "under_investigation",
+    "en": "Name under investigation"
+  }
+}

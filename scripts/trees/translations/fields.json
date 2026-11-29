@@ -1,0 +1,118 @@
+{
+  "category": {
+    "deciduous": {
+      "sv": "Lövträd",
+      "en": "Deciduous tree"
+    },
+    "conifer": {
+      "sv": "Barrträd",
+      "en": "Conifer"
+    }
+  },
+  "ground_cover": {
+    "grass": {
+      "sv": "Gräs",
+      "en": "Grass"
+    },
+    "planting": {
+      "sv": "Plantering",
+      "en": "Planting bed"
+    },
+    "meadow": {
+      "sv": "Naturmark/äng",
+      "en": "Natural ground/meadow"
+    },
+    "gravel": {
+      "sv": "Grus/stenmjöl",
+      "en": "Gravel/stone dust"
+    },
+    "stone-paving": {
+      "sv": "Stenbeläggning",
+      "en": "Stone paving"
+    },
+    "asphalt": {
+      "sv": "Asfalt",
+      "en": "Asphalt"
+    },
+    "bark-mulch": {
+      "sv": "Täckbark",
+      "en": "Bark mulch"
+    },
+    "bare-soil": {
+      "sv": "Öppen jord",
+      "en": "Bare soil"
+    },
+    "tree-grate": {
+      "sv": "Markgaller",
+      "en": "Tree grate"
+    },
+    "planter": {
+      "sv": "Odlingskärl",
+      "en": "Planter"
+    },
+    "permeable-asphalt": {
+      "sv": "Permeabel asfalt",
+      "en": "Permeable asphalt"
+    }
+  },
+  "origin": {
+    "exotic": {
+      "sv": "Exotiskt",
+      "en": "Exotic"
+    },
+    "nordic": {
+      "sv": "Nordiskt",
+      "en": "Nordic"
+    }
+  },
+  "type": {
+    "park": {
+      "sv": "Träd i parkmiljö",
+      "en": "Park tree"
+    },
+    "street": {
+      "sv": "Träd i gatumiljö",
+      "en": "Street tree"
+    },
+    "stand": {
+      "sv": "Träd- och buskbestånd",
+      "en": "Tree and shrub stand"
+    },
+    "pollard-willow": {
+      "sv": "Stubbpil",
+      "en": "Pollarded willow"
+    },
+    "fruit": {
+      "sv": "Fruktträd",
+      "en": "Fruit tree"
+    },
+    "restored-pollard": {
+      "sv": "Återhamlat träd",
+      "en": "Restored pollard"
+    },
+    "pildammsparken-sightline": {
+      "sv": "Träd i pildammsparken, siktlinje",
+      "en": "Pildammsparken sightline tree"
+    },
+    "arcade-pruned": {
+      "sv": "Träd, arkadklippt",
+      "en": "Arcade-pruned tree"
+    },
+    "topiary": {
+      "sv": "Träd formklippt",
+      "en": "Topiary tree"
+    },
+    "urn": {
+      "sv": "Träd i urna",
+      "en": "Tree in urn"
+    },
+    "knuckle-pollard": {
+      "sv": "Träd knuthamlat",
+      "en": "Knuckle-pollarded tree"
+    },
+    "special-value": {
+      "sv": "Träd särskilt skyddsvärda",
+      "en": "Tree of special conservation value"
+    }
+  }
+}

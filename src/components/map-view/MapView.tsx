@@ -7,6 +7,7 @@ import { layers, namedFlavor } from '@protomaps/basemaps';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
 import { publicUrl } from '../../utils/public-url.ts';
+import { treesStyle } from './trees.ts';
 
 // Lets sources use `pmtiles://` URLs.
 const protocol = new Protocol();
@@ -42,9 +43,13 @@ export function MapView() {
             url: `pmtiles://${publicUrl('malmo.pmtiles')}`,
             attribution: '© OpenStreetMap',
           },
+          ...treesStyle.sources,
         },
 
-        layers: layers('protomaps', namedFlavor('light'), { lang: 'en' }),
+        layers: [
+          ...layers('protomaps', namedFlavor('light'), { lang: 'en' }),
+          ...treesStyle.layers,
+        ],
       },
     });
     return () => map.remove(); // cleanup also keeps StrictMode's double mount safe

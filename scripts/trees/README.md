@@ -43,22 +43,43 @@ App text (buttons, headings, vitality labels) lives in `src/locales/`, not here.
    - Rename properties, translate values into codes, run `parse`.
    - Split into tile fields and detail fields.
 3. Collect the Swedish name for each `scientific_name` from `svenskt namn`.
-4. Write `data/output/trees.geojson`, the detail chunks, the locale files and `meta.json`.
-5. Report, and stop with an error if there are any:
-   - Values with no translation code.
-   - Scientific names with no entry in `scientific_name.json`.
-   - A scientific name with more than one Swedish name.
-6. Build the tiles with tippecanoe (installed separately):
+4. Report problems (see Checks). If there are any, stop without writing anything.
+5. Write `data/output/trees.geojson`, the detail chunks, the locale files and `meta.json`.
+6. Build the tiles with `pnpm tiles:trees` (tippecanoe, installed separately):
 
-   ```sh
-   tippecanoe -o public/data/trees.pmtiles -l trees -zg \
-     --drop-densest-as-needed --extend-zooms-if-still-dropping --force \
-     scripts/trees/data/output/trees.geojson
-   ```
+   - `-l trees`: layer name, used as `source-layer` in the map style.
+   - `-Z10 -z14`: zoom 10 (the map's `minZoom`) to 14. MapLibre stretches z14 up to the map's `maxZoom`.
+   - `-r1 --drop-densest-as-needed`: keep every tree, and thin the densest areas only where a tile gets too big.
+   - `--extend-zooms-if-still-dropping`: safety net if z14 tiles ever get too big.
+   - `-x id`: drop the `id` property; it's already the feature id (`feature.id` in MapLibre).
+   - `--force`: overwrite the old file.
+
+## Checks
+
+Nothing is written if any of these fail.
+
+Stops straight away:
+
+- No input file at `data/input/trad.geojson`.
+- A file is not valid JSON (input or translations).
+- The input is not a GeoJSON FeatureCollection.
+- `fields.json` is missing a section, or an entry has no `sv`, or uses the same `sv` twice.
+- `scientific_name.json` has an entry with no `scientificName`, or two entries with the same `scientificName`.
+- A property in `properties.ts` is not in the data (has the city renamed it?).
+
+Listed together at the end of the run:
+
+- A tree with a missing or invalid `objnr`, or an `objnr` used by more than one tree.
+- A tree that is not a point with coordinates.
+- A value with no code in `fields.json`.
+- A scientific name with no entry in `scientific_name.json`.
+- A scientific name with more than one Swedish name.
+
+Warning only (still writes): new properties in the data that the script doesn't use.
 
 ## Output fields
 
-Tiles: `id`, `scientific_name`, `category`, `crown_diameter_m`.
+Tiles: `scientific_name`, `category`, `crown_diameter_m`. The tree id is the feature id.
 
 Details: `type`, `vitality`, `ground_cover`, `origin`, `planting_year`, `trunk_diameter_cm`, `survey_date`.
 
@@ -69,4 +90,4 @@ Details: `type`, `vitality`, `ground_cover`, `origin`, `planting_year`, `trunk_d
 1. Replace `data/input/trad.geojson` with the new export.
 2. Run the script: `pnpm import:trees`.
 3. Fix anything in the report by editing `translations/`, then run it again.
-4. Run tippecanoe.
+4. Build the tiles: `pnpm tiles:trees`.

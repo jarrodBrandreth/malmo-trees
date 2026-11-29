@@ -26,7 +26,7 @@ export function MapView() {
       center: [13.0, 55.605],
       zoom: 12,
       minZoom: 10, // don't zoom out past the map area
-      // The basemap tiles stop at z15 and the tree tiles at z13. MapLibre stretches both up to here.
+      // The basemap tiles stop at z15 and the tree tiles at z14. MapLibre stretches both up to here.
       maxZoom: 18,
       maxBounds: [
         [12.82, 55.458],

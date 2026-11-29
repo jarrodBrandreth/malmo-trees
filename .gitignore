@@ -31,5 +31,7 @@ CLAUDE.md
 *.sw?
 
 scripts/trees/data/
+# TODO ignored during development until we decide upon deploy
+public/data/
 
 

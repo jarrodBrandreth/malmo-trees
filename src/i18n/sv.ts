@@ -7,9 +7,14 @@ export const sv = {
     title: 'Träd i Malmö',
   },
   language: {
-    label: 'Språk',
+    switchTo: 'Byt till svenska',
     en: 'English',
     sv: 'Svenska',
+  },
+  settings: {
+    label: 'Inställningar',
+    open: 'Öppna inställningar',
+    close: 'Stäng inställningar',
   },
   theme: {
     toDark: 'Byt till mörkt tema',

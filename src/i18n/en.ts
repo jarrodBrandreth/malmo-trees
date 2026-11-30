@@ -6,9 +6,14 @@ export const en = {
     title: 'Trees in Malmo',
   },
   language: {
-    label: 'Language',
+    switchTo: 'Switch to English', // written in this file's language: it's read by someone switching to it
     en: 'English',
     sv: 'Svenska',
+  },
+  settings: {
+    label: 'Settings',
+    open: 'Open settings',
+    close: 'Close settings',
   },
   theme: {
     toDark: 'Switch to dark theme',

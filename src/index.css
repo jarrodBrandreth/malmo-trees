@@ -1,4 +1,7 @@
 :root {
+  --control-size: 44px; /* tap target for every button over the map */
+  --control-radius: 6px;
+
   --color-surface: #fff;
   --color-text: #333;
   --color-shadow: rgb(0 0 0 / 10%); /* matches MapLibre's controls */

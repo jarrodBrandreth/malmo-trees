@@ -1,0 +1,19 @@
+.button {
+  display: grid;
+  place-items: center;
+  width: var(--control-size);
+  height: var(--control-size);
+  border-radius: var(--control-radius);
+  color: inherit;
+}
+
+/* A tint over whatever background the button has, so it also works on a filled button. */
+.button:hover {
+  background-image: linear-gradient(var(--color-hover), var(--color-hover));
+}
+
+/* Default icon size; :where() keeps it easy to override. */
+.button :where(svg) {
+  width: 22px;
+  height: 22px;
+}

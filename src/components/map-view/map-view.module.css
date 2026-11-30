@@ -1,4 +1,5 @@
 .map_view {
   width: 100%;
   height: 100dvh;
+  isolation: isolate; /* keep MapLibre's controls stacked inside the map, under the panel */
 }

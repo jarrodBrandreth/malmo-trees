@@ -7,6 +7,10 @@
     "conifer": {
       "sv": "Barrträd",
       "en": "Conifer"
+    },
+    "unknown": {
+      "sv": "Okänt",
+      "en": "Unknown"
     }
   },
   "ground_cover": {
@@ -59,6 +63,10 @@
     "exotic": {
       "sv": "Exotiskt",
       "en": "Exotic"
+    },
+    "unknown": {
+      "sv": "Okänt",
+      "en": "Unknown"
     },
     "nordic": {
       "sv": "Nordiskt",

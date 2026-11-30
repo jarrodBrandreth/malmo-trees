@@ -1,4 +1,4 @@
-import { toIsoDate, toNumber } from './utils.ts';
+import { toIsoDate, toNumber, toPlantingYear, zeroToNull } from './utils.ts';
 
 // Maps each property in trad.geojson to its output name and where it goes.
 // tile:    written to the GeoJSON used for the PMTiles
@@ -21,14 +21,14 @@ export const properties: Record<string, PropertyRule> = {
   objnr: { key: 'id', in: 'tile' },
   'vetenskapligt namn': { key: 'scientific_name', in: 'tile', translate: true },
   kategori: { key: 'category', in: 'tile', translate: true },
-  krondiameter: { key: 'crown_diameter_m', in: 'tile' },
+  krondiameter: { key: 'crown_diameter_m', in: 'tile', parse: zeroToNull },
 
   typ: { key: 'type', in: 'details', translate: true },
   vitalitet: { key: 'vitality', in: 'details', parse: toNumber },
   marktäckning: { key: 'ground_cover', in: 'details', translate: true },
   ursprung: { key: 'origin', in: 'details', translate: true },
-  planteringsår: { key: 'planting_year', in: 'details' },
-  stamdiameter: { key: 'trunk_diameter_cm', in: 'details' },
+  planteringsår: { key: 'planting_year', in: 'details', parse: toPlantingYear },
+  stamdiameter: { key: 'trunk_diameter_cm', in: 'details', parse: zeroToNull },
   inventeringsdatum: { key: 'survey_date', in: 'details', parse: toIsoDate },
 };
 
@@ -36,5 +36,7 @@ export const properties: Record<string, PropertyRule> = {
 // 'svenskt namn' – collected per species into the Swedish locale file
 // 'timestamp'    – same for every tree; store once with the output, not per tree
 
-// Values that mean "no data" and become null
+// Values that mean "no data" and become null.
+// Exception: a translated field keeps one of these if fields.json lists it
+// (category and origin list "Okänt", so the city's "unknown" stays apart from empty cells).
 export const nullValues = new Set(['Okänd', 'Okänt', 'Ingen uppgift', '']);

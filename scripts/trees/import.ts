@@ -204,8 +204,15 @@ for (const feature of input.features) {
 
   for (const [source, rule] of Object.entries(properties)) {
     let value: unknown;
+    // Text that fields.json lists keeps its code, even if it's in nullValues (like "Okänt")
+    const listed =
+      rule.translate && typeof p[source] === 'string'
+        ? codeBySv.get(rule.key)?.get(p[source].trim())
+        : undefined;
     if (rule.key === 'scientific_name') {
       value = scientificName(p[source], p['svenskt namn']);
+    } else if (listed) {
+      value = listed;
     } else {
       value = clean(p[source]);
       if (rule.parse) value = rule.parse(value);

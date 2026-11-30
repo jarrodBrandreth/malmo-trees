@@ -2,7 +2,10 @@
 // Each file is fetched once per page load. Failed loads are forgotten so the next call retries.
 
 import {
+  chunkFor,
   treeDataPaths,
+  type TreeDetails,
+  type TreeDetailsChunk,
   type TreeLocale,
   type TreeMeta,
 } from '#src/shared/tree-data.ts';
@@ -41,3 +44,20 @@ export const loadTreeLocale = cached(async (lang: string) => {
   const version = encodeURIComponent(localesVersion);
   return fetchJson<TreeLocale>(`${treeDataPaths.locale(lang)}?v=${version}`);
 });
+
+// ?v= changes whenever any tree's details change, so the browser can't serve old ones.
+const loadDetailsChunk = cached(async (chunk: number) => {
+  const { detailsVersion } = await loadMeta();
+  const version = encodeURIComponent(detailsVersion);
+  return fetchJson<TreeDetailsChunk>(
+    `${treeDataPaths.details(chunk)}?v=${version}`,
+  );
+});
+
+// One tree's details, or null if its chunk has no entry for it.
+// Trees in the same chunk share one fetch.
+export async function loadTreeDetails(id: number): Promise<TreeDetails | null> {
+  const { chunkSize } = await loadMeta();
+  const chunk = await loadDetailsChunk(chunkFor(id, chunkSize));
+  return Object.hasOwn(chunk, id) ? chunk[id] : null;
+}

@@ -276,11 +276,13 @@ rmSync(resolve(publicDir, treeDataPaths.detailsDir), {
   force: true,
 });
 mkdirSync(resolve(publicDir, treeDataPaths.detailsDir), { recursive: true });
+// One hash over every detail chunk, for the same reason as the locales below:
+// a change to the import can change the details without a new export date.
+const detailsHash = createHash('sha256');
 for (const [n, trees] of chunks) {
-  writeFileSync(
-    resolve(publicDir, treeDataPaths.details(n)),
-    JSON.stringify(trees),
-  );
+  const json = JSON.stringify(trees);
+  writeFileSync(resolve(publicDir, treeDataPaths.details(n)), json);
+  detailsHash.update(`${n}\n${json}\n`);
 }
 
 mkdirSync(resolve(publicDir, treeDataPaths.localesDir), { recursive: true });
@@ -298,6 +300,7 @@ const meta: TreeMeta = {
   trees: tileFeatures.length,
   chunkSize: CHUNK_SIZE,
   localesVersion: localesHash.digest('hex').slice(0, 12),
+  detailsVersion: detailsHash.digest('hex').slice(0, 12),
 };
 writeFileSync(
   resolve(publicDir, treeDataPaths.meta),

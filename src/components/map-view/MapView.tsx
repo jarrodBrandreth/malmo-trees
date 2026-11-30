@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import * as maplibregl from 'maplibre-gl';
-import type { StyleSpecification } from 'maplibre-gl';
+import type { LayerSpecification, StyleSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { Protocol } from 'pmtiles';
 import { layers, namedFlavor } from '@protomaps/basemaps';
@@ -23,6 +23,20 @@ maplibregl.addProtocol('pmtiles', protocol.tile);
 // ("Worker failed to load"). `?worker&url` makes Vite bundle the worker and give us its URL.
 maplibregl.setWorkerUrl(workerUrl);
 
+// A wider halo (outline) than the basemap's default, so text stands out against the trees.
+const LABEL_HALO_WIDTH = 2;
+
+const labelLayers = (lang: Lang, theme: Theme): LayerSpecification[] =>
+  layers('protomaps', namedFlavor(theme), { lang, labelsOnly: true }).map(
+    (layer) =>
+      layer.type === 'symbol'
+        ? {
+            ...layer,
+            paint: { ...layer.paint, 'text-halo-width': LABEL_HALO_WIDTH },
+          }
+        : layer,
+  );
+
 // Basemap place names follow the UI language and colours follow the theme. Tree layers have no text.
 const mapStyle = (lang: Lang, theme: Theme): StyleSpecification => ({
   version: 8,
@@ -41,7 +55,7 @@ const mapStyle = (lang: Lang, theme: Theme): StyleSpecification => ({
     // Trees sit between the basemap and its labels, so labels stay readable.
     ...layers('protomaps', namedFlavor(theme)), // no `lang` = no labels
     ...treesStyle.layers,
-    ...layers('protomaps', namedFlavor(theme), { lang, labelsOnly: true }),
+    ...labelLayers(lang, theme),
   ],
 });
 

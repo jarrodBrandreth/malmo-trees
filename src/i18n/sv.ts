@@ -23,4 +23,21 @@ export const sv = {
   trees: {
     count: (n: number) => `${n.toLocaleString('sv')} träd`,
   },
+  treePanel: {
+    close: 'Stäng trädinformation',
+    more: 'Visa mer',
+    less: 'Visa mindre',
+    loadFailed: 'Det gick inte att ladda uppgifterna.',
+    retry: 'Försök igen',
+    fields: {
+      type: 'Typ',
+      vitality: 'Vitalitet',
+      ground_cover: 'Marktäckning',
+      origin: 'Ursprung',
+      planting_year: 'Planteringsår',
+      trunk_diameter_cm: 'Stamdiameter',
+      crown_diameter_m: 'Krondiameter',
+      survey_date: 'Inventerad',
+    },
+  },
 } satisfies Messages;

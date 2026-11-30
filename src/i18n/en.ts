@@ -23,6 +23,23 @@ export const en = {
     count: (n: number) =>
       `${n.toLocaleString('en')} ${n === 1 ? 'tree' : 'trees'}`,
   },
+  treePanel: {
+    close: 'Close tree details',
+    more: 'Show more',
+    less: 'Show less',
+    loadFailed: "Couldn't load the details.",
+    retry: 'Try again',
+    fields: {
+      type: 'Type',
+      vitality: 'Vitality',
+      ground_cover: 'Ground cover',
+      origin: 'Origin',
+      planting_year: 'Planting year',
+      trunk_diameter_cm: 'Trunk diameter',
+      crown_diameter_m: 'Crown diameter',
+      survey_date: 'Surveyed',
+    },
+  },
 };
 
 export type Messages = typeof en;

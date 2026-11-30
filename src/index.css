@@ -4,6 +4,7 @@
 
   --color-surface: #fff;
   --color-text: #333;
+  --color-text-muted: #666; /* labels and secondary text */
   --color-shadow: rgb(0 0 0 / 10%); /* matches MapLibre's controls */
   --color-hover: rgb(0 0 0 / 5%);
   --color-focus: #1f5f3a; /* the conifer green from the tree layer */
@@ -15,6 +16,7 @@
 :root[data-theme='dark'] {
   --color-surface: #2b2b2b;
   --color-text: #e6e6e6;
+  --color-text-muted: #a6a6a6;
   --color-shadow: rgb(255 255 255 / 12%);
   --color-hover: rgb(255 255 255 / 8%);
   --color-focus: #4c9a2a; /* the deciduous green, readable on dark */

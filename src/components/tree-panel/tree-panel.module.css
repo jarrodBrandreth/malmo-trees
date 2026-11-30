@@ -1,0 +1,141 @@
+/* Phone: a sheet along the bottom edge. Wide screens: a panel on the left (media query below).
+   The breakpoint is also in TreePanel.tsx (SHEET_QUERY). */
+.panel {
+  --gap: 12px;
+
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1; /* above the map canvas */
+  display: flex;
+  flex-direction: column;
+  max-height: 70dvh;
+  padding: 8px 16px calc(16px + env(safe-area-inset-bottom));
+  border-radius: 12px 12px 0 0;
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 0 0 2px var(--color-shadow);
+}
+
+/* The top of the sheet: the swipe area, so the page doesn't scroll under the finger. */
+.header {
+  display: grid;
+  grid-template-areas:
+    'handle handle'
+    'names close';
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  column-gap: 8px;
+  touch-action: none;
+}
+
+.handle {
+  grid-area: handle;
+  justify-self: center;
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-text-muted);
+}
+
+.names {
+  grid-area: names;
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.close {
+  grid-area: close;
+  margin-right: -8px; /* line the icon up with the text edge, keeping the full tap target */
+}
+
+.title {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.latin {
+  font-style: italic;
+}
+
+.latin,
+.category {
+  color: var(--color-text-muted);
+}
+
+.more {
+  align-self: flex-start;
+  min-height: var(--control-size);
+  margin: 4px 0 0 -8px;
+  padding: 0 8px;
+  border-radius: var(--control-radius);
+  color: var(--color-focus);
+  font-weight: 600;
+}
+
+.more:hover {
+  background: var(--color-hover);
+}
+
+.details {
+  overflow-y: auto;
+  overscroll-behavior: contain; /* scrolling the list never moves the map */
+}
+
+.panel[data-expanded='false'] .details {
+  display: none;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 16px;
+  padding-top: 8px;
+}
+
+.row {
+  display: contents; /* dt and dd sit in the grid's two columns */
+}
+
+.row dt {
+  color: var(--color-text-muted);
+}
+
+.error {
+  padding-top: 8px;
+}
+
+.retry {
+  color: var(--color-focus);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .panel {
+    top: var(--gap);
+    right: auto;
+    bottom: auto;
+    left: var(--gap);
+    width: 360px;
+    max-height: calc(100dvh - 2 * var(--gap));
+    padding: 8px 16px 16px;
+    border-radius: var(--control-radius);
+  }
+
+  .header {
+    grid-template-areas: 'names close';
+    touch-action: auto;
+  }
+
+  /* Always expanded: there's room for everything. */
+  .handle,
+  .more {
+    display: none;
+  }
+
+  .panel[data-expanded='false'] .details {
+    display: block;
+  }
+}

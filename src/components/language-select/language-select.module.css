@@ -6,14 +6,12 @@
   display: flex;
   align-items: center;
   border-radius: 6px;
-  background: #fff;
-  color: #333;
-  box-shadow: 0 0 0 2px rgb(0 0 0 / 10%); /* matches MapLibre's controls */
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 0 0 2px var(--color-shadow);
 }
 
 .select {
-  appearance: none;
-  margin: 0;
   /* Room on each side for the globe and caret drawn over the select. */
   padding: 8px 30px 8px 32px;
   border: 0;
@@ -26,11 +24,11 @@
 }
 
 .select:hover {
-  background: rgb(0 0 0 / 5%);
+  background: var(--color-hover);
 }
 
 .select:focus-visible {
-  outline: 2px solid #1f5f3a; /* the conifer green from the tree layer */
+  outline: 2px solid var(--color-focus);
   outline-offset: 2px;
 }
 

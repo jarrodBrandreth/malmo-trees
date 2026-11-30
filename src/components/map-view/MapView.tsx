@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useEffectEvent, useRef } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import type { LayerSpecification, StyleSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
@@ -12,7 +12,14 @@ import { useT } from '#src/i18n/useT.ts';
 import type { Theme } from '#src/theme/theme.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
 import { publicUrl } from '#src/utils/public-url.ts';
-import { treesStyle } from './trees.ts';
+import { pickTree, type SelectedTree } from './pick-tree.ts';
+import {
+  SELECTED_TREE_LAYER,
+  TREES_LAYER,
+  selectedTreeFilter,
+  treesLayers,
+  treesSources,
+} from './trees.ts';
 
 // Lets sources use `pmtiles://` URLs.
 const protocol = new Protocol();
@@ -38,7 +45,11 @@ const labelLayers = (lang: Lang, theme: Theme): LayerSpecification[] =>
   );
 
 // Basemap place names follow the UI language and colours follow the theme. Tree layers have no text.
-const mapStyle = (lang: Lang, theme: Theme): StyleSpecification => ({
+const mapStyle = (
+  lang: Lang,
+  theme: Theme,
+  selectedId: number | null,
+): StyleSpecification => ({
   version: 8,
   glyphs: publicUrl('fonts/{fontstack}/{range}.pbf'),
   sprite: publicUrl(`sprites/${theme}`),
@@ -48,23 +59,32 @@ const mapStyle = (lang: Lang, theme: Theme): StyleSpecification => ({
       url: `pmtiles://${publicUrl('malmo.pmtiles')}`,
       attribution: '© OpenStreetMap',
     },
-    ...treesStyle.sources,
+    ...treesSources,
   },
 
   layers: [
     // Trees sit between the basemap and its labels, so labels stay readable.
     ...layers('protomaps', namedFlavor(theme)), // no `lang` = no labels
-    ...treesStyle.layers,
+    ...treesLayers(theme, selectedId),
     ...labelLayers(lang, theme),
   ],
 });
 
-export function MapView() {
+type MapViewProps = {
+  selectedId: number | null;
+  // Called with the clicked tree, or null for a click on empty map.
+  onSelect: (tree: SelectedTree | null) => void;
+};
+
+export function MapView({ selectedId, onSelect }: MapViewProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const { lang } = useT();
   const { theme } = useTheme();
   const styleRef = useRef({ lang, theme }); // what the map's style was built with
+  // Read when the style is rebuilt, so a language or theme change keeps the selection.
+  const selectedRef = useRef(selectedId);
+  const select = useEffectEvent((tree: SelectedTree | null) => onSelect(tree));
 
   useEffect(() => {
     const map = new maplibregl.Map({
@@ -78,9 +98,22 @@ export function MapView() {
         [12.82, 55.458],
         [13.24, 55.702],
       ],
-      style: mapStyle(styleRef.current.lang, styleRef.current.theme),
+      style: mapStyle(
+        styleRef.current.lang,
+        styleRef.current.theme,
+        selectedRef.current,
+      ),
     });
     mapRef.current = map;
+
+    map.on('click', (event) => select(pickTree(map, event.point)));
+    map.on('mouseenter', TREES_LAYER, () => {
+      map.getCanvas().style.cursor = 'pointer';
+    });
+    map.on('mouseleave', TREES_LAYER, () => {
+      map.getCanvas().style.cursor = '';
+    });
+
     return () => {
       map.remove(); // cleanup also keeps StrictMode's double mount safe
       mapRef.current = null;
@@ -94,8 +127,17 @@ export function MapView() {
     const built = styleRef.current;
     if (!map || (built.lang === lang && built.theme === theme)) return;
     styleRef.current = { lang, theme };
-    map.setStyle(mapStyle(lang, theme));
+    map.setStyle(mapStyle(lang, theme, selectedRef.current));
   }, [lang, theme]);
+
+  // Moves the ring. Skipped until the style has loaded: the first style already has it.
+  useEffect(() => {
+    selectedRef.current = selectedId;
+    const map = mapRef.current;
+    if (map?.getLayer(SELECTED_TREE_LAYER)) {
+      map.setFilter(SELECTED_TREE_LAYER, selectedTreeFilter(selectedId));
+    }
+  }, [selectedId]);
 
   return <div ref={containerRef} className={styles.map_view} />;
 }

@@ -22,6 +22,13 @@ export type TreeMeta = {
   detailsVersion: string; // hash of the detail chunks, added to their URLs as ?v=
 };
 
+// One tree's fields in the map tiles. null means no data.
+export type TreeTileProperties = {
+  scientific_name: string | null; // or UNDER_INVESTIGATION
+  category: string | null; // 'unknown' when the city wrote "Okänt"
+  crown_diameter_m: number | null;
+};
+
 // One tree's fields in the detail chunks. null means no data.
 // Coded fields hold a code; its label is in the locale files under the same key.
 export type TreeDetails = {

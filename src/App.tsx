@@ -1,10 +1,14 @@
+import { useState } from 'react';
 import { MapView } from './components/map-view/MapView.tsx';
+import type { SelectedTree } from './components/map-view/pick-tree.ts';
 import { SettingsMenu } from './components/settings-menu/SettingsMenu.tsx';
 
 export function App() {
+  const [selected, setSelected] = useState<SelectedTree | null>(null);
+
   return (
     <>
-      <MapView />
+      <MapView selectedId={selected?.id ?? null} onSelect={setSelected} />
       <SettingsMenu />
     </>
   );

@@ -75,10 +75,10 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
     };
   }, []);
 
-  // Each new tree moves focus to the panel, so screen readers read its name.
+  // Each click on a tree moves focus to the panel, so screen readers read its name.
   useEffect(() => {
     panelRef.current?.focus({ preventScroll: true });
-  }, [tree.id]);
+  }, [tree]);
 
   // Esc closes the panel while focus is in it or on the map.
   // Elsewhere, like the settings menu, Esc belongs to that control.

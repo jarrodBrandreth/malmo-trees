@@ -38,8 +38,10 @@ const mapStyle = (lang: Lang, theme: Theme): StyleSpecification => ({
   },
 
   layers: [
-    ...layers('protomaps', namedFlavor(theme), { lang }),
+    // Trees sit between the basemap and its labels, so labels stay readable.
+    ...layers('protomaps', namedFlavor(theme)), // no `lang` = no labels
     ...treesStyle.layers,
+    ...layers('protomaps', namedFlavor(theme), { lang, labelsOnly: true }),
   ],
 });
 

@@ -12,6 +12,7 @@ import { useT } from '#src/i18n/useT.ts';
 import type { Theme } from '#src/theme/theme.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
 import { publicUrl } from '#src/utils/public-url.ts';
+import { keepVisible, type Cover } from './keep-visible.ts';
 import { pickTree, type SelectedTree } from './pick-tree.ts';
 import {
   SELECTED_TREE_LAYER,
@@ -71,12 +72,15 @@ const mapStyle = (
 });
 
 type MapViewProps = {
-  selectedId: number | null;
+  selected: SelectedTree | null;
   // Called with the clicked tree, or null for a click on empty map.
   onSelect: (tree: SelectedTree | null) => void;
+  // The part of the map the tree panel covers, or null when it's closed.
+  cover: Cover | null;
 };
 
-export function MapView({ selectedId, onSelect }: MapViewProps) {
+export function MapView({ selected, onSelect, cover }: MapViewProps) {
+  const selectedId = selected?.id ?? null;
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const { lang } = useT();
@@ -138,6 +142,12 @@ export function MapView({ selectedId, onSelect }: MapViewProps) {
       map.setFilter(SELECTED_TREE_LAYER, selectedTreeFilter(selectedId));
     }
   }, [selectedId]);
+
+  // Runs for a new tree, and when the panel changes size (it opens, or the sheet expands).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (map && selected && cover) keepVisible(map, selected.lngLat, cover);
+  }, [selected, cover]);
 
   return <div ref={containerRef} className={styles.map_view} />;
 }

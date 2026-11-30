@@ -1,5 +1,13 @@
-import { useId, useRef, useState, type PointerEvent } from 'react';
+import {
+  useEffect,
+  useEffectEvent,
+  useId,
+  useRef,
+  useState,
+  type PointerEvent,
+} from 'react';
 import { IconButton } from '#src/components/icon-button/IconButton.tsx';
+import type { Cover } from '#src/components/map-view/keep-visible.ts';
 import type { SelectedTree } from '#src/components/map-view/pick-tree.ts';
 import { CloseIcon } from '#src/components/ui-icons/index.ts';
 import { useT } from '#src/i18n/useT.ts';
@@ -15,19 +23,45 @@ const SWIPE_PX = 24;
 type TreePanelProps = {
   tree: SelectedTree;
   onClose: () => void;
+  // Called whenever the panel's size changes, and with null when it closes.
+  onCoverChange: (cover: Cover | null) => void;
 };
 
 // Name and category from the map tiles show at once; the rest loads from the detail chunks.
 // Phone: a sheet that opens short and expands. Wide screen: a panel on the left with everything.
-export function TreePanel({ tree, onClose }: TreePanelProps) {
+export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
   const i18n = useT();
   const { t } = i18n;
   const format = formatters(i18n);
   const [expanded, setExpanded] = useState(false);
   const { status, retry } = useTreeDetails(tree.id);
+  const panelRef = useRef<HTMLElement>(null);
   const swipeStartY = useRef<number | null>(null);
   const titleId = useId();
   const detailsId = useId();
+
+  // Tells the map how much of it the panel covers, so the map can keep the tree in view.
+  const reportCover = useEffectEvent(onCoverChange);
+  useEffect(() => {
+    const panel = panelRef.current!;
+    const sheet = window.matchMedia(SHEET_QUERY);
+    const measure = () => {
+      const rect = panel.getBoundingClientRect();
+      reportCover(
+        sheet.matches
+          ? { side: 'bottom', size: window.innerHeight - rect.top }
+          : { side: 'left', size: rect.right },
+      );
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(panel);
+    sheet.addEventListener('change', measure);
+    return () => {
+      observer.disconnect();
+      sheet.removeEventListener('change', measure);
+      reportCover(null);
+    };
+  }, []);
 
   const { scientific_name, category, crown_diameter_m } = tree.tile;
   const name = format.name(scientific_name);
@@ -73,6 +107,7 @@ export function TreePanel({ tree, onClose }: TreePanelProps) {
 
   return (
     <section
+      ref={panelRef}
       className={styles.panel}
       data-expanded={expanded}
       aria-labelledby={titleId}

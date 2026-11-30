@@ -17,6 +17,8 @@ dist-ssr
 .claude
 .claudeignore
 CLAUDE.md
+.mcp.json
+.playwright-mcp
 
 # Editor directories and files
 .devcontainer/

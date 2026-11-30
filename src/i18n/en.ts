@@ -29,7 +29,16 @@ export const en = {
     less: 'Show less',
     loadFailed: "Couldn't load the details.",
     retry: 'Try again',
+    noData: 'No data',
+    unknownSpecies: 'Unknown species',
+    vitality: {
+      1: 'Good',
+      2: 'Moderate',
+      3: 'Poor',
+      4: 'Very poor',
+    },
     fields: {
+      category: 'Category',
       type: 'Type',
       vitality: 'Vitality',
       ground_cover: 'Ground cover',

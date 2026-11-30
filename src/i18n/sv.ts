@@ -29,7 +29,16 @@ export const sv = {
     less: 'Visa mindre',
     loadFailed: 'Det gick inte att ladda uppgifterna.',
     retry: 'Försök igen',
+    noData: 'Ingen uppgift',
+    unknownSpecies: 'Okänd art',
+    vitality: {
+      1: 'God',
+      2: 'Måttlig',
+      3: 'Dålig',
+      4: 'Mycket dålig',
+    },
     fields: {
+      category: 'Kategori',
       type: 'Typ',
       vitality: 'Vitalitet',
       ground_cover: 'Marktäckning',

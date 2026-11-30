@@ -3,7 +3,7 @@ import { IconButton } from '#src/components/icon-button/IconButton.tsx';
 import type { SelectedTree } from '#src/components/map-view/pick-tree.ts';
 import { CloseIcon } from '#src/components/ui-icons/index.ts';
 import { useT } from '#src/i18n/useT.ts';
-import type { TreeDetails } from '#src/shared/tree-data.ts';
+import { formatters, type Shown } from './format.ts';
 import styles from './tree-panel.module.css';
 import { useTreeDetails } from './useTreeDetails.ts';
 
@@ -11,9 +11,6 @@ import { useTreeDetails } from './useTreeDetails.ts';
 const SHEET_QUERY = '(max-width: 767.98px)';
 // How far a finger must move on the sheet's top to count as a swipe, in pixels
 const SWIPE_PX = 24;
-
-const NO_VALUE = '–'; // until step 5 adds the unknown and no data texts
-const LOADING_VALUE = '…';
 
 type TreePanelProps = {
   tree: SelectedTree;
@@ -23,7 +20,9 @@ type TreePanelProps = {
 // Name and category from the map tiles show at once; the rest loads from the detail chunks.
 // Phone: a sheet that opens short and expands. Wide screen: a panel on the left with everything.
 export function TreePanel({ tree, onClose }: TreePanelProps) {
-  const { t, treeLabel } = useT();
+  const i18n = useT();
+  const { t } = i18n;
+  const format = formatters(i18n);
   const [expanded, setExpanded] = useState(false);
   const { status, retry } = useTreeDetails(tree.id);
   const swipeStartY = useRef<number | null>(null);
@@ -31,32 +30,29 @@ export function TreePanel({ tree, onClose }: TreePanelProps) {
   const detailsId = useId();
 
   const { scientific_name, category, crown_diameter_m } = tree.tile;
-  // treeLabel gives back the code when there is no label, so then there is no common name.
-  const commonName = scientific_name
-    ? treeLabel('scientific_name', scientific_name)
-    : null;
-  const latinName =
-    scientific_name && commonName !== scientific_name ? scientific_name : null;
-
-  const detail = (key: keyof TreeDetails, coded = false) => {
-    if (status.state === 'loading') return LOADING_VALUE;
-    const value = status.state === 'ready' ? status.details?.[key] : null;
-    if (value == null) return NO_VALUE;
-    return coded ? treeLabel(key, String(value)) : String(value);
-  };
+  const name = format.name(scientific_name);
+  const categoryShown = format.coded('category', category);
   const f = t.treePanel.fields;
-  const rows: [label: string, value: string][] = [
-    [f.type, detail('type', true)],
-    [f.vitality, detail('vitality')],
-    [f.ground_cover, detail('ground_cover', true)],
-    [f.origin, detail('origin', true)],
-    [f.planting_year, detail('planting_year')],
-    [f.trunk_diameter_cm, detail('trunk_diameter_cm')],
+
+  // While loading, every detail row shows the loading value. After an error they show no data.
+  const details = status.state === 'ready' ? status.details : null;
+  const detail = (shown: Shown) =>
+    status.state === 'loading' ? format.loading : shown;
+  const rows: [label: string, value: Shown][] = [
+    [f.type, detail(format.coded('type', details?.type))],
+    [f.vitality, detail(format.vitality(details?.vitality))],
     [
-      f.crown_diameter_m,
-      crown_diameter_m == null ? NO_VALUE : String(crown_diameter_m),
+      f.ground_cover,
+      detail(format.coded('ground_cover', details?.ground_cover)),
     ],
-    [f.survey_date, detail('survey_date')],
+    [f.origin, detail(format.coded('origin', details?.origin))],
+    [f.planting_year, detail(format.year(details?.planting_year))],
+    [
+      f.trunk_diameter_cm,
+      detail(format.length(details?.trunk_diameter_cm, 'centimeter')),
+    ],
+    [f.crown_diameter_m, format.length(crown_diameter_m, 'meter')], // from the tile, never loading
+    [f.survey_date, detail(format.date(details?.survey_date))],
   ];
 
   // Swipe up on the sheet's top to expand; swipe down to shrink, then to close.
@@ -89,16 +85,19 @@ export function TreePanel({ tree, onClose }: TreePanelProps) {
       >
         <div className={styles.handle} aria-hidden="true" />
         <div className={styles.names}>
-          <h2 id={titleId} className={styles.title}>
-            {commonName ?? NO_VALUE}
+          <h2 id={titleId} className={styles.title} data-kind={name.title.kind}>
+            {name.title.text}
           </h2>
-          {latinName && (
+          {name.latin && (
             <p className={styles.latin} lang="la">
-              {latinName}
+              {name.latin}
             </p>
           )}
-          <p className={styles.category}>
-            {category ? treeLabel('category', category) : NO_VALUE}
+          <p className={styles.category} data-kind={categoryShown.kind}>
+            {/* On its own, "Okänt" or "Ingen uppgift" wouldn't say what is missing. */}
+            {categoryShown.kind === 'value'
+              ? categoryShown.text
+              : `${f.category}: ${categoryShown.text}`}
           </p>
         </div>
         <IconButton
@@ -133,7 +132,16 @@ export function TreePanel({ tree, onClose }: TreePanelProps) {
           {rows.map(([label, value]) => (
             <div key={label} className={styles.row}>
               <dt>{label}</dt>
-              <dd>{value}</dd>
+              <dd data-kind={value.kind}>
+                {value.vitality != null && (
+                  <span
+                    className={styles.dot}
+                    data-level={value.vitality}
+                    aria-hidden="true"
+                  />
+                )}
+                {value.text}
+              </dd>
             </div>
           ))}
         </dl>

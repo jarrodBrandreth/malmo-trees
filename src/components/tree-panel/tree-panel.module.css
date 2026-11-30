@@ -102,6 +102,40 @@
   color: var(--color-text-muted);
 }
 
+/* Unknown, no data and loading are softer than real values, so real data stands out. */
+.panel [data-kind='unknown'],
+.panel [data-kind='none'],
+.panel [data-kind='loading'] {
+  color: var(--color-text-muted);
+}
+
+/* Vitality: the word carries the meaning; the dot adds a quick visual cue. */
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+  vertical-align: 0;
+  box-shadow: 0 0 0 1px var(--color-shadow);
+}
+
+.dot[data-level='1'] {
+  background: #3a9a3f; /* good: green */
+}
+
+.dot[data-level='2'] {
+  background: #e3b505; /* moderate: yellow */
+}
+
+.dot[data-level='3'] {
+  background: #e8740c; /* poor: orange */
+}
+
+.dot[data-level='4'] {
+  background: #d1342f; /* very poor: red */
+}
+
 .error {
   padding-top: 8px;
 }

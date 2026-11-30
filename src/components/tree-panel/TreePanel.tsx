@@ -63,6 +63,41 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
     };
   }, []);
 
+  // When the panel closes, focus goes back to where it was before it opened (usually the map).
+  // Only if focus was in the panel: a click elsewhere has already put it where the user wants.
+  useEffect(() => {
+    const panel = panelRef.current!;
+    const before = document.activeElement;
+    return () => {
+      const now = document.activeElement;
+      const lost = !now || now === document.body || panel.contains(now);
+      if (lost && before instanceof HTMLElement) before.focus();
+    };
+  }, []);
+
+  // Each new tree moves focus to the panel, so screen readers read its name.
+  useEffect(() => {
+    panelRef.current?.focus({ preventScroll: true });
+  }, [tree.id]);
+
+  // Esc closes the panel while focus is in it or on the map.
+  // Elsewhere, like the settings menu, Esc belongs to that control.
+  const close = useEffectEvent(onClose);
+  useEffect(() => {
+    const panel = panelRef.current!;
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key !== 'Escape') return;
+      const target = event.target;
+      const ours =
+        target === document.body ||
+        (target instanceof Node && panel.contains(target)) ||
+        (target instanceof Element && target.closest('.maplibregl-map'));
+      if (ours) close();
+    }
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, []);
+
   const { scientific_name, category, crown_diameter_m } = tree.tile;
   const name = format.name(scientific_name);
   const categoryShown = format.coded('category', category);
@@ -108,6 +143,7 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
   return (
     <section
       ref={panelRef}
+      tabIndex={-1} // focusable from code only, not with Tab
       className={styles.panel}
       data-expanded={expanded}
       aria-labelledby={titleId}

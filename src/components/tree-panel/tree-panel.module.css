@@ -18,6 +18,11 @@
   box-shadow: 0 0 0 2px var(--color-shadow);
 }
 
+/* Focus lands here from code when a tree opens; a ring around the whole panel would only distract. */
+.panel:focus {
+  outline: none;
+}
+
 /* The top of the sheet: the swipe area, so the page doesn't scroll under the finger. */
 .header {
   display: grid;

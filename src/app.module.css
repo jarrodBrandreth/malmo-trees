@@ -1,0 +1,9 @@
+/* The controls over the top-right corner of the map. */
+.controls {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 1; /* above the map canvas */
+  display: flex;
+  gap: 8px;
+}

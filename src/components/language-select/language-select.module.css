@@ -1,8 +1,5 @@
 .wrapper {
-  position: fixed;
-  top: 12px;
-  right: 12px;
-  z-index: 1; /* above the map canvas */
+  position: relative; /* for the icons drawn over the select */
   display: flex;
   align-items: center;
   border-radius: 6px;

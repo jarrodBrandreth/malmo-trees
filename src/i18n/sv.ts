@@ -11,6 +11,10 @@ export const sv = {
     en: 'English',
     sv: 'Svenska',
   },
+  theme: {
+    toDark: 'Byt till mörkt tema',
+    toLight: 'Byt till ljust tema',
+  },
   trees: {
     count: (n: number) => `${n.toLocaleString('sv')} träd`,
   },

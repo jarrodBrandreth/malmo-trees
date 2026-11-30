@@ -10,6 +10,10 @@ export const en = {
     en: 'English',
     sv: 'Svenska',
   },
+  theme: {
+    toDark: 'Switch to dark theme',
+    toLight: 'Switch to light theme',
+  },
   trees: {
     count: (n: number) =>
       `${n.toLocaleString('en')} ${n === 1 ? 'tree' : 'trees'}`,

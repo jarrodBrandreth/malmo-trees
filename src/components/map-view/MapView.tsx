@@ -9,6 +9,8 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
 import type { Lang } from '#src/i18n/messages.ts';
 import { useT } from '#src/i18n/useT.ts';
+import type { Theme } from '#src/theme/theme.ts';
+import { useTheme } from '#src/theme/useTheme.ts';
 import { publicUrl } from '#src/utils/public-url.ts';
 import { treesStyle } from './trees.ts';
 
@@ -21,11 +23,11 @@ maplibregl.addProtocol('pmtiles', protocol.tile);
 // ("Worker failed to load"). `?worker&url` makes Vite bundle the worker and give us its URL.
 maplibregl.setWorkerUrl(workerUrl);
 
-// Basemap place names follow the UI language. Tree layers have no text.
-const mapStyle = (lang: Lang): StyleSpecification => ({
+// Basemap place names follow the UI language and colours follow the theme. Tree layers have no text.
+const mapStyle = (lang: Lang, theme: Theme): StyleSpecification => ({
   version: 8,
   glyphs: publicUrl('fonts/{fontstack}/{range}.pbf'),
-  sprite: publicUrl('sprites/light'),
+  sprite: publicUrl(`sprites/${theme}`),
   sources: {
     protomaps: {
       type: 'vector',
@@ -36,7 +38,7 @@ const mapStyle = (lang: Lang): StyleSpecification => ({
   },
 
   layers: [
-    ...layers('protomaps', namedFlavor('light'), { lang }),
+    ...layers('protomaps', namedFlavor(theme), { lang }),
     ...treesStyle.layers,
   ],
 });
@@ -45,7 +47,8 @@ export function MapView() {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const { lang } = useT();
-  const styleLangRef = useRef(lang); // the language the map's style was built with
+  const { theme } = useTheme();
+  const styleRef = useRef({ lang, theme }); // what the map's style was built with
 
   useEffect(() => {
     const map = new maplibregl.Map({
@@ -59,7 +62,7 @@ export function MapView() {
         [12.82, 55.458],
         [13.24, 55.702],
       ],
-      style: mapStyle(styleLangRef.current),
+      style: mapStyle(styleRef.current.lang, styleRef.current.theme),
     });
     mapRef.current = map;
     return () => {
@@ -68,14 +71,15 @@ export function MapView() {
     };
   }, []);
 
-  // setStyle compares the new style with the old one and only changes the label text,
-  // so the map keeps its position and tiles instead of being rebuilt.
+  // setStyle compares the new style with the old one and only changes what differs
+  // (label text, colours, sprite), so the map keeps its position and tiles instead of being rebuilt.
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || styleLangRef.current === lang) return;
-    styleLangRef.current = lang;
-    map.setStyle(mapStyle(lang));
-  }, [lang]);
+    const built = styleRef.current;
+    if (!map || (built.lang === lang && built.theme === theme)) return;
+    styleRef.current = { lang, theme };
+    map.setStyle(mapStyle(lang, theme));
+  }, [lang, theme]);
 
   return <div ref={containerRef} className={styles.map_view} />;
 }

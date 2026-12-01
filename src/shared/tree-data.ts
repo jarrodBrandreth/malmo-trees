@@ -4,6 +4,7 @@
 // Paths relative to public/
 export const treeDataPaths = {
   meta: 'data/meta.json',
+  stats: 'data/stats.json',
   tiles: 'data/trees.pmtiles',
   detailsDir: 'data/details',
   details: (chunk: number) => `data/details/${chunk}.json`,
@@ -16,10 +17,41 @@ export const UNDER_INVESTIGATION = 'under_investigation';
 
 export type TreeMeta = {
   updated: string | null; // ISO date of the city's export
-  trees: number;
   chunkSize: number;
   localesVersion: string; // hash of the locale files, added to their URLs as ?v=
   detailsVersion: string; // hash of the detail chunks, added to their URLs as ?v=
+  statsVersion: string; // hash of stats.json, added to its URL as ?v=
+};
+
+// Trees planted before this year are listed in TreeStats.historic
+export const HISTORIC_BEFORE_YEAR = 1900;
+
+// One tree in stats.json: enough to open its panel and fly there
+// without the map tiles. id loads its details.
+export type TreeRecord = {
+  id: number;
+  lngLat: [number, number];
+  tile: TreeTileProperties;
+  value: number; // planting year, or trunk diameter in cm
+};
+
+// A record tree also carries its details, so its panel opens with every row
+// filled in, without loading a detail chunk.
+export type TreeRecordWithDetails = TreeRecord & { details: TreeDetails };
+
+// Stats over all trees, worked out by the import.
+// Ties go to the lowest id, so the result doesn't depend on the data's order.
+export type TreeStats = {
+  totals: {
+    trees: number;
+  };
+  records: {
+    oldest: TreeRecordWithDetails | null; // earliest planting year
+    widestTrunk: TreeRecordWithDetails | null; // widest trunk diameter
+  };
+  // Trees planted before HISTORIC_BEFORE_YEAR, oldest first.
+  // value is the planting year.
+  historic: TreeRecord[];
 };
 
 // One tree's fields in the map tiles. null means no data.

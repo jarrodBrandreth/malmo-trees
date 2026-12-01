@@ -10,11 +10,17 @@ import {
 import { createHash } from 'node:crypto';
 import { relative, resolve } from 'node:path';
 import {
+  HISTORIC_BEFORE_YEAR,
   UNDER_INVESTIGATION,
   chunkFor,
   treeDataPaths,
+  type TreeDetails,
   type TreeLocale,
   type TreeMeta,
+  type TreeRecord,
+  type TreeRecordWithDetails,
+  type TreeStats,
+  type TreeTileProperties,
 } from '#src/shared/tree-data.ts';
 import { nullValues, properties } from './properties.ts';
 import { toIsoDate, toMatchKey } from './utils.ts';
@@ -29,6 +35,8 @@ const CHUNK_SIZE = 1000;
 
 // Swedish text in the data that marks a name as under investigation
 const UNDER_INVESTIGATION_SV = 'Artnamn under utredning';
+// Decimals kept for coordinates in stats.json (6 ≈ 10 cm)
+const COORD_DECIMALS = 6;
 // Read from the data but not in the property map on purpose
 const usedOutsideMap = new Set(['svenskt namn', 'timestamp']);
 
@@ -181,6 +189,56 @@ const seenIds = new Set<number>();
 const swedishNames = new Map<string, Set<string>>(); // scientific_name → Swedish names
 const timestamps = new Set<string>();
 
+// ---------- Stats, collected per tree ----------
+
+let oldest: TreeRecordWithDetails | null = null;
+let widestTrunk: TreeRecordWithDetails | null = null;
+const historic: TreeRecord[] = [];
+
+const roundCoord = (v: number) => Number(v.toFixed(COORD_DECIMALS));
+
+// The candidate wins if better, or if equal with a lower id
+function pickRecord<T extends TreeRecord>(
+  current: T | null,
+  candidate: T,
+  better: (a: number, b: number) => boolean,
+) {
+  if (!current) return candidate;
+  if (better(candidate.value, current.value)) return candidate;
+  if (candidate.value === current.value && candidate.id < current.id)
+    return candidate;
+  return current;
+}
+
+function collectStats(
+  id: number,
+  lngLat: [number, number],
+  tileFields: Record<string, unknown>,
+  details: Record<string, unknown>,
+) {
+  // The same fields as the tiles, minus the id
+  const tile = {
+    scientific_name: tileFields.scientific_name,
+    category: tileFields.category,
+    crown_diameter_m: tileFields.crown_diameter_m,
+  } as TreeTileProperties;
+  const tree = (value: number): TreeRecord => ({ id, lngLat, tile, value });
+  const withDetails = (value: number): TreeRecordWithDetails => ({
+    ...tree(value),
+    details: details as TreeDetails,
+  });
+
+  const year = details.planting_year;
+  if (typeof year === 'number') {
+    oldest = pickRecord(oldest, withDetails(year), (a, b) => a < b);
+    if (year < HISTORIC_BEFORE_YEAR) historic.push(tree(year));
+  }
+
+  const trunk = details.trunk_diameter_cm;
+  if (typeof trunk === 'number' && trunk > 0)
+    widestTrunk = pickRecord(widestTrunk, withDetails(trunk), (a, b) => a > b);
+}
+
 for (const feature of input.features) {
   const p = feature?.properties ?? {};
 
@@ -244,7 +302,18 @@ for (const feature of input.features) {
   let chunk = chunks.get(n);
   if (!chunk) chunks.set(n, (chunk = {}));
   chunk[id] = details;
+
+  collectStats(id, [roundCoord(lon), roundCoord(lat)], tile, details);
 }
+
+// Oldest first, then lowest id
+historic.sort((a, b) => a.value - b.value || a.id - b.id);
+
+const stats: TreeStats = {
+  totals: { trees: tileFeatures.length },
+  records: { oldest, widestTrunk },
+  historic,
+};
 
 for (const [name, names] of swedishNames) {
   if (names.size > 1)
@@ -295,12 +364,18 @@ for (const [lang, locale] of Object.entries(locales)) {
   localesHash.update(`${lang}\n${json}\n`);
 }
 
+const statsJson = JSON.stringify(stats);
+writeFileSync(resolve(publicDir, treeDataPaths.stats), statsJson);
+
 const meta: TreeMeta = {
   updated: toIsoDate([...timestamps].sort().at(-1)),
-  trees: tileFeatures.length,
   chunkSize: CHUNK_SIZE,
   localesVersion: localesHash.digest('hex').slice(0, 12),
   detailsVersion: detailsHash.digest('hex').slice(0, 12),
+  statsVersion: createHash('sha256')
+    .update(statsJson)
+    .digest('hex')
+    .slice(0, 12),
 };
 writeFileSync(
   resolve(publicDir, treeDataPaths.meta),
@@ -308,5 +383,6 @@ writeFileSync(
 );
 
 console.log(
-  `Wrote ${tileFeatures.length} trees, ${chunks.size} detail chunks, locales for ${Object.keys(locales).join(', ')}.`,
+  `Wrote ${tileFeatures.length} trees, ${chunks.size} detail chunks, locales for ${Object.keys(locales).join(', ')}, ` +
+    `stats (${historic.length} trees before ${HISTORIC_BEFORE_YEAR}).`,
 );

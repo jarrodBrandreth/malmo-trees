@@ -1,6 +1,9 @@
 export { Icon, type IconProps } from './icon.tsx';
+export { ArrowIcon } from './arrow-icon.tsx';
+export { ChartIcon } from './chart-icon.tsx';
 export { CloseIcon } from './close-icon.tsx';
 export { GlobeIcon } from './globe-icon.tsx';
+export { HourGlassIcon } from './hour-glass-icon.tsx';
 export { LegendIcon } from './legend-icon.tsx';
 export { MoonIcon } from './moon-icon.tsx';
 export { SettingsIcon } from './settings-icon.tsx';

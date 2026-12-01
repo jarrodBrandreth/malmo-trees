@@ -1,0 +1,65 @@
+/* No position of its own, so the panel lines up with the toolbar's right edge. */
+.root {
+  display: contents;
+}
+
+/* Under the toolbar, against the right edge. MenuPanel gives the look and slide. */
+.panel {
+  position: absolute;
+  top: calc(var(--control-size) + 8px);
+  right: 0;
+  width: max-content;
+  max-width: calc(100vw - 2 * var(--edge));
+  padding: 12px 16px;
+}
+
+.title {
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.list {
+  display: grid;
+  gap: 6px;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* A fixed-width slot, so the labels line up whatever the dots inside. */
+.swatch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  opacity: var(--dot-opacity);
+}
+
+.small,
+.large {
+  background-color: var(--color-text-muted);
+}
+
+.small {
+  width: 6px;
+  height: 6px;
+}
+
+.large {
+  width: 14px;
+  height: 14px;
+}

@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import type { Cover } from './components/map-view/keep-visible.ts';
+import { MapToolbar } from './components/map-toolbar/MapToolbar.tsx';
 import { MapView } from './components/map-view/MapView.tsx';
 import type { SelectedTree } from './components/map-view/pick-tree.ts';
-import { SettingsMenu } from './components/settings-menu/SettingsMenu.tsx';
 import { TreePanel } from './components/tree-panel/TreePanel.tsx';
 
 export function App() {
@@ -12,7 +12,7 @@ export function App() {
   return (
     <>
       <MapView selected={selected} onSelect={setSelected} cover={cover} />
-      <SettingsMenu />
+      <MapToolbar />
       {selected && (
         <TreePanel
           tree={selected}

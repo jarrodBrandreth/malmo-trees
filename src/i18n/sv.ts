@@ -16,6 +16,12 @@ export const sv = {
     open: 'Öppna inställningar',
     close: 'Stäng inställningar',
   },
+  legend: {
+    title: 'Teckenförklaring',
+    open: 'Visa teckenförklaring',
+    close: 'Dölj teckenförklaring',
+    size: 'Större prick = bredare krona',
+  },
   theme: {
     toDark: 'Byt till mörkt tema',
     toLight: 'Byt till ljust tema',

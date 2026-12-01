@@ -7,6 +7,12 @@
   color: inherit;
 }
 
+.floating {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 0 0 2px var(--color-shadow);
+}
+
 /* A tint over whatever background the button has, so it also works on a filled button. */
 .button:hover {
   background-image: linear-gradient(var(--color-hover), var(--color-hover));

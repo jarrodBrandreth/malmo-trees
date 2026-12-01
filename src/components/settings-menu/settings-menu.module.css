@@ -1,24 +1,11 @@
-/* Top-right corner, over the map. */
+/* A column under the gear. The toolbar places it and sets --edge and --speed. */
 .root {
-  --edge: 12px; /* gap to the screen edge */
-  --speed: 200ms;
   --gear-size: var(--control-size);
 
-  position: fixed;
-  top: var(--edge);
-  right: var(--edge);
-  z-index: 1; /* above the map canvas */
   display: flex;
   flex-direction: column;
   align-items: flex-end;
   gap: 8px;
-}
-
-/* The gear: an IconButton with its own background, as it sits straight on the map. */
-.toggle {
-  background-color: var(--color-surface);
-  color: var(--color-text);
-  box-shadow: 0 0 0 2px var(--color-shadow);
 }
 
 .toggle svg {
@@ -39,31 +26,10 @@
   flex-direction: column;
   gap: 4px;
   padding: var(--panel-padding);
-  border-radius: var(--control-radius);
-  background: var(--color-surface);
-  color: var(--color-text);
-  box-shadow: 0 0 0 2px var(--color-shadow);
-
-  /* Closed: pushed past the right edge, then hidden once the slide ends. */
-  translate: calc(100% + var(--edge) + 2px) 0;
-  visibility: hidden;
-  transition:
-    translate var(--speed) ease,
-    visibility 0s linear var(--speed);
-}
-
-.panel[data-open='true'] {
-  translate: 0 0;
-  visibility: visible;
-  transition:
-    translate var(--speed) ease,
-    visibility 0s;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .toggle svg,
-  .panel,
-  .panel[data-open='true'] {
+  .toggle svg {
     transition: none;
   }
 }

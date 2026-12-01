@@ -48,6 +48,14 @@ export const selectedTreeFilter = (id: number | null): FilterSpecification => [
   id ?? -1,
 ];
 
+// Dot colour for each tree category. The map legend uses these too.
+export const CATEGORY_COLORS = {
+  deciduous: '#4c9a2a',
+  conifer: '#1f5f3a',
+  unknown: '#8a8a8a', // also used for trees with no category
+} as const;
+export const TREE_OPACITY = 0.8;
+
 // A ring that stands out against the basemap of each theme
 const ringColor: Record<Theme, string> = { light: '#111111', dark: '#ffffff' };
 
@@ -65,13 +73,13 @@ export const treesLayers = (
         'match',
         ['get', 'category'],
         'deciduous',
-        '#4c9a2a',
+        CATEGORY_COLORS.deciduous,
         'conifer',
-        '#1f5f3a',
-        '#8a8a8a', // unknown or no category
+        CATEGORY_COLORS.conifer,
+        CATEGORY_COLORS.unknown, // unknown or no category
       ],
       'circle-radius': treeRadius,
-      'circle-opacity': 0.8,
+      'circle-opacity': TREE_OPACITY,
     },
   },
   // Its own layer, so the ring is drawn above neighbouring trees.

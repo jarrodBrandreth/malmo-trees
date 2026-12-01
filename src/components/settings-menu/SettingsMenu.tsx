@@ -1,20 +1,28 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useEffectEvent, useRef } from 'react';
 import { IconButton } from '#src/components/icon-button/IconButton.tsx';
+import { MenuPanel } from '#src/components/menu-panel/MenuPanel.tsx';
 import { LanguageToggle } from '#src/components/language-toggle/LanguageToggle.tsx';
 import { SettingsIcon } from '#src/components/ui-icons/index.ts';
 import { ThemeToggle } from '#src/components/theme-toggle/ThemeToggle.tsx';
+import { useClickOutside } from '#src/hooks/useClickOutside.ts';
 import { useT } from '#src/i18n/useT.ts';
 import styles from './settings-menu.module.css';
 
 const panelId = 'settings-panel';
 
+type SettingsMenuProps = {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+};
+
 // A gear button that slides a narrow column of icon buttons in from the right edge.
-export function SettingsMenu() {
+export function SettingsMenu({ open, onOpenChange }: SettingsMenuProps) {
   const { t } = useT();
-  const [open, setOpen] = useState(false);
+  const close = useEffectEvent(() => onOpenChange(false));
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  useClickOutside(rootRef, open, () => onOpenChange(false));
 
   useEffect(() => {
     if (!open) return;
@@ -24,49 +32,38 @@ export function SettingsMenu() {
 
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === 'Escape') {
-        setOpen(false);
+        close();
         buttonRef.current?.focus();
       }
     }
 
-    // A press anywhere outside the menu closes it; focus stays where the user pressed.
-    function onPointerDown(event: PointerEvent) {
-      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
-    }
-
     document.addEventListener('keydown', onKeyDown);
-    document.addEventListener('pointerdown', onPointerDown);
-    return () => {
-      document.removeEventListener('keydown', onKeyDown);
-      document.removeEventListener('pointerdown', onPointerDown);
-    };
+    return () => document.removeEventListener('keydown', onKeyDown);
   }, [open]);
 
   return (
     <div ref={rootRef} className={styles.root}>
       <IconButton
         ref={buttonRef}
+        floating
         className={styles.toggle}
         aria-label={open ? t.settings.close : t.settings.open}
         aria-expanded={open}
         aria-controls={panelId}
-        onClick={() => setOpen(!open)}
+        onClick={() => onOpenChange(!open)}
       >
         <SettingsIcon />
       </IconButton>
-      <div
+      <MenuPanel
         ref={panelRef}
         id={panelId}
-        role="group"
+        open={open}
         aria-label={t.settings.label}
         className={styles.panel}
-        data-open={open}
-        // Closed: off screen, and out of the tab order and accessibility tree.
-        inert={!open}
       >
         <ThemeToggle />
         <LanguageToggle />
-      </div>
+      </MenuPanel>
     </div>
   );
 }

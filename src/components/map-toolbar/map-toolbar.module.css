@@ -1,0 +1,13 @@
+/* Top-right corner, over the map. Sets the values both menus slide and line up with. */
+.toolbar {
+  --edge: 12px; /* gap to the screen edge */
+  --speed: 200ms;
+
+  position: fixed;
+  top: var(--edge);
+  right: var(--edge);
+  z-index: 1; /* above the map canvas */
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}

@@ -15,6 +15,12 @@ export const en = {
     open: 'Open settings',
     close: 'Close settings',
   },
+  legend: {
+    title: 'Map key',
+    open: 'Show map key',
+    close: 'Hide map key',
+    size: 'Bigger dot = wider crown',
+  },
   theme: {
     toDark: 'Switch to dark theme',
     toLight: 'Switch to light theme',

@@ -21,6 +21,22 @@ export const sv = {
     open: 'Visa teckenförklaring',
     close: 'Dölj teckenförklaring',
     size: 'Större prick = bredare krona',
+    historic: (year: number) => `Planterat före ${year}`,
+  },
+  stats: {
+    title: 'Trädstatistik',
+    open: 'Visa trädstatistik',
+    close: 'Dölj trädstatistik',
+    total: (n: number) => `${n.toLocaleString('sv')} träd på kartan`,
+    oldest: 'Äldsta trädet',
+    plantedAround: (year: number) => `Planterat omkring ${year}`,
+    widestTrunk: 'Tjockaste stammen',
+    showOnMap: 'Visa på kartan',
+    historic: (n: number, year: number) =>
+      `Markera de ${n} träd som planterades före ${year}`,
+    loading: 'Laddar…',
+    loadFailed: 'Det gick inte att ladda statistiken.',
+    retry: 'Försök igen',
   },
   theme: {
     toDark: 'Byt till mörkt tema',

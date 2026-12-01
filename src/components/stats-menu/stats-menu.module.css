@@ -1,0 +1,154 @@
+/* No position of its own, so the panel lines up with the toolbar's right edge. */
+.root {
+  display: contents;
+}
+
+/* Under the toolbar, against the right edge. MenuPanel gives the look and slide. */
+.panel {
+  position: absolute;
+  top: calc(var(--control-size) + 8px);
+  right: 0;
+  width: 300px;
+  max-width: calc(100vw - 2 * var(--edge));
+  padding: 12px 16px 16px;
+}
+
+.title {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.message,
+.total {
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+
+.total {
+  color: var(--color-text-muted);
+}
+
+.retry {
+  color: var(--color-focus);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.records {
+  display: grid;
+  gap: 4px;
+  margin: 8px -8px 0; /* line the text up with the title, keeping the full row as the tap target */
+}
+
+/* The whole row is the button, so it's an easy target. */
+.record,
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: var(--control-size);
+  padding: 6px 8px;
+  border-radius: var(--control-radius);
+  color: inherit;
+  text-align: start;
+}
+
+.record:hover,
+.toggle:hover {
+  background-color: var(--color-hover);
+}
+
+.recordText {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.label,
+.name {
+  color: var(--color-text-muted);
+}
+
+.value {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.arrow,
+.hourglass {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+}
+
+.arrow {
+  color: var(--color-focus);
+}
+
+.toggle {
+  margin: 8px -8px 0;
+  width: calc(100% + 16px);
+  font-size: 0.875rem;
+}
+
+.toggleText {
+  flex: 1;
+}
+
+/* A small on/off switch. aria-pressed on the button carries the state for screen readers. */
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 32px;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--color-text-muted);
+  transition: background-color var(--speed) ease;
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  transition: translate var(--speed) ease;
+}
+
+/* Amber, the colour of the highlighted trees on the map (HISTORIC_COLOR in trees.ts) */
+.toggle[aria-pressed='true'] .switch {
+  background: #e08a00;
+}
+
+.toggle[aria-pressed='true'] .switch::after {
+  translate: 14px 0;
+}
+
+.toggle[aria-pressed='true'] .hourglass {
+  color: #e08a00;
+}
+
+/* For screen readers only */
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .switch,
+  .switch::after {
+    transition: none;
+  }
+}

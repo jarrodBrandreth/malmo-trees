@@ -1,6 +1,10 @@
 import { useEffect, useEffectEvent, useRef } from 'react';
 import * as maplibregl from 'maplibre-gl';
-import type { LayerSpecification, StyleSpecification } from 'maplibre-gl';
+import type {
+  GeoJSONSource,
+  LayerSpecification,
+  StyleSpecification,
+} from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { Protocol } from 'pmtiles';
 import { layers, namedFlavor } from '@protomaps/basemaps';
@@ -8,16 +12,26 @@ import { layers, namedFlavor } from '@protomaps/basemaps';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
 import type { Lang } from '#src/i18n/messages.ts';
+import type { TreeRecord } from '#src/shared/tree-data.ts';
 import { useT } from '#src/i18n/useT.ts';
 import type { Theme } from '#src/theme/theme.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
 import { publicUrl } from '#src/utils/public-url.ts';
-import { keepVisible, type Cover } from './keep-visible.ts';
+import {
+  fitTrees,
+  keepVisible,
+  zoomToTree,
+  type Cover,
+} from './keep-visible.ts';
 import { pickTree, type SelectedTree } from './pick-tree.ts';
 import {
+  HISTORIC_LAYER,
+  HISTORIC_SOURCE,
   SELECTED_TREE_LAYER,
   TREES_LAYER,
+  historicData,
   selectedTreeFilter,
+  treeOpacity,
   treesLayers,
   treesSources,
 } from './trees.ts';
@@ -50,6 +64,7 @@ const mapStyle = (
   lang: Lang,
   theme: Theme,
   selectedId: number | null,
+  historic: TreeRecord[] | null,
 ): StyleSpecification => ({
   version: 8,
   glyphs: publicUrl('fonts/{fontstack}/{range}.pbf'),
@@ -60,13 +75,13 @@ const mapStyle = (
       url: `pmtiles://${publicUrl('malmo.pmtiles')}`,
       attribution: '© OpenStreetMap',
     },
-    ...treesSources,
+    ...treesSources(historic),
   },
 
   layers: [
     // Trees sit between the basemap and its labels, so labels stay readable.
     ...layers('protomaps', namedFlavor(theme)), // no `lang` = no labels
-    ...treesLayers(theme, selectedId),
+    ...treesLayers(theme, selectedId, historic != null),
     ...labelLayers(lang, theme),
   ],
 });
@@ -77,9 +92,11 @@ type MapViewProps = {
   onSelect: (tree: SelectedTree | null) => void;
   // The part of the map the tree panel covers, or null when it's closed.
   cover: Cover | null;
+  // Trees planted before 1900 to highlight, or null when the highlight is off.
+  historic: TreeRecord[] | null;
 };
 
-export function MapView({ selected, onSelect, cover }: MapViewProps) {
+export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   const selectedId = selected?.id ?? null;
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
@@ -88,6 +105,9 @@ export function MapView({ selected, onSelect, cover }: MapViewProps) {
   const styleRef = useRef({ lang, theme }); // what the map's style was built with
   // Read when the style is rebuilt, so a language or theme change keeps the selection.
   const selectedRef = useRef(selectedId);
+  const historicRef = useRef(historic);
+  // The "go to" tree the map last flew to, so it flies once per press
+  const flownRef = useRef<SelectedTree | null>(null);
   const select = useEffectEvent((tree: SelectedTree | null) => onSelect(tree));
 
   useEffect(() => {
@@ -106,6 +126,7 @@ export function MapView({ selected, onSelect, cover }: MapViewProps) {
         styleRef.current.lang,
         styleRef.current.theme,
         selectedRef.current,
+        historicRef.current,
       ),
     });
     mapRef.current = map;
@@ -115,6 +136,12 @@ export function MapView({ selected, onSelect, cover }: MapViewProps) {
       map.getCanvas().style.cursor = 'pointer';
     });
     map.on('mouseleave', TREES_LAYER, () => {
+      map.getCanvas().style.cursor = '';
+    });
+    map.on('mouseenter', HISTORIC_LAYER, () => {
+      map.getCanvas().style.cursor = 'pointer';
+    });
+    map.on('mouseleave', HISTORIC_LAYER, () => {
       map.getCanvas().style.cursor = '';
     });
 
@@ -131,7 +158,9 @@ export function MapView({ selected, onSelect, cover }: MapViewProps) {
     const built = styleRef.current;
     if (!map || (built.lang === lang && built.theme === theme)) return;
     styleRef.current = { lang, theme };
-    map.setStyle(mapStyle(lang, theme, selectedRef.current));
+    map.setStyle(
+      mapStyle(lang, theme, selectedRef.current, historicRef.current),
+    );
   }, [lang, theme]);
 
   // Moves the ring. Skipped until the style has loaded: the first style already has it.
@@ -143,10 +172,48 @@ export function MapView({ selected, onSelect, cover }: MapViewProps) {
     }
   }, [selectedId]);
 
+  // Shows or hides the highlight, then fits the map to it when it turns on.
+  // Skipped until the style has loaded: the first style already has it.
+  const fitHistoric = useEffectEvent((trees: TreeRecord[]) => {
+    const map = mapRef.current;
+    if (map)
+      fitTrees(
+        map,
+        trees.map((tree) => tree.lngLat),
+        cover,
+      );
+  });
+  useEffect(() => {
+    historicRef.current = historic;
+    const map = mapRef.current;
+    const source = map?.getSource<GeoJSONSource>(HISTORIC_SOURCE);
+    if (!map || !source) return;
+    source.setData(historicData(historic));
+    map.setLayoutProperty(
+      HISTORIC_LAYER,
+      'visibility',
+      historic ? 'visible' : 'none',
+    );
+    map.setPaintProperty(
+      TREES_LAYER,
+      'circle-opacity',
+      treeOpacity(historic != null),
+    );
+    if (historic) fitHistoric(historic);
+  }, [historic]);
+
   // Runs for a new tree, and when the panel changes size (it opens, or the sheet expands).
+  // A tree picked in the stats panel is flown to and zoomed in on. If the panel changes size
+  // during that flight, the flight starts again with the new size instead of being cut short.
   useEffect(() => {
     const map = mapRef.current;
-    if (map && selected && cover) keepVisible(map, selected.lngLat, cover);
+    if (!map || !selected || !cover) return;
+    if (selected.goTo && (flownRef.current !== selected || map.isMoving())) {
+      flownRef.current = selected;
+      zoomToTree(map, selected.lngLat, cover);
+    } else {
+      keepVisible(map, selected.lngLat, cover);
+    }
   }, [selected, cover]);
 
   return <div ref={containerRef} className={styles.map_view} />;

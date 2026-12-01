@@ -1,12 +1,16 @@
 import type { Map, PointLike } from 'maplibre-gl';
-import type { TreeTileProperties } from '#src/shared/tree-data.ts';
-import { TREES_LAYER } from './trees.ts';
+import type { TreeDetails, TreeTileProperties } from '#src/shared/tree-data.ts';
+import { HISTORIC_LAYER, TREES_LAYER } from './trees.ts';
 
 // A tree picked on the map, with what the tiles know about it.
 export type SelectedTree = {
   id: number;
   lngLat: [number, number];
   tile: TreeTileProperties;
+  // true when picked in the stats panel: the map zooms in on it
+  goTo?: boolean;
+  // Known already (a record from stats.json), so the panel doesn't load them
+  details?: TreeDetails;
 };
 
 // How far from a dot a click still counts, in pixels. Small dots are hard to hit, above all with a finger.
@@ -25,8 +29,10 @@ export function pickTree(map: Map, point: { x: number; y: number }) {
   let picked: SelectedTree | null = null;
   let pickedDistance = Infinity;
 
+  // The historic layer too: zoomed out, the tiles may have left a historic tree out.
+  // Its features have the same id and fields as the tiles.
   for (const feature of map.queryRenderedFeatures(box, {
-    layers: [TREES_LAYER],
+    layers: [TREES_LAYER, HISTORIC_LAYER],
   })) {
     if (typeof feature.id !== 'number' || feature.geometry.type !== 'Point')
       continue;

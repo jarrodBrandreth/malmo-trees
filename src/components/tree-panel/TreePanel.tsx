@@ -34,7 +34,7 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
   const { t } = i18n;
   const format = formatters(i18n);
   const [expanded, setExpanded] = useState(false);
-  const { status, retry } = useTreeDetails(tree.id);
+  const { status, retry } = useTreeDetails(tree.id, tree.details);
   const panelRef = useRef<HTMLElement>(null);
   const swipeStartY = useRef<number | null>(null);
   const titleId = useId();

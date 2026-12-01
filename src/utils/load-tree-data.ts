@@ -8,6 +8,7 @@ import {
   type TreeDetailsChunk,
   type TreeLocale,
   type TreeMeta,
+  type TreeStats,
 } from '#src/shared/tree-data.ts';
 import { publicUrl } from '#src/utils/public-url.ts';
 
@@ -44,6 +45,14 @@ export const loadTreeLocale = cached(async (lang: string) => {
   const version = encodeURIComponent(localesVersion);
   return fetchJson<TreeLocale>(`${treeDataPaths.locale(lang)}?v=${version}`);
 });
+
+// ?v= changes whenever the stats change, so the browser can't serve old ones.
+const loadStatsOnce = cached(async () => {
+  const { statsVersion } = await loadMeta();
+  const version = encodeURIComponent(statsVersion);
+  return fetchJson<TreeStats>(`${treeDataPaths.stats}?v=${version}`);
+});
+export const loadTreeStats = () => loadStatsOnce(null);
 
 // ?v= changes whenever any tree's details change, so the browser can't serve old ones.
 const loadDetailsChunk = cached(async (chunk: number) => {

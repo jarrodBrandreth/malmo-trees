@@ -4,15 +4,29 @@ import { MapToolbar } from './components/map-toolbar/MapToolbar.tsx';
 import { MapView } from './components/map-view/MapView.tsx';
 import type { SelectedTree } from './components/map-view/pick-tree.ts';
 import { TreePanel } from './components/tree-panel/TreePanel.tsx';
+import type { TreeRecord } from './shared/tree-data.ts';
 
 export function App() {
   const [selected, setSelected] = useState<SelectedTree | null>(null);
   const [cover, setCover] = useState<Cover | null>(null);
+  // Trees planted before 1900 to highlight on the map, or null when the highlight is off
+  const [historic, setHistoric] = useState<TreeRecord[] | null>(null);
 
   return (
     <>
-      <MapView selected={selected} onSelect={setSelected} cover={cover} />
-      <MapToolbar />
+      <MapView
+        selected={selected}
+        onSelect={setSelected}
+        cover={cover}
+        historic={historic}
+      />
+      <MapToolbar
+        onGoTo={({ id, lngLat, tile, details }) =>
+          setSelected({ id, lngLat, tile, details, goTo: true })
+        }
+        historicShown={historic != null}
+        onHistoricChange={setHistoric}
+      />
       {selected && (
         <TreePanel
           tree={selected}

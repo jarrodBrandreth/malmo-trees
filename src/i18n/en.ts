@@ -20,6 +20,22 @@ export const en = {
     open: 'Show map key',
     close: 'Hide map key',
     size: 'Bigger dot = wider crown',
+    historic: (year: number) => `Planted before ${year}`,
+  },
+  stats: {
+    title: 'Tree stats',
+    open: 'Show tree stats',
+    close: 'Hide tree stats',
+    total: (n: number) => `${n.toLocaleString('en')} trees on the map`,
+    oldest: 'Oldest tree',
+    plantedAround: (year: number) => `Planted around ${year}`,
+    widestTrunk: 'Widest trunk',
+    showOnMap: 'Show on map',
+    historic: (n: number, year: number) =>
+      `Highlight the ${n} trees planted before ${year}`,
+    loading: 'Loading…',
+    loadFailed: "Couldn't load the stats.",
+    retry: 'Try again',
   },
   theme: {
     toDark: 'Switch to dark theme',

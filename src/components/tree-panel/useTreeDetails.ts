@@ -8,7 +8,8 @@ export type DetailsStatus =
   | { state: 'ready'; details: TreeDetails | null }; // null: the tree has no details
 
 // Loads one tree's details. retry() loads them again after an error.
-export function useTreeDetails(id: number) {
+// known: details the caller already has; then nothing is loaded.
+export function useTreeDetails(id: number, known?: TreeDetails) {
   const [attempt, setAttempt] = useState(0);
   // Stored with the tree and attempt it belongs to, so a slow load for an earlier tree is never shown.
   const [result, setResult] = useState<{
@@ -17,7 +18,9 @@ export function useTreeDetails(id: number) {
     status: DetailsStatus;
   } | null>(null);
 
+  const isKnown = known != null;
   useEffect(() => {
+    if (isKnown) return;
     let current = true; // false once the tree changes, so a slow load can't win
     loadTreeDetails(id).then(
       (details) => {
@@ -32,10 +35,11 @@ export function useTreeDetails(id: number) {
     return () => {
       current = false;
     };
-  }, [id, attempt]);
+  }, [id, attempt, isKnown]);
 
-  const status: DetailsStatus =
-    result?.id === id && result.attempt === attempt
+  const status: DetailsStatus = known
+    ? { state: 'ready', details: known }
+    : result?.id === id && result.attempt === attempt
       ? result.status
       : { state: 'loading' };
   return { status, retry: () => setAttempt((n) => n + 1) };

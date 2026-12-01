@@ -107,20 +107,21 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
   const details = status.state === 'ready' ? status.details : null;
   const detail = (shown: Shown) =>
     status.state === 'loading' ? format.loading : shown;
+  // The panel shows the rows in this order.
   const rows: [label: string, value: Shown][] = [
-    [f.type, detail(format.coded('type', details?.type))],
-    [f.vitality, detail(format.vitality(details?.vitality))],
-    [
-      f.ground_cover,
-      detail(format.coded('ground_cover', details?.ground_cover)),
-    ],
     [f.origin, detail(format.coded('origin', details?.origin))],
     [f.planting_year, detail(format.year(details?.planting_year))],
+    [f.type, detail(format.coded('type', details?.type))],
     [
       f.trunk_diameter_cm,
       detail(format.length(details?.trunk_diameter_cm, 'centimeter')),
     ],
     [f.crown_diameter_m, format.length(crown_diameter_m, 'meter')], // from the tile, never loading
+    [f.vitality, detail(format.vitality(details?.vitality))],
+    [
+      f.ground_cover,
+      detail(format.coded('ground_cover', details?.ground_cover)),
+    ],
     [f.survey_date, detail(format.date(details?.survey_date))],
   ];
 
@@ -211,7 +212,15 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
                     aria-hidden="true"
                   />
                 )}
-                {value.text}
+                {value.kind === 'none' ? (
+                  // A dash on screen; screen readers hear the words instead.
+                  <>
+                    <span aria-hidden="true">–</span>
+                    <span className={styles.hidden}>{value.text}</span>
+                  </>
+                ) : (
+                  value.text
+                )}
               </dd>
             </div>
           ))}

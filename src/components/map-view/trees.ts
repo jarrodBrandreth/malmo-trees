@@ -20,8 +20,15 @@ export const treesSources: Record<string, SourceSpecification> = {
 };
 
 // Small dots when zoomed out, then each tree's real crown size when zoomed in.
-// 0.046 and 1.48 turn metres into pixels at Malmö's latitude at zoom 13 and 18.
+// 0.046 and 5.92 turn metres into pixels at Malmö's latitude at zoom 13 and 20.
 // Trees with no crown size are drawn as 4 m wide.
+// Crowns are capped at 30 m, so a bad value in the data (such as 67 m) can't cover nearby trees.
+const crownDiameter: ExpressionSpecification = [
+  'min',
+  30,
+  ['coalesce', ['get', 'crown_diameter_m'], 4],
+];
+
 const treeRadius: ExpressionSpecification = [
   'interpolate',
   ['exponential', 2],
@@ -29,9 +36,9 @@ const treeRadius: ExpressionSpecification = [
   10,
   1.5,
   13,
-  ['max', 2, ['*', ['coalesce', ['get', 'crown_diameter_m'], 4], 0.046]],
-  18,
-  ['max', 2, ['*', ['coalesce', ['get', 'crown_diameter_m'], 4], 1.48]],
+  ['max', 3, ['*', crownDiameter, 0.046]],
+  20,
+  ['max', 3, ['*', crownDiameter, 5.92]],
 ];
 
 // Matches only the selected tree; -1 matches nothing, as tree ids start at 0.

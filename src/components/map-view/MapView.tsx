@@ -97,7 +97,7 @@ export function MapView({ selected, onSelect, cover }: MapViewProps) {
       zoom: 12,
       minZoom: 10, // don't zoom out past the map area
       // The basemap tiles stop at z15 and the tree tiles at z14. MapLibre stretches both up to here.
-      maxZoom: 18,
+      maxZoom: 20,
       maxBounds: [
         [12.82, 55.458],
         [13.24, 55.702],

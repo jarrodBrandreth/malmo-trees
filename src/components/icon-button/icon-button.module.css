@@ -14,8 +14,11 @@
 }
 
 /* A tint over whatever background the button has, so it also works on a filled button. */
-.button:hover {
-  background-image: linear-gradient(var(--color-hover), var(--color-hover));
+/* Only on devices that really hover, so taps on touch screens don't leave it stuck on. */
+@media (hover: hover) {
+  .button:hover {
+    background-image: linear-gradient(var(--color-hover), var(--color-hover));
+  }
 }
 
 /* Default icon size, in step with the button; :where() keeps it easy to override. */

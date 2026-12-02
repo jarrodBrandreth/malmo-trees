@@ -34,8 +34,11 @@
   cursor: pointer;
 }
 
-.option:hover {
-  color: var(--color-text);
+/* Only on devices that really hover, so taps on touch screens don't leave it stuck on. */
+@media (hover: hover) {
+  .option:hover {
+    color: var(--color-text);
+  }
 }
 
 /* The picked option looks raised, like a button on the track. */

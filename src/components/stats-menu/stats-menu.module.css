@@ -54,9 +54,12 @@
   text-align: start;
 }
 
-.record:hover,
-.toggle:hover {
-  background-color: var(--color-hover);
+/* Only on devices that really hover, so taps on touch screens don't leave it stuck on. */
+@media (hover: hover) {
+  .record:hover,
+  .toggle:hover {
+    background-color: var(--color-hover);
+  }
 }
 
 .recordText {

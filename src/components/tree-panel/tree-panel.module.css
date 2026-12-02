@@ -81,8 +81,11 @@
   font-weight: var(--weight-bold);
 }
 
-.more:hover {
-  background: var(--color-hover);
+/* Only on devices that really hover, so taps on touch screens don't leave it stuck on. */
+@media (hover: hover) {
+  .more:hover {
+    background: var(--color-hover);
+  }
 }
 
 .details {

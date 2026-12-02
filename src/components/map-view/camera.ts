@@ -6,34 +6,61 @@ export type Cover = { side: 'bottom' | 'left'; size: number };
 // A tree this close to the edge of the open area counts as hidden.
 const MARGIN_PX = 32;
 
+// The part of the map the panel leaves open, in pixels,
+// or null if it's too small to aim a tree at.
+function openArea(map: Map, cover: Cover) {
+  const { clientWidth: right, clientHeight: height } = map.getContainer();
+  const left = cover.side === 'left' ? cover.size : 0;
+  const bottom = height - (cover.side === 'bottom' ? cover.size : 0);
+  if (right - left < 2 * MARGIN_PX || bottom < 2 * MARGIN_PX) return null;
+  return { left, right, top: 0, bottom };
+}
+
+// Whether a tree is clear of the open area's edges.
+function inArea(
+  tree: { x: number; y: number },
+  area: { left: number; right: number; top: number; bottom: number },
+) {
+  return (
+    tree.x >= area.left + MARGIN_PX &&
+    tree.x <= area.right - MARGIN_PX &&
+    tree.y >= area.top + MARGIN_PX &&
+    tree.y <= area.bottom - MARGIN_PX
+  );
+}
+
 // Moves the map only if the tree is hidden behind the panel or off screen.
 // Then it lands in the middle of the open area. The zoom stays the same.
 // MapLibre skips the animation when the user's device asks for reduced motion.
 export function keepVisible(map: Map, lngLat: [number, number], cover: Cover) {
-  const { clientWidth: width, clientHeight: height } = map.getContainer();
-  const left = cover.side === 'left' ? cover.size : 0;
-  const bottom = height - (cover.side === 'bottom' ? cover.size : 0);
+  const area = openArea(map, cover);
   // Too little open map to aim for: leave it to the user.
-  if (width - left < 2 * MARGIN_PX || bottom < 2 * MARGIN_PX) return;
-
+  if (!area) return;
   const tree = map.project(lngLat);
-  const visible =
-    tree.x >= left + MARGIN_PX &&
-    tree.x <= width - MARGIN_PX &&
-    tree.y >= MARGIN_PX &&
-    tree.y <= bottom - MARGIN_PX;
-  if (visible) return;
+  if (inArea(tree, area)) return;
 
-  const target = { x: (left + width) / 2, y: bottom / 2 };
+  const target = { x: (area.left + area.right) / 2, y: area.bottom / 2 };
   map.panBy([tree.x - target.x, tree.y - target.y]);
 }
 
 // How far in "go to tree" zooms: close enough to see the tree's own crown.
 const GO_TO_ZOOM = 18;
-// Longest flight: a far jump at a high zoom would otherwise take about 5 seconds.
+// Longest flight. A longer one, like from the farthest zoom out, jumps there instead of flying.
 const MAX_FLIGHT_MS = 2000;
 // Room for the toolbar in the top-right corner
 const TOOLBAR_PX = 64;
+
+// Slack for rounding: a flight to GO_TO_ZOOM can end a hair short of it.
+const ZOOM_SLACK = 0.01;
+
+// Whether "go to tree" would change anything: the map is zoomed out further than
+// GO_TO_ZOOM, or the tree is off screen or behind the panel.
+// With too little open map, only the zoom counts: moving the map wouldn't help.
+export function canZoomTo(map: Map, lngLat: [number, number], cover: Cover) {
+  if (map.getZoom() < GO_TO_ZOOM - ZOOM_SLACK) return true;
+  const area = openArea(map, cover);
+  return area != null && !inArea(map.project(lngLat), area);
+}
 
 // Flies to a tree and puts it in the middle of the open area.
 // Uses offset, not padding: padding would stay on the map after the flight.

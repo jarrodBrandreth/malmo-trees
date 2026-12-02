@@ -61,6 +61,7 @@ export const en = {
   },
   treePanel: {
     close: 'Close tree details',
+    zoomTo: 'Zoom in on tree',
     more: 'Show more',
     less: 'Show less',
     loadFailed: "Couldn't load the details.",

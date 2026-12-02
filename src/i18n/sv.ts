@@ -62,6 +62,7 @@ export const sv = {
   },
   treePanel: {
     close: 'Stäng trädinformation',
+    zoomTo: 'Zooma in på trädet',
     more: 'Visa mer',
     less: 'Visa mindre',
     loadFailed: 'Det gick inte att ladda uppgifterna.',

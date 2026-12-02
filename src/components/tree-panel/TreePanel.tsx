@@ -10,7 +10,7 @@ import { IconButton } from '#src/components/icon-button/IconButton.tsx';
 import type { Cover } from '#src/components/map-view/camera.ts';
 import type { SelectedTree } from '#src/components/map-view/pick-tree.ts';
 import { LoadError } from '#src/components/load-error/LoadError.tsx';
-import { CloseIcon } from '#src/components/ui-icons/index.ts';
+import { CloseIcon, ZoomIcon } from '#src/components/ui-icons/index.ts';
 import { VisuallyHidden } from '#src/components/visually-hidden/VisuallyHidden.tsx';
 import { useT } from '#src/i18n/useT.ts';
 import { formatters, type Shown } from '#src/i18n/format.ts';
@@ -25,13 +25,23 @@ const SWIPE_PX = 24;
 type TreePanelProps = {
   tree: SelectedTree;
   onClose: () => void;
+  // Whether "go to tree" would move the map. The button hides when it wouldn't.
+  canZoomTo: boolean;
+  // Flies the map to the tree and zooms in on it.
+  onZoomTo: () => void;
   // Called whenever the panel's size changes, and with null when it closes.
   onCoverChange: (cover: Cover | null) => void;
 };
 
 // Name and category from the map tiles show at once; the rest loads from the detail chunks.
 // Phone: a sheet that opens short and expands. Wide screen: a panel on the left with everything.
-export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
+export function TreePanel({
+  tree,
+  onClose,
+  canZoomTo,
+  onZoomTo,
+  onCoverChange,
+}: TreePanelProps) {
   const i18n = useT();
   const { t } = i18n;
   const format = formatters(i18n);
@@ -174,6 +184,16 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
               : `${f.category}: ${categoryShown.text}`}
           </p>
         </div>
+        {canZoomTo && (
+          <IconButton
+            className={styles.zoom}
+            aria-label={t.treePanel.zoomTo}
+            title={t.treePanel.zoomTo}
+            onClick={onZoomTo}
+          >
+            <ZoomIcon />
+          </IconButton>
+        )}
         <IconButton
           className={styles.close}
           aria-label={t.treePanel.close}

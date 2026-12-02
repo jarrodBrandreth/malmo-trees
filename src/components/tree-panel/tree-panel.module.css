@@ -27,9 +27,9 @@
 .header {
   display: grid;
   grid-template-areas:
-    'handle handle'
-    'names close';
-  grid-template-columns: 1fr auto;
+    'handle handle handle'
+    'names zoom close';
+  grid-template-columns: 1fr auto auto;
   align-items: start;
   column-gap: 8px;
   touch-action: none;
@@ -48,6 +48,10 @@
   grid-area: names;
   min-width: 0;
   padding-top: 8px;
+}
+
+.zoom {
+  grid-area: zoom;
 }
 
 .close {
@@ -169,7 +173,7 @@
   }
 
   .header {
-    grid-template-areas: 'names close';
+    grid-template-areas: 'names zoom close';
     touch-action: auto;
   }
 

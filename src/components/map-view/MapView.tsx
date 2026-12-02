@@ -8,6 +8,7 @@ import { useT } from '#src/i18n/useT.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
 import type { Cover } from './camera.ts';
 import type { SelectedTree } from './pick-tree.ts';
+import { useCanZoomTo } from './hooks/useCanZoomTo.ts';
 import { useFollowSelected } from './hooks/useFollowSelected.ts';
 import { useGeolocate } from './hooks/useGeolocate.ts';
 import { useHistoric } from './hooks/useHistoric.ts';
@@ -23,9 +24,17 @@ type MapViewProps = {
   cover: Cover | null;
   // Trees planted before 1900 to highlight, or null when the highlight is off.
   historic: TreeRecord[] | null;
+  // Called with whether "go to tree" would move the map: zoomed out, or the tree out of view.
+  onCanZoomToChange: (can: boolean) => void;
 };
 
-export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
+export function MapView({
+  selected,
+  onSelect,
+  cover,
+  historic,
+  onCanZoomToChange,
+}: MapViewProps) {
   const selectedId = selected?.id ?? null;
   const containerRef = useRef<HTMLDivElement>(null);
   const { lang, t } = useT();
@@ -38,6 +47,7 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   useSelectionRing(mapRef, selectedId);
   useHistoric(mapRef, historic, cover);
   useFollowSelected(mapRef, selected, cover);
+  useCanZoomTo(mapRef, selected, cover, onCanZoomToChange);
 
   return (
     <>

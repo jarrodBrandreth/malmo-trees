@@ -3,7 +3,7 @@ import {
   CATEGORY_COLORS,
   HISTORIC_COLOR,
 } from '#src/components/map-view/colors.ts';
-import { TREE_OPACITY } from '#src/components/map-view/trees.ts';
+import { TREE_OPACITY } from '#src/components/map-view/layers/trees.ts';
 import { useT } from '#src/i18n/useT.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
 import { HISTORIC_BEFORE_YEAR } from '#src/shared/tree-data.ts';

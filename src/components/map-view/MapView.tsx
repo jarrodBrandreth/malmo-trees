@@ -30,14 +30,22 @@ import { pickTree, type SelectedTree } from './pick-tree.ts';
 import {
   HISTORIC_LAYER,
   HISTORIC_SOURCE,
-  SELECTED_TREE_LAYERS,
-  TREES_LAYER,
   historicData,
+  historicLayer,
+  historicSource,
+} from './layers/historic.ts';
+import {
+  SELECTION_RING_LAYERS,
   selectedTreeFilter,
+  selectionRingLayers,
+} from './layers/selection-ring.ts';
+import {
+  TREES_LAYER,
+  TREES_SOURCE,
   treeOpacity,
-  treesLayers,
-  treesSources,
-} from './trees.ts';
+  treesLayer,
+  treesSource,
+} from './layers/trees.ts';
 
 // Lets sources use `pmtiles://` URLs.
 const protocol = new Protocol();
@@ -115,13 +123,16 @@ const mapStyle = (
       url: `pmtiles://${publicUrl('malmo.pmtiles')}`,
       attribution: '© OpenStreetMap',
     },
-    ...treesSources(historic),
+    [TREES_SOURCE]: treesSource(),
+    [HISTORIC_SOURCE]: historicSource(historic),
   },
 
   layers: [
     // Trees sit between the basemap and its labels, so labels stay readable.
     ...layers('protomaps', namedFlavor(theme)), // no `lang` = no labels
-    ...treesLayers(theme, selectedId, historic != null),
+    treesLayer(theme, historic != null),
+    historicLayer(theme, historic != null),
+    ...selectionRingLayers(selectedId),
     ...labelLayers(lang, theme),
   ],
 });
@@ -243,7 +254,7 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   useEffect(() => {
     selectedRef.current = selectedId;
     const map = mapRef.current;
-    for (const layer of SELECTED_TREE_LAYERS) {
+    for (const layer of SELECTION_RING_LAYERS) {
       if (map?.getLayer(layer)) {
         map.setFilter(layer, selectedTreeFilter(selectedId));
       }

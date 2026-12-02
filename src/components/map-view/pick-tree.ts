@@ -1,6 +1,7 @@
 import type { Map, PointLike } from 'maplibre-gl';
 import type { TreeDetails, TreeTileProperties } from '#src/shared/tree-data.ts';
-import { HISTORIC_LAYER, TREES_LAYER } from './trees.ts';
+import { HISTORIC_LAYER } from './layers/historic.ts';
+import { TREES_LAYER } from './layers/trees.ts';
 
 // A tree picked on the map, with what the tiles know about it.
 export type SelectedTree = {

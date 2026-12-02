@@ -1,0 +1,52 @@
+/* No position of its own, so the panel lines up with the toolbar's right edge. */
+.root {
+  display: contents;
+}
+
+/* Under the toolbar, against the right edge. Scrolls when taller than the screen.
+   Needs --speed from the toolbar. Each menu sets its own width and padding. */
+.panel {
+  position: absolute;
+  top: calc(var(--control-size) + 8px);
+  right: 0;
+  max-width: calc(100vw - 2 * var(--edge));
+  max-height: calc(
+    100dvh - var(--control-size) - 8px - 2 * var(--edge) -
+      env(safe-area-inset-bottom)
+  );
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: var(--panel-radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 0 0 2px var(--color-shadow);
+
+  /* Closed: pushed past the right edge, then hidden once the slide ends. */
+  translate: calc(100% + var(--edge) + 2px) 0;
+  visibility: hidden;
+  transition:
+    translate var(--speed) ease,
+    visibility 0s linear var(--speed);
+}
+
+.panel[data-open='true'] {
+  translate: 0 0;
+  visibility: visible;
+  transition:
+    translate var(--speed) ease,
+    visibility 0s;
+}
+
+/* Top-right, on the same row as the panel's first heading. */
+.close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .panel[data-open='true'] {
+    transition: none;
+  }
+}

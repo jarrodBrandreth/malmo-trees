@@ -1,0 +1,5 @@
+.retry {
+  color: var(--color-focus);
+  font-weight: var(--weight-bold);
+  text-decoration: underline;
+}

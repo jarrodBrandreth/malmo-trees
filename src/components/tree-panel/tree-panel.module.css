@@ -125,17 +125,6 @@
   color: var(--color-text-muted);
 }
 
-/* Read by screen readers, not shown on screen */
-.hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 /* Vitality: the word carries the meaning; the dot adds a quick visual cue. */
 .dot {
   display: inline-block;
@@ -165,12 +154,6 @@
 
 .error {
   padding-top: 8px;
-}
-
-.retry {
-  color: var(--color-focus);
-  font-weight: var(--weight-bold);
-  text-decoration: underline;
 }
 
 @media (min-width: 768px) {

@@ -1,0 +1,57 @@
+/* The whole row is the button, so it's an easy target. Needs --speed from the toolbar. */
+.button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--control-size);
+  padding: 6px 8px;
+  border-radius: var(--button-radius);
+  color: inherit;
+  text-align: start;
+}
+
+/* Only on devices that really hover, so taps on touch screens don't leave it stuck on. */
+@media (hover: hover) {
+  .button:hover {
+    background-color: var(--color-hover);
+  }
+}
+
+/* Pushed to the end of the row, after the text. */
+.track {
+  position: relative;
+  flex-shrink: 0;
+  width: 32px;
+  height: 18px;
+  margin-inline-start: auto;
+  border-radius: 9px;
+  background: var(--color-text-muted);
+  transition: background-color var(--speed) ease;
+}
+
+.track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  transition: translate var(--speed) ease;
+}
+
+.button[aria-pressed='true'] .track {
+  background: var(--switch-on, var(--color-focus));
+}
+
+.button[aria-pressed='true'] .track::after {
+  translate: 14px 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  .track::after {
+    transition: none;
+  }
+}

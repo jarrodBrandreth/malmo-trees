@@ -9,9 +9,11 @@ import {
 import { IconButton } from '#src/components/icon-button/IconButton.tsx';
 import type { Cover } from '#src/components/map-view/camera.ts';
 import type { SelectedTree } from '#src/components/map-view/pick-tree.ts';
+import { LoadError } from '#src/components/load-error/LoadError.tsx';
 import { CloseIcon } from '#src/components/ui-icons/index.ts';
+import { VisuallyHidden } from '#src/components/visually-hidden/VisuallyHidden.tsx';
 import { useT } from '#src/i18n/useT.ts';
-import { formatters, type Shown } from './format.ts';
+import { formatters, type Shown } from '#src/i18n/format.ts';
 import styles from './tree-panel.module.css';
 import { useTreeDetails } from './useTreeDetails.ts';
 
@@ -104,7 +106,7 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
   const f = t.treePanel.fields;
 
   // While loading, every detail row shows the loading value. After an error they show no data.
-  const details = status.state === 'ready' ? status.details : null;
+  const details = status.state === 'ready' ? status.data : null;
   const detail = (shown: Shown) =>
     status.state === 'loading' ? format.loading : shown;
   // The panel shows the rows in this order.
@@ -193,12 +195,12 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
 
       <div id={detailsId} className={styles.details}>
         {status.state === 'error' && (
-          <p className={styles.error}>
-            {t.treePanel.loadFailed}{' '}
-            <button type="button" className={styles.retry} onClick={retry}>
-              {t.treePanel.retry}
-            </button>
-          </p>
+          <LoadError
+            className={styles.error}
+            message={t.treePanel.loadFailed}
+            retryLabel={t.treePanel.retry}
+            onRetry={retry}
+          />
         )}
         <dl className={styles.fields} aria-busy={status.state === 'loading'}>
           {rows.map(([label, value]) => (
@@ -209,7 +211,7 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
                   // A dash on screen; screen readers hear the words instead.
                   <>
                     <span aria-hidden="true">–</span>
-                    <span className={styles.hidden}>{value.text}</span>
+                    <VisuallyHidden>{value.text}</VisuallyHidden>
                   </>
                 ) : (
                   value.text

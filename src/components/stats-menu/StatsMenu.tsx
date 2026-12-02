@@ -1,13 +1,14 @@
-import { useId, useRef, type KeyboardEvent } from 'react';
-import { IconButton } from '#src/components/icon-button/IconButton.tsx';
-import { MenuPanel } from '#src/components/menu-panel/MenuPanel.tsx';
-import { formatters } from '#src/components/tree-panel/format.ts';
+import { useId } from 'react';
+import { LoadError } from '#src/components/load-error/LoadError.tsx';
+import { Switch } from '#src/components/switch/Switch.tsx';
+import { ToolbarMenu } from '#src/components/toolbar-menu/ToolbarMenu.tsx';
 import {
   ArrowIcon,
   ChartIcon,
   HourGlassIcon,
 } from '#src/components/ui-icons/index.ts';
-import { useClickOutside } from '#src/hooks/useClickOutside.ts';
+import { VisuallyHidden } from '#src/components/visually-hidden/VisuallyHidden.tsx';
+import { formatters } from '#src/i18n/format.ts';
 import { useT } from '#src/i18n/useT.ts';
 import {
   HISTORIC_BEFORE_YEAR,
@@ -30,7 +31,6 @@ type StatsMenuProps = {
 };
 
 // A button that shows facts about all the trees, worked out by the import (stats.json).
-// Its button, Esc, or a press anywhere outside it closes it.
 export function StatsMenu({
   open,
   onOpenChange,
@@ -42,17 +42,7 @@ export function StatsMenu({
   const { t } = i18n;
   const format = formatters(i18n);
   const titleId = useId();
-  const rootRef = useRef<HTMLDivElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
   const { status, retry } = useTreeStats(open);
-  useClickOutside(rootRef, open, () => onOpenChange(false));
-
-  // Esc only while focus is on the stats, so it doesn't also close a tree panel.
-  const onKeyDown = (event: KeyboardEvent) => {
-    if (event.key !== 'Escape' || !open) return;
-    onOpenChange(false);
-    buttonRef.current?.focus();
-  };
 
   // One row per record: what it is, the value, the tree's name, and an arrow to go there.
   const record = (
@@ -73,7 +63,7 @@ export function StatsMenu({
             <span className={styles.name}>
               {format.name(tree.tile.scientific_name).title.text}
             </span>
-            <span className={styles.hidden}>{t.stats.showOnMap}</span>
+            <VisuallyHidden>{t.stats.showOnMap}</VisuallyHidden>
           </span>
           <ArrowIcon className={styles.arrow} />
         </button>
@@ -81,83 +71,71 @@ export function StatsMenu({
     );
 
   return (
-    <div ref={rootRef} className={styles.root} onKeyDown={onKeyDown}>
-      <IconButton
-        ref={buttonRef}
-        floating
-        aria-label={open ? t.stats.close : t.stats.open}
-        aria-expanded={open}
-        aria-controls={panelId}
-        onClick={() => onOpenChange(!open)}
-      >
-        <ChartIcon />
-      </IconButton>
-      <MenuPanel
-        id={panelId}
-        open={open}
-        aria-labelledby={titleId}
-        aria-busy={status.state === 'loading'}
-        className={styles.panel}
-      >
-        <h2 id={titleId} className={styles.title}>
-          {t.stats.title}
-        </h2>
+    <ToolbarMenu
+      id={panelId}
+      open={open}
+      onOpenChange={onOpenChange}
+      icon={<ChartIcon />}
+      openLabel={t.stats.open}
+      closeLabel={t.stats.close}
+      aria-labelledby={titleId}
+      aria-busy={status.state === 'loading'}
+      className={styles.panel}
+    >
+      <h2 id={titleId} className={styles.title}>
+        {t.stats.title}
+      </h2>
 
-        {status.state === 'loading' && (
-          <p className={styles.message}>{t.stats.loading}</p>
-        )}
+      {status.state === 'loading' && (
+        <p className={styles.message}>{t.stats.loading}</p>
+      )}
 
-        {status.state === 'error' && (
-          <p className={styles.message}>
-            {t.stats.loadFailed}{' '}
-            <button type="button" className={styles.retry} onClick={retry}>
-              {t.stats.retry}
-            </button>
+      {status.state === 'error' && (
+        <LoadError
+          className={styles.message}
+          message={t.stats.loadFailed}
+          retryLabel={t.stats.retry}
+          onRetry={retry}
+        />
+      )}
+
+      {status.state === 'ready' && (
+        <>
+          <p className={styles.total}>
+            {t.stats.total(status.data.totals.trees)}
           </p>
-        )}
-
-        {status.state === 'ready' && (
-          <>
-            <p className={styles.total}>
-              {t.stats.total(status.stats.totals.trees)}
-            </p>
-            <ul className={styles.records}>
-              {record(
-                t.stats.oldest,
-                status.stats.records.oldest,
-                t.stats.plantedAround(status.stats.records.oldest?.value ?? 0),
-              )}
-              {record(
-                t.stats.widestTrunk,
-                status.stats.records.widestTrunk,
-                format.length(
-                  status.stats.records.widestTrunk?.value,
-                  'centimeter',
-                ).text,
-              )}
-            </ul>
-            {status.stats.historic.length > 0 && (
-              <button
-                type="button"
-                className={styles.toggle}
-                aria-pressed={historicShown}
-                onClick={() =>
-                  onHistoricChange(historicShown ? null : status.stats.historic)
-                }
-              >
-                <HourGlassIcon className={styles.hourglass} />
-                <span className={styles.toggleText}>
-                  {t.stats.historic(
-                    status.stats.historic.length,
-                    HISTORIC_BEFORE_YEAR,
-                  )}
-                </span>
-                <span className={styles.switch} aria-hidden="true" />
-              </button>
+          <ul className={styles.records}>
+            {record(
+              t.stats.oldest,
+              status.data.records.oldest,
+              t.stats.plantedAround(status.data.records.oldest?.value ?? 0),
             )}
-          </>
-        )}
-      </MenuPanel>
-    </div>
+            {record(
+              t.stats.widestTrunk,
+              status.data.records.widestTrunk,
+              format.length(
+                status.data.records.widestTrunk?.value,
+                'centimeter',
+              ).text,
+            )}
+          </ul>
+          {status.data.historic.length > 0 && (
+            <Switch
+              className={styles.toggle}
+              pressed={historicShown}
+              onPressedChange={(on) =>
+                onHistoricChange(on ? status.data.historic : null)
+              }
+            >
+              <HourGlassIcon className={styles.hourglass} />
+              {t.stats.historic(
+                status.data.historic.length,
+                HISTORIC_BEFORE_YEAR,
+              )}
+            </Switch>
+          )}
+        </>
+      )}
+    </ToolbarMenu>
   );
 }

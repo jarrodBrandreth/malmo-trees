@@ -1,31 +1,9 @@
-/* No position of its own, so the panel lines up with the toolbar's right edge. */
-.root {
-  display: contents;
-}
-
-/* Under the toolbar, against the right edge. Scrolls when taller than the screen. MenuPanel gives the look and slide. */
+/* ToolbarMenu gives the position, look, slide and close button. */
 .panel {
-  position: absolute;
-  top: calc(var(--control-size) + 8px);
-  right: 0;
   display: grid;
   gap: 16px;
   width: 320px;
-  max-width: calc(100vw - 2 * var(--edge));
-  max-height: calc(
-    100dvh - var(--control-size) - 8px - 2 * var(--edge) -
-      env(safe-area-inset-bottom)
-  );
-  overflow-y: auto;
-  overscroll-behavior: contain;
   padding: 4px 16px 16px;
-}
-
-/* Top-right, on the same row as the first heading. */
-.close {
-  position: absolute;
-  top: 4px;
-  right: 4px;
 }
 
 .section {

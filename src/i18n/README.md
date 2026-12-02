@@ -4,7 +4,7 @@ The app is in English and Swedish. English is the fallback. Translations come in
 
 | Kind        | Where                                                   | Loaded                                 | Used as                                 |
 | ----------- | ------------------------------------------------------- | -------------------------------------- | --------------------------------------- |
-| UI strings  | `en.ts`, `sv.ts` (edit by hand)                         | in the bundle, both languages          | `t.trees.count(n)`, keys checked by tsc |
+| UI strings  | `en.ts`, `sv.ts` (edit by hand)                         | in the bundle, both languages          | `t.stats.total(n)`, keys checked by tsc |
 | Data labels | `public/data/locales/{en,sv}.json` (made by the import) | fetched, current language only, cached | `treeLabel('category', 'deciduous')`    |
 
 Both come from one hook: `const { t, treeLabel, lang, setLang } = useT()`.

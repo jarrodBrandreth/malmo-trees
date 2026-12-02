@@ -3,25 +3,26 @@
 import type { Messages } from './en.ts';
 
 export const sv = {
-  app: {
-    title: 'Träd i Malmö',
-  },
   language: {
-    switchTo: 'Byt till svenska',
     en: 'English',
     sv: 'Svenska',
   },
+  menu: {
+    label: 'Teckenförklaring och inställningar',
+    open: 'Visa teckenförklaring och inställningar',
+    close: 'Dölj teckenförklaring och inställningar',
+  },
   settings: {
-    label: 'Inställningar',
-    open: 'Öppna inställningar',
-    close: 'Stäng inställningar',
+    title: 'Inställningar',
+    language: 'Språk',
+    theme: 'Tema',
+    controlSize: 'Knappstorlek',
   },
   legend: {
     title: 'Teckenförklaring',
-    open: 'Visa teckenförklaring',
-    close: 'Dölj teckenförklaring',
     size: 'Större prick = bredare krona',
     historic: (year: number) => `Planterat före ${year}`,
+    historicHint: 'Slå på i Trädstatistik',
   },
   stats: {
     title: 'Trädstatistik',
@@ -50,11 +51,13 @@ export const sv = {
     close: 'Stäng meddelandet',
   },
   theme: {
-    toDark: 'Byt till mörkt tema',
-    toLight: 'Byt till ljust tema',
+    light: 'Ljust',
+    dark: 'Mörkt',
   },
-  trees: {
-    count: (n: number) => `${n.toLocaleString('sv')} träd`,
+  controlSize: {
+    sm: 'Liten',
+    md: 'Mellan',
+    lg: 'Stor',
   },
   treePanel: {
     close: 'Stäng trädinformation',

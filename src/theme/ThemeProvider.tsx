@@ -15,7 +15,7 @@ import {
 } from './theme.ts';
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  // null until the user toggles. Until then the theme follows the system, live.
+  // null until the user picks. Until then the theme follows the system, live.
   const [saved, setSaved] = useState<Theme | null>(savedTheme);
   const system = useSyncExternalStore(onSystemThemeChange, systemTheme);
   const theme = saved ?? system;
@@ -24,11 +24,10 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     applyTheme(theme);
   }, [theme]);
 
-  const toggleTheme = () => {
-    const next = theme === 'dark' ? 'light' : 'dark';
+  const setTheme = (next: Theme) => {
     saveTheme(next);
     setSaved(next);
   };
 
-  return <ThemeContext value={{ theme, toggleTheme }}>{children}</ThemeContext>;
+  return <ThemeContext value={{ theme, setTheme }}>{children}</ThemeContext>;
 }

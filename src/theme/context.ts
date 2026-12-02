@@ -3,7 +3,7 @@ import type { Theme } from './theme.ts';
 
 export type ThemeState = {
   theme: Theme;
-  toggleTheme: () => void;
+  setTheme: (theme: Theme) => void;
 };
 
 // null outside <ThemeProvider>, so useTheme() can say what's wrong.

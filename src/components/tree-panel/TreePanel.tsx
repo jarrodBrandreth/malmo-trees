@@ -81,7 +81,7 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
   }, [tree]);
 
   // Esc closes the panel while focus is in it or on the map.
-  // Elsewhere, like the settings menu, Esc belongs to that control.
+  // Elsewhere, like the main menu, Esc belongs to that control.
   const close = useEffectEvent(onClose);
   useEffect(() => {
     const panel = panelRef.current!;

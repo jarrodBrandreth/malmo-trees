@@ -18,11 +18,6 @@
   border-radius: var(--button-radius);
 }
 
-/* MapLibre draws the icon at a fixed 29px. This keeps it in step with the button, like ours. */
-.map_view :global(.maplibregl-ctrl-geolocate .maplibregl-ctrl-icon) {
-  background-size: calc(var(--icon-scale) * 100%);
-}
-
 /* The icon is a dark image. Flipping it for dark mode keeps its blue and red states. */
 :root[data-theme='dark']
   .map_view

@@ -1,0 +1,61 @@
+/* No position of its own, so the panel lines up with the toolbar's right edge. */
+.root {
+  display: contents;
+}
+
+/* Under the toolbar, against the right edge. Scrolls when taller than the screen. MenuPanel gives the look and slide. */
+.panel {
+  position: absolute;
+  top: calc(var(--control-size) + 8px);
+  right: 0;
+  display: grid;
+  gap: 16px;
+  width: 320px;
+  max-width: calc(100vw - 2 * var(--edge));
+  max-height: calc(
+    100dvh - var(--control-size) - 8px - 2 * var(--edge) -
+      env(safe-area-inset-bottom)
+  );
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 16px 16px;
+}
+
+/* Top-right, on the same row as the first heading. */
+.close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+}
+
+.section {
+  display: grid;
+  gap: 12px;
+}
+
+.section + .section {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-shadow);
+}
+
+/* As tall as a button, so the first heading lines up with the close button. */
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--control-size);
+  padding-inline-end: var(--control-size); /* room for the close button */
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.section + .section .heading {
+  min-height: 0;
+  padding-inline-end: 0;
+}
+
+.headingIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}

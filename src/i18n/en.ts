@@ -2,25 +2,26 @@
 // every other language must have the same keys (see sv.ts).
 
 export const en = {
-  app: {
-    title: 'Trees in Malmo',
-  },
   language: {
-    switchTo: 'Switch to English', // written in this file's language: it's read by someone switching to it
     en: 'English',
     sv: 'Svenska',
   },
+  menu: {
+    label: 'Legend and settings',
+    open: 'Show legend and settings',
+    close: 'Hide legend and settings',
+  },
   settings: {
-    label: 'Settings',
-    open: 'Open settings',
-    close: 'Close settings',
+    title: 'Settings',
+    language: 'Language',
+    theme: 'Theme',
+    controlSize: 'Button size',
   },
   legend: {
-    title: 'Map key',
-    open: 'Show map key',
-    close: 'Hide map key',
+    title: 'Legend',
     size: 'Bigger dot = wider crown',
     historic: (year: number) => `Planted before ${year}`,
+    historicHint: 'Turn on in Tree stats',
   },
   stats: {
     title: 'Tree stats',
@@ -49,12 +50,13 @@ export const en = {
     close: 'Close message',
   },
   theme: {
-    toDark: 'Switch to dark theme',
-    toLight: 'Switch to light theme',
+    light: 'Light',
+    dark: 'Dark',
   },
-  trees: {
-    count: (n: number) =>
-      `${n.toLocaleString('en')} ${n === 1 ? 'tree' : 'trees'}`,
+  controlSize: {
+    sm: 'Small',
+    md: 'Medium',
+    lg: 'Large',
   },
   treePanel: {
     close: 'Close tree details',

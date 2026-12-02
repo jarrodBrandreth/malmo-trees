@@ -5,6 +5,7 @@ import {
   TREE_OPACITY,
 } from '#src/components/map-view/trees.ts';
 import { useT } from '#src/i18n/useT.ts';
+import { useTheme } from '#src/theme/useTheme.ts';
 import { HISTORIC_BEFORE_YEAR } from '#src/shared/tree-data.ts';
 import styles from './legend-list.module.css';
 
@@ -14,6 +15,7 @@ const categories = ['deciduous', 'conifer', 'unknown'] as const;
 // The amber dots are always listed, with a hint, so the legend doesn't change when they're turned on.
 export function LegendList() {
   const { t, treeLabel } = useT();
+  const { theme } = useTheme(); // conifers are a lighter teal on the dark theme
 
   return (
     <ul
@@ -25,7 +27,7 @@ export function LegendList() {
           <span className={styles.swatch} aria-hidden="true">
             <span
               className={styles.dot}
-              style={{ backgroundColor: CATEGORY_COLORS[category] }}
+              style={{ backgroundColor: CATEGORY_COLORS[theme][category] }}
             />
           </span>
           {treeLabel('category', category)}

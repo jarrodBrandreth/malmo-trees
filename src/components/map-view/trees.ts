@@ -1,3 +1,4 @@
+import { namedFlavor } from '@protomaps/basemaps';
 import type {
   ExpressionSpecification,
   FilterSpecification,
@@ -10,6 +11,12 @@ import { publicUrl } from '#src/utils/public-url.ts';
 
 export const TREES_LAYER = 'trees';
 export const SELECTED_TREE_LAYER = 'trees-selected';
+export const SELECTED_TREE_OUTLINE_LAYER = 'trees-selected-outline';
+// Both layers of the selection ring, which follow the selected tree together
+export const SELECTED_TREE_LAYERS = [
+  SELECTED_TREE_OUTLINE_LAYER,
+  SELECTED_TREE_LAYER,
+];
 export const HISTORIC_SOURCE = 'historic';
 export const HISTORIC_LAYER = 'trees-historic';
 
@@ -54,9 +61,22 @@ const treeRadius: ExpressionSpecification = [
   10,
   1.5,
   13,
-  ['max', 3, ['*', crownDiameter, 0.046]],
+  // 2 px, not 3, so street trees about 8 m apart keep a gap and don't join into solid lines
+  ['max', 2, ['*', crownDiameter, 0.046]],
   20,
   ['max', 3, ['*', crownDiameter, 5.92]],
+];
+
+// An edge in the basemap's ground colour that fades in from zoom 15 to 17,
+// so overlapping crowns read as separate trees close up. Zoomed out, the dots have no edge.
+const treeEdgeWidth: ExpressionSpecification = [
+  'interpolate',
+  ['linear'],
+  ['zoom'],
+  15,
+  0,
+  17,
+  1,
 ];
 
 // Like treeRadius, but never smaller than minPx, so a highlighted tree stays easy to see zoomed out.
@@ -83,22 +103,39 @@ export const selectedTreeFilter = (id: number | null): FilterSpecification => [
   id ?? -1,
 ];
 
-// Dot colour for each tree category. The map legend uses these too.
+// Dot colour for each tree category, per theme. The map legend uses these too.
+// Conifers are teal, not a darker green, so they don't get lost in parks.
+// Dark theme uses a lighter teal, so conifers show on the dark basemap.
 export const CATEGORY_COLORS = {
-  deciduous: '#4c9a2a',
-  conifer: '#1f5f3a',
-  unknown: '#8a8a8a', // also used for trees with no category
-} as const;
+  light: {
+    deciduous: '#4c9a2a',
+    conifer: '#16808a',
+    unknown: '#8a8a8a', // also used for trees with no category
+  },
+  dark: {
+    deciduous: '#4c9a2a',
+    conifer: '#4fc1c7',
+    unknown: '#8a8a8a',
+  },
+} as const satisfies Record<Theme, Record<string, string>>;
 export const TREE_OPACITY = 0.8;
 // The other trees while the historic highlight is on: faded, but still showing streets and parks
 export const DIMMED_TREE_OPACITY = 0.25;
 export const treeOpacity = (historicShown: boolean) =>
   historicShown ? DIMMED_TREE_OPACITY : TREE_OPACITY;
 
-// A ring that stands out against the basemap of each theme
-const ringColor: Record<Theme, string> = { light: '#111111', dark: '#ffffff' };
+// The selection ring is white with a black outline, so it stands out on any tree colour and either theme.
+const RING_COLOR = '#ffffff';
+const RING_WIDTH = 3;
+const RING_OUTLINE_COLOR = '#111111';
+const RING_OUTLINE_WIDTH = 1.5; // shows outside the white ring
 // An edge that keeps each highlighted tree apart from its neighbours
 const edgeColor: Record<Theme, string> = { light: '#ffffff', dark: '#111111' };
+// The basemap's ground colour (`earth` in @protomaps/basemaps), for the edge on every tree
+const groundColor: Record<Theme, string> = {
+  light: namedFlavor('light').earth,
+  dark: namedFlavor('dark').earth,
+};
 
 export const treesLayers = (
   theme: Theme,
@@ -115,13 +152,16 @@ export const treesLayers = (
         'match',
         ['get', 'category'],
         'deciduous',
-        CATEGORY_COLORS.deciduous,
+        CATEGORY_COLORS[theme].deciduous,
         'conifer',
-        CATEGORY_COLORS.conifer,
-        CATEGORY_COLORS.unknown, // unknown or no category
+        CATEGORY_COLORS[theme].conifer,
+        CATEGORY_COLORS[theme].unknown, // unknown or no category
       ],
       'circle-radius': treeRadius,
       'circle-opacity': treeOpacity(historicShown),
+      'circle-stroke-width': treeEdgeWidth,
+      'circle-stroke-color': groundColor[theme],
+      'circle-stroke-opacity': treeOpacity(historicShown),
     },
   },
   // Above the other trees, below the selection ring.
@@ -134,11 +174,25 @@ export const treesLayers = (
       'circle-color': HISTORIC_COLOR,
       'circle-radius': highlightRadius(5),
       'circle-opacity': 0.9,
-      'circle-stroke-width': 1.5,
+      'circle-stroke-width': 1,
       'circle-stroke-color': edgeColor[theme],
     },
   },
-  // Its own layer, so the ring is drawn above neighbouring trees.
+  // Their own layers, so the ring is drawn above neighbouring trees.
+  // The black ring is wider and the white one is drawn on top, leaving a black outline outside.
+  {
+    id: SELECTED_TREE_OUTLINE_LAYER,
+    type: 'circle',
+    source: 'trees',
+    'source-layer': 'trees',
+    filter: selectedTreeFilter(selectedId),
+    paint: {
+      'circle-radius': treeRadius,
+      'circle-opacity': 0,
+      'circle-stroke-width': RING_WIDTH + RING_OUTLINE_WIDTH,
+      'circle-stroke-color': RING_OUTLINE_COLOR,
+    },
+  },
   {
     id: SELECTED_TREE_LAYER,
     type: 'circle',
@@ -148,8 +202,8 @@ export const treesLayers = (
     paint: {
       'circle-radius': treeRadius,
       'circle-opacity': 0,
-      'circle-stroke-width': 3,
-      'circle-stroke-color': ringColor[theme],
+      'circle-stroke-width': RING_WIDTH,
+      'circle-stroke-color': RING_COLOR,
     },
   },
 ];

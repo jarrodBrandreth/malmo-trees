@@ -28,7 +28,7 @@
   --color-text-muted: #666; /* labels and secondary text */
   --color-shadow: rgb(0 0 0 / 10%); /* matches MapLibre's controls */
   --color-hover: rgb(0 0 0 / 5%);
-  --color-focus: #1f5f3a; /* the conifer green from the tree layer */
+  --color-focus: #1f5f3a; /* dark green, readable on light */
 
   color-scheme: light;
 }

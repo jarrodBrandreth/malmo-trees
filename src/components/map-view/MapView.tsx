@@ -28,7 +28,7 @@ import { pickTree, type SelectedTree } from './pick-tree.ts';
 import {
   HISTORIC_LAYER,
   HISTORIC_SOURCE,
-  SELECTED_TREE_LAYER,
+  SELECTED_TREE_LAYERS,
   TREES_LAYER,
   historicData,
   selectedTreeFilter,
@@ -61,8 +61,33 @@ const errorNotice = (code: number): LocationNotice =>
 // A wider halo (outline) than the basemap's default, so text stands out against the trees.
 const LABEL_HALO_WIDTH = 2;
 
+// Park, garden and beach names. The basemap's green is too close to the parks and tree dots to read.
+// Darker on light, paler on dark, so the text stands apart from the green behind it.
+const PARK_LABEL_COLOR: Record<Theme, string> = {
+  light: '#145a32',
+  dark: '#8fe0b0',
+};
+
+// Neighbourhood names. More contrast than the basemap's grey, but still lighter than city names.
+const NEIGHBOURHOOD_LABEL_COLOR: Record<Theme, string> = {
+  light: '#6e6e6e',
+  dark: '#747474',
+};
+
+const labelFlavor = (theme: Theme) => {
+  const flavor = {
+    ...namedFlavor(theme),
+    subplace_label: NEIGHBOURHOOD_LABEL_COLOR[theme],
+  };
+  if (!flavor.pois) return flavor;
+  return {
+    ...flavor,
+    pois: { ...flavor.pois, green: PARK_LABEL_COLOR[theme] },
+  };
+};
+
 const labelLayers = (lang: Lang, theme: Theme): LayerSpecification[] =>
-  layers('protomaps', namedFlavor(theme), { lang, labelsOnly: true }).map(
+  layers('protomaps', labelFlavor(theme), { lang, labelsOnly: true }).map(
     (layer) =>
       layer.type === 'symbol'
         ? {
@@ -223,8 +248,10 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   useEffect(() => {
     selectedRef.current = selectedId;
     const map = mapRef.current;
-    if (map?.getLayer(SELECTED_TREE_LAYER)) {
-      map.setFilter(SELECTED_TREE_LAYER, selectedTreeFilter(selectedId));
+    for (const layer of SELECTED_TREE_LAYERS) {
+      if (map?.getLayer(layer)) {
+        map.setFilter(layer, selectedTreeFilter(selectedId));
+      }
     }
   }, [selectedId]);
 
@@ -250,11 +277,17 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
       'visibility',
       historic ? 'visible' : 'none',
     );
-    map.setPaintProperty(
-      TREES_LAYER,
+    // The edge fades with the dots, so dimmed trees don't keep a full-strength edge
+    for (const property of [
       'circle-opacity',
-      treeOpacity(historic != null),
-    );
+      'circle-stroke-opacity',
+    ] as const) {
+      map.setPaintProperty(
+        TREES_LAYER,
+        property,
+        treeOpacity(historic != null),
+      );
+    }
     if (historic) fitHistoric(historic);
   }, [historic]);
 

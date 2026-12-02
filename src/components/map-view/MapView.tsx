@@ -1,4 +1,4 @@
-import { useEffect, useEffectEvent, useRef } from 'react';
+import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import type {
   GeoJSONSource,
@@ -11,7 +11,8 @@ import { layers, namedFlavor } from '@protomaps/basemaps';
 // the parts of the map MapLibre builds out of HTML
 import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
-import type { Lang } from '#src/i18n/messages.ts';
+import { messages, type Lang } from '#src/i18n/messages.ts';
+import { Notice } from '#src/components/notice/Notice.tsx';
 import type { TreeRecord } from '#src/shared/tree-data.ts';
 import { useT } from '#src/i18n/useT.ts';
 import type { Theme } from '#src/theme/theme.ts';
@@ -44,6 +45,18 @@ maplibregl.addProtocol('pmtiles', protocol.tile);
 // Vite's dependency pre-bundling moves the main file, so MapLibre can't find the worker
 // ("Worker failed to load"). `?worker&url` makes Vite bundle the worker and give us its URL.
 maplibregl.setWorkerUrl(workerUrl);
+
+// MapLibre's own UI text, in the app's language.
+const mapLocale = (lang: Lang) => ({
+  'GeolocateControl.FindMyLocation': messages[lang].location.findMe,
+  'GeolocateControl.LocationNotAvailable': messages[lang].location.notAvailable,
+});
+
+type LocationNotice = 'outOfBounds' | 'denied' | 'unavailable' | 'timeout';
+
+// Geolocation API error codes: 1 permission denied, 2 position unavailable, 3 timeout.
+const errorNotice = (code: number): LocationNotice =>
+  code === 1 ? 'denied' : code === 3 ? 'timeout' : 'unavailable';
 
 // A wider halo (outline) than the basemap's default, so text stands out against the trees.
 const LABEL_HALO_WIDTH = 2;
@@ -100,7 +113,7 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   const selectedId = selected?.id ?? null;
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
-  const { lang } = useT();
+  const { lang, t } = useT();
   const { theme } = useTheme();
   const styleRef = useRef({ lang, theme }); // what the map's style was built with
   // Read when the style is rebuilt, so a language or theme change keeps the selection.
@@ -109,6 +122,10 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   // The "go to" tree the map last flew to, so it flies once per press
   const flownRef = useRef<SelectedTree | null>(null);
   const select = useEffectEvent((tree: SelectedTree | null) => onSelect(tree));
+  const [notice, setNotice] = useState<{
+    kind: LocationNotice;
+    id: number;
+  } | null>(null);
 
   useEffect(() => {
     const map = new maplibregl.Map({
@@ -122,6 +139,7 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
         [12.82, 55.458],
         [13.24, 55.702],
       ],
+      locale: mapLocale(styleRef.current.lang),
       style: mapStyle(
         styleRef.current.lang,
         styleRef.current.theme,
@@ -130,6 +148,27 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
       ),
     });
     mapRef.current = map;
+
+    // Shows the user's location and follows it. Moving the map pauses following;
+    // pressing the button again moves back and follows again.
+    const geolocate = new maplibregl.GeolocateControl({
+      positionOptions: { enableHighAccuracy: true },
+      trackUserLocation: true,
+    });
+    map.addControl(geolocate, 'bottom-right');
+    // Each message is shown once per press: the control reports every new position or error.
+    let shown = new Set<LocationNotice>();
+    let noticeId = 0;
+    const notify = (kind: LocationNotice) => {
+      if (shown.has(kind)) return;
+      shown.add(kind);
+      setNotice({ kind, id: ++noticeId });
+    };
+    geolocate.on('trackuserlocationstart', () => {
+      shown = new Set();
+    });
+    geolocate.on('outofmaxbounds', () => notify('outOfBounds'));
+    geolocate.on('error', (event) => notify(errorNotice(event.code)));
 
     map.on('click', (event) => select(pickTree(map, event.point)));
     map.on('mouseenter', TREES_LAYER, () => {
@@ -162,6 +201,17 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
       mapStyle(lang, theme, selectedRef.current, historicRef.current),
     );
   }, [lang, theme]);
+
+  // MapLibre sets its button's label once, so a language change sets it again here.
+  useEffect(() => {
+    const button = containerRef.current?.querySelector<HTMLButtonElement>(
+      '.maplibregl-ctrl-geolocate',
+    );
+    if (!button) return;
+    const label = button.disabled ? t.location.notAvailable : t.location.findMe;
+    button.title = label;
+    button.setAttribute('aria-label', label);
+  }, [t]);
 
   // Moves the ring. Skipped until the style has loaded: the first style already has it.
   useEffect(() => {
@@ -216,5 +266,14 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
     }
   }, [selected, cover]);
 
-  return <div ref={containerRef} className={styles.map_view} />;
+  return (
+    <>
+      <div ref={containerRef} className={styles.map_view} />
+      <Notice
+        message={notice && t.location[notice.kind]}
+        id={notice?.id ?? 0}
+        onClose={() => setNotice(null)}
+      />
+    </>
+  );
 }

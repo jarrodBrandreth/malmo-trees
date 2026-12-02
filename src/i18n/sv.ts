@@ -38,6 +38,17 @@ export const sv = {
     loadFailed: 'Det gick inte att ladda statistiken.',
     retry: 'Försök igen',
   },
+  location: {
+    findMe: 'Visa min plats',
+    notAvailable: 'Platsen är inte tillgänglig',
+    outOfBounds: 'Du är utanför Malmö. Kom och hälsa på!',
+    denied: 'Platsen är blockerad. Tillåt den i webbläsarens inställningar.',
+    unavailable: 'Det gick inte att hitta din plats.',
+    timeout: 'Det tog för lång tid att hitta din plats. Försök igen.',
+  },
+  notice: {
+    close: 'Stäng meddelandet',
+  },
   theme: {
     toDark: 'Byt till mörkt tema',
     toLight: 'Byt till ljust tema',

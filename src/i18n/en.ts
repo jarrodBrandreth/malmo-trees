@@ -37,6 +37,17 @@ export const en = {
     loadFailed: "Couldn't load the stats.",
     retry: 'Try again',
   },
+  location: {
+    findMe: 'Show my location',
+    notAvailable: 'Location not available',
+    outOfBounds: "You're outside Malmö. Come and visit!",
+    denied: 'Location is blocked. Allow it in your browser settings.',
+    unavailable: "Couldn't find your location.",
+    timeout: 'Finding your location took too long. Try again.',
+  },
+  notice: {
+    close: 'Close message',
+  },
   theme: {
     toDark: 'Switch to dark theme',
     toLight: 'Switch to light theme',

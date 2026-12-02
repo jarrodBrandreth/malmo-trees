@@ -3,3 +3,24 @@
   height: 100dvh;
   isolation: isolate; /* keep MapLibre's controls stacked inside the map, under the panel */
 }
+
+/* MapLibre's location button, sized and coloured like the toolbar buttons. */
+.map_view :global(.maplibregl-ctrl-bottom-right .maplibregl-ctrl-group) {
+  margin: 0 12px calc(12px + env(safe-area-inset-bottom)) 0;
+  border-radius: var(--control-radius);
+  background-color: var(--color-surface);
+  box-shadow: 0 0 0 2px var(--color-shadow);
+}
+
+.map_view :global(.maplibregl-ctrl-geolocate) {
+  width: var(--control-size);
+  height: var(--control-size);
+  border-radius: var(--control-radius);
+}
+
+/* The icon is a dark image. Flipping it for dark mode keeps its blue and red states. */
+:root[data-theme='dark']
+  .map_view
+  :global(.maplibregl-ctrl-geolocate .maplibregl-ctrl-icon) {
+  filter: invert(1) hue-rotate(180deg);
+}

@@ -1,4 +1,5 @@
 import { namedFlavor } from '@protomaps/basemaps';
+import { CATEGORY_COLORS, HISTORIC_COLOR } from './colors.ts';
 import type {
   ExpressionSpecification,
   FilterSpecification,
@@ -44,8 +45,6 @@ export const treesSources = (
   [HISTORIC_SOURCE]: { type: 'geojson', data: historicData(historic) },
 });
 
-// Small dots when zoomed out, then each tree's real crown size when zoomed in.
-// 0.046 and 5.92 turn metres into pixels at Malmö's latitude at zoom 13 and 20.
 // Trees with no crown size are drawn as 4 m wide.
 // Crowns are capped at 30 m, so a bad value in the data (such as 67 m) can't cover nearby trees.
 const crownDiameter: ExpressionSpecification = [
@@ -54,18 +53,31 @@ const crownDiameter: ExpressionSpecification = [
   ['coalesce', ['get', 'crown_diameter_m'], 4],
 ];
 
-const treeRadius: ExpressionSpecification = [
+// Turn metres into pixels at Malmö's latitude, at zoom 13 and 20.
+const PX_PER_M_Z13 = 0.046;
+const PX_PER_M_Z20 = 5.92;
+
+// Small dots when zoomed out, then each tree's real crown size when zoomed in,
+// never smaller than the given pixel sizes at zoom 10, 13 and 20.
+// A zoom expression must be the top level of the radius, so the minimums go inside it.
+const crownRadius = (
+  minZ10: number,
+  minZ13: number,
+  minZ20: number,
+): ExpressionSpecification => [
   'interpolate',
   ['exponential', 2],
   ['zoom'],
   10,
-  1.5,
+  minZ10,
   13,
-  // 2 px, not 3, so street trees about 8 m apart keep a gap and don't join into solid lines
-  ['max', 2, ['*', crownDiameter, 0.046]],
+  ['max', minZ13, ['*', crownDiameter, PX_PER_M_Z13]],
   20,
-  ['max', 3, ['*', crownDiameter, 5.92]],
+  ['max', minZ20, ['*', crownDiameter, PX_PER_M_Z20]],
 ];
+
+// 2 px at zoom 13, not 3, so street trees about 8 m apart keep a gap and don't join into solid lines.
+const treeRadius = crownRadius(1.5, 2, 3);
 
 // An edge in the basemap's ground colour that fades in from zoom 15 to 17,
 // so overlapping crowns read as separate trees close up. Zoomed out, the dots have no edge.
@@ -79,22 +91,8 @@ const treeEdgeWidth: ExpressionSpecification = [
   1,
 ];
 
-// Like treeRadius, but never smaller than minPx, so a highlighted tree stays easy to see zoomed out.
-// A zoom expression must be the top level of the radius, so this can't wrap treeRadius in 'max'.
-const highlightRadius = (minPx: number): ExpressionSpecification => [
-  'interpolate',
-  ['exponential', 2],
-  ['zoom'],
-  10,
-  minPx,
-  13,
-  ['max', minPx, ['*', crownDiameter, 0.046]],
-  20,
-  ['max', minPx, ['*', crownDiameter, 5.92]],
-];
-
-// Amber, apart from both greens and the grey. The map legend uses it too.
-export const HISTORIC_COLOR = '#e08a00';
+// Never smaller than minPx, so a highlighted tree stays easy to see zoomed out.
+const highlightRadius = (minPx: number) => crownRadius(minPx, minPx, minPx);
 
 // Matches only the selected tree; -1 matches nothing, as tree ids start at 0.
 export const selectedTreeFilter = (id: number | null): FilterSpecification => [
@@ -103,21 +101,6 @@ export const selectedTreeFilter = (id: number | null): FilterSpecification => [
   id ?? -1,
 ];
 
-// Dot colour for each tree category, per theme. The map legend uses these too.
-// Conifers are teal, not a darker green, so they don't get lost in parks.
-// Dark theme uses a lighter teal, so conifers show on the dark basemap.
-export const CATEGORY_COLORS = {
-  light: {
-    deciduous: '#4c9a2a',
-    conifer: '#16808a',
-    unknown: '#8a8a8a', // also used for trees with no category
-  },
-  dark: {
-    deciduous: '#4c9a2a',
-    conifer: '#4fc1c7',
-    unknown: '#8a8a8a',
-  },
-} as const satisfies Record<Theme, Record<string, string>>;
 export const TREE_OPACITY = 0.8;
 // The other trees while the historic highlight is on: faded, but still showing streets and parks
 export const DIMMED_TREE_OPACITY = 0.25;

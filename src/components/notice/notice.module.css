@@ -4,7 +4,7 @@
   right: calc(var(--edge) + var(--control-size) + 12px);
   bottom: calc(var(--edge) + env(safe-area-inset-bottom));
   left: var(--edge);
-  z-index: 2; /* above the map, the toolbar and the tree panel */
+  z-index: 3; /* above the map, the toolbar and the tree panel */
   display: flex;
   justify-content: center;
   pointer-events: none; /* the empty region doesn't block the map */

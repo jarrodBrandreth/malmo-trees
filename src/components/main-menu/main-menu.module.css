@@ -59,3 +59,9 @@
   height: 20px;
   flex-shrink: 0;
 }
+
+/* Small and quiet, under the last section. */
+.updated {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}

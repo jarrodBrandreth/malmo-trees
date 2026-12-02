@@ -35,5 +35,6 @@ CLAUDE.md
 scripts/trees/data/
 # TODO ignored during development until we decide upon deploy
 public/data/
+src/shared/tree-meta.json
 
 

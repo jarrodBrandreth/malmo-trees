@@ -10,10 +10,14 @@ import {
   type TreeMeta,
   type TreeStats,
 } from '#src/shared/tree-data.ts';
+import metaJson from '#src/shared/tree-meta.json';
 import { publicUrl } from '#src/utils/public-url.ts';
 
-async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(publicUrl(path), init);
+// Bundled at build time (see treeMetaPath), so there's nothing to fetch.
+export const treeMeta: TreeMeta = metaJson;
+
+async function fetchJson<T>(path: string): Promise<T> {
+  const response = await fetch(publicUrl(path));
   if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
   return (await response.json()) as T;
 }
@@ -32,41 +36,30 @@ function cached<K, V>(load: (key: K) => Promise<V>) {
   };
 }
 
-// meta.json keeps its name across imports, so 'no-cache' makes the browser
-// check with the server each time instead of reusing an old copy.
-const loadMetaOnce = cached(() =>
-  fetchJson<TreeMeta>(treeDataPaths.meta, { cache: 'no-cache' }),
-);
-export const loadMeta = () => loadMetaOnce(null);
-
 // ?v= changes whenever the labels change, so the browser can't serve old ones.
-export const loadTreeLocale = cached(async (lang: string) => {
-  const { localesVersion } = await loadMeta();
-  const version = encodeURIComponent(localesVersion);
-  return fetchJson<TreeLocale>(`${treeDataPaths.locale(lang)}?v=${version}`);
-});
+const localesVersion = encodeURIComponent(treeMeta.localesVersion);
+export const loadTreeLocale = cached((lang: string) =>
+  fetchJson<TreeLocale>(`${treeDataPaths.locale(lang)}?v=${localesVersion}`),
+);
 
 // ?v= changes whenever the stats change, so the browser can't serve old ones.
-const loadStatsOnce = cached(async () => {
-  const { statsVersion } = await loadMeta();
-  const version = encodeURIComponent(statsVersion);
-  return fetchJson<TreeStats>(`${treeDataPaths.stats}?v=${version}`);
-});
+const statsVersion = encodeURIComponent(treeMeta.statsVersion);
+const loadStatsOnce = cached(() =>
+  fetchJson<TreeStats>(`${treeDataPaths.stats}?v=${statsVersion}`),
+);
 export const loadTreeStats = () => loadStatsOnce(null);
 
 // ?v= changes whenever any tree's details change, so the browser can't serve old ones.
-const loadDetailsChunk = cached(async (chunk: number) => {
-  const { detailsVersion } = await loadMeta();
-  const version = encodeURIComponent(detailsVersion);
-  return fetchJson<TreeDetailsChunk>(
-    `${treeDataPaths.details(chunk)}?v=${version}`,
-  );
-});
+const detailsVersion = encodeURIComponent(treeMeta.detailsVersion);
+const loadDetailsChunk = cached((chunk: number) =>
+  fetchJson<TreeDetailsChunk>(
+    `${treeDataPaths.details(chunk)}?v=${detailsVersion}`,
+  ),
+);
 
 // One tree's details, or null if its chunk has no entry for it.
 // Trees in the same chunk share one fetch.
 export async function loadTreeDetails(id: number): Promise<TreeDetails | null> {
-  const { chunkSize } = await loadMeta();
-  const chunk = await loadDetailsChunk(chunkFor(id, chunkSize));
+  const chunk = await loadDetailsChunk(chunkFor(id, treeMeta.chunkSize));
   return Object.hasOwn(chunk, id) ? chunk[id] : null;
 }

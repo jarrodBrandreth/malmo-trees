@@ -13,15 +13,15 @@ Data labels are written in `scripts/trees/translations/` and split per language 
 
 ## Files
 
-| Path                          | What it is                                                                                                                                         |
-| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `en.ts`                       | English UI strings. Also defines the `Messages` type every language must match.                                                                    |
-| `sv.ts`                       | Swedish UI strings, `satisfies Messages`.                                                                                                          |
-| `messages.ts`                 | All languages, the `Lang` type and the fallback.                                                                                                   |
-| `lang.ts`                     | Picks the language (saved choice → browser → English), saves it, sets `<html lang>`.                                                               |
-| `I18nProvider.tsx`            | Holds the language, loads the data labels. Wraps `<App />` in `main.tsx`.                                                                          |
-| `context.ts`, `useT.ts`       | The context and its hook.                                                                                                                          |
-| `src/utils/load-tree-data.ts` | Fetches and caches `meta.json` and the data labels. `?v=<localesVersion>` (a hash of the locale files) busts the browser cache when labels change. |
+| Path                          | What it is                                                                                                                                                                                               |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `en.ts`                       | English UI strings. Also defines the `Messages` type every language must match.                                                                                                                          |
+| `sv.ts`                       | Swedish UI strings, `satisfies Messages`.                                                                                                                                                                |
+| `messages.ts`                 | All languages, the `Lang` type and the fallback.                                                                                                                                                         |
+| `lang.ts`                     | Picks the language (saved choice → browser → English), saves it, sets `<html lang>`.                                                                                                                     |
+| `I18nProvider.tsx`            | Holds the language, loads the data labels. Wraps `<App />` in `main.tsx`.                                                                                                                                |
+| `context.ts`, `useT.ts`       | The context and its hook.                                                                                                                                                                                |
+| `src/utils/load-tree-data.ts` | Fetches and caches the data labels; the version hashes come from the bundled `src/shared/tree-meta.json`. `?v=<localesVersion>` (a hash of the locale files) busts the browser cache when labels change. |
 
 The page title in `index.html` is the brand name and does not change with the language.
 

@@ -14,6 +14,7 @@ import {
   UNDER_INVESTIGATION,
   chunkFor,
   treeDataPaths,
+  treeMetaPath,
   type TreeDetails,
   type TreeLocale,
   type TreeMeta,
@@ -28,7 +29,8 @@ import { toIsoDate, toMatchKey } from './utils.ts';
 const dir = import.meta.dirname;
 const inputFile = resolve(dir, 'data/input/trad.geojson');
 const outputDir = resolve(dir, 'data/output');
-const publicDir = resolve(dir, '../../public');
+const rootDir = resolve(dir, '../..');
+const publicDir = resolve(rootDir, 'public');
 
 // Trees per detail chunk. Written to meta.json; the client reads it from there.
 const CHUNK_SIZE = 1000;
@@ -377,10 +379,7 @@ const meta: TreeMeta = {
     .digest('hex')
     .slice(0, 12),
 };
-writeFileSync(
-  resolve(publicDir, treeDataPaths.meta),
-  JSON.stringify(meta, null, 2),
-);
+writeFileSync(resolve(rootDir, treeMetaPath), JSON.stringify(meta, null, 2));
 
 console.log(
   `Wrote ${tileFeatures.length} trees, ${chunks.size} detail chunks, locales for ${Object.keys(locales).join(', ')}, ` +

@@ -10,6 +10,7 @@ export const en = {
     label: 'Legend and settings',
     open: 'Show legend and settings',
     close: 'Hide legend and settings',
+    dataFrom: (date: string) => `*Data from ${date}`,
   },
   settings: {
     title: 'Settings',

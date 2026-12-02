@@ -1,9 +1,8 @@
-// The format of the generated tree data in public/data.
+// The format of the generated tree data in public/data and src/shared/tree-meta.json.
 // Shared by the import script (scripts/trees/import.ts) and the client.
 
 // Paths relative to public/
 export const treeDataPaths = {
-  meta: 'data/meta.json',
   stats: 'data/stats.json',
   tiles: 'data/trees.pmtiles',
   detailsDir: 'data/details',
@@ -11,6 +10,10 @@ export const treeDataPaths = {
   localesDir: 'data/locales',
   locale: (lang: string) => `data/locales/${lang}.json`,
 };
+
+// Relative to the repo root. Bundled into the app, not served from public/:
+// new data always ships with a new build. Gitignored, so run the import before the first build.
+export const treeMetaPath = 'src/shared/tree-meta.json';
 
 // scientific_name code for trees whose name the city is still investigating
 export const UNDER_INVESTIGATION = 'under_investigation';

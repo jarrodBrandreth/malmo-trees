@@ -3,6 +3,7 @@ import { IconButton } from '#src/components/icon-button/IconButton.tsx';
 import { LegendList } from '#src/components/legend-list/LegendList.tsx';
 import { MenuPanel } from '#src/components/menu-panel/MenuPanel.tsx';
 import { SegmentedControl } from '#src/components/segmented-control/SegmentedControl.tsx';
+import { formatters } from '#src/components/tree-panel/format.ts';
 import {
   CloseIcon,
   LeafIcon,
@@ -15,6 +16,7 @@ import { useClickOutside } from '#src/hooks/useClickOutside.ts';
 import { messages, type Lang } from '#src/i18n/messages.ts';
 import { useT } from '#src/i18n/useT.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
+import { treeMeta } from '#src/utils/load-tree-data.ts';
 import styles from './main-menu.module.css';
 
 const panelId = 'main-menu-panel';
@@ -29,7 +31,8 @@ type MainMenuProps = {
 // The main menu: a button that opens the legend and the settings.
 // Its button, the close button, Esc, or a press anywhere outside it closes it.
 export function MainMenu({ open, onOpenChange }: MainMenuProps) {
-  const { t, lang, setLang } = useT();
+  const i18n = useT();
+  const { t, lang, setLang } = i18n;
   const { theme, setTheme } = useTheme();
   const { size, setSize } = useControlSize();
   const legendId = useId();
@@ -121,6 +124,12 @@ export function MainMenu({ open, onOpenChange }: MainMenuProps) {
             onChange={setSize}
           />
         </section>
+
+        {treeMeta.updated && (
+          <p className={styles.updated}>
+            {t.menu.dataFrom(formatters(i18n).date(treeMeta.updated).text)}
+          </p>
+        )}
       </MenuPanel>
     </div>
   );

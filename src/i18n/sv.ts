@@ -11,6 +11,7 @@ export const sv = {
     label: 'Teckenförklaring och inställningar',
     open: 'Visa teckenförklaring och inställningar',
     close: 'Dölj teckenförklaring och inställningar',
+    dataFrom: (date: string) => `*Data från ${date}`,
   },
   settings: {
     title: 'Inställningar',

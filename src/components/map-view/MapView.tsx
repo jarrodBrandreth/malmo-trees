@@ -1,13 +1,8 @@
 import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
-import type {
-  GeoJSONSource,
-  LayerSpecification,
-  StyleSpecification,
-} from 'maplibre-gl';
+import type { GeoJSONSource } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { Protocol } from 'pmtiles';
-import { layers, namedFlavor } from '@protomaps/basemaps';
 // the parts of the map MapLibre builds out of HTML
 import 'maplibre-gl/dist/maplibre-gl.css';
 import styles from './map-view.module.css';
@@ -15,9 +10,7 @@ import { messages, type Lang } from '#src/i18n/messages.ts';
 import { Notice } from '#src/components/notice/Notice.tsx';
 import type { TreeRecord } from '#src/shared/tree-data.ts';
 import { useT } from '#src/i18n/useT.ts';
-import type { Theme } from '#src/theme/theme.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
-import { publicUrl } from '#src/utils/public-url.ts';
 import { fitTrees, keepVisible, zoomToTree, type Cover } from './camera.ts';
 import {
   MAX_BOUNDS,
@@ -31,21 +24,13 @@ import {
   HISTORIC_LAYER,
   HISTORIC_SOURCE,
   historicData,
-  historicLayer,
-  historicSource,
 } from './layers/historic.ts';
 import {
   SELECTION_RING_LAYERS,
   selectedTreeFilter,
-  selectionRingLayers,
 } from './layers/selection-ring.ts';
-import {
-  TREES_LAYER,
-  TREES_SOURCE,
-  treeOpacity,
-  treesLayer,
-  treesSource,
-} from './layers/trees.ts';
+import { TREES_LAYER, treeOpacity } from './layers/trees.ts';
+import { mapStyle } from './style/map-style.ts';
 
 // Lets sources use `pmtiles://` URLs.
 const protocol = new Protocol();
@@ -67,75 +52,6 @@ type LocationNotice = 'outOfBounds' | 'denied' | 'unavailable' | 'timeout';
 // Geolocation API error codes: 1 permission denied, 2 position unavailable, 3 timeout.
 const errorNotice = (code: number): LocationNotice =>
   code === 1 ? 'denied' : code === 3 ? 'timeout' : 'unavailable';
-
-// A wider halo (outline) than the basemap's default, so text stands out against the trees.
-const LABEL_HALO_WIDTH = 2;
-
-// Park, garden and beach names. The basemap's green is too close to the parks and tree dots to read.
-// Darker on light, paler on dark, so the text stands apart from the green behind it.
-const PARK_LABEL_COLOR: Record<Theme, string> = {
-  light: '#145a32',
-  dark: '#8fe0b0',
-};
-
-// Neighbourhood names. More contrast than the basemap's grey, but still lighter than city names.
-const NEIGHBOURHOOD_LABEL_COLOR: Record<Theme, string> = {
-  light: '#6e6e6e',
-  dark: '#747474',
-};
-
-const labelFlavor = (theme: Theme) => {
-  const flavor = {
-    ...namedFlavor(theme),
-    subplace_label: NEIGHBOURHOOD_LABEL_COLOR[theme],
-  };
-  if (!flavor.pois) return flavor;
-  return {
-    ...flavor,
-    pois: { ...flavor.pois, green: PARK_LABEL_COLOR[theme] },
-  };
-};
-
-const labelLayers = (lang: Lang, theme: Theme): LayerSpecification[] =>
-  layers('protomaps', labelFlavor(theme), { lang, labelsOnly: true }).map(
-    (layer) =>
-      layer.type === 'symbol'
-        ? {
-            ...layer,
-            paint: { ...layer.paint, 'text-halo-width': LABEL_HALO_WIDTH },
-          }
-        : layer,
-  );
-
-// Basemap place names follow the UI language and colours follow the theme. Tree layers have no text.
-const mapStyle = (
-  lang: Lang,
-  theme: Theme,
-  selectedId: number | null,
-  historic: TreeRecord[] | null,
-): StyleSpecification => ({
-  version: 8,
-  glyphs: publicUrl('fonts/{fontstack}/{range}.pbf'),
-  sprite: publicUrl(`sprites/${theme}`),
-  sources: {
-    protomaps: {
-      type: 'vector',
-      url: `pmtiles://${publicUrl('malmo.pmtiles')}`,
-      attribution: '© OpenStreetMap',
-    },
-    [TREES_SOURCE]: treesSource(),
-    [HISTORIC_SOURCE]: historicSource(historic),
-  },
-
-  layers: [
-    // Trees sit between the basemap and its labels, so labels stay readable.
-    ...layers('protomaps', namedFlavor(theme)), // no `lang` = no labels
-    treesLayer(theme, historic != null),
-    historicLayer(theme, historic != null),
-    ...selectionRingLayers(selectedId),
-    ...labelLayers(lang, theme),
-  ],
-});
 
 type MapViewProps = {
   selected: SelectedTree | null;

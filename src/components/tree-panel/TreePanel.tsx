@@ -57,13 +57,16 @@ export function TreePanel({
   useEffect(() => {
     const panel = panelRef.current!;
     const sheet = window.matchMedia(SHEET_QUERY);
+    // The last size reported, so a measure that finds no change doesn't move the map again.
+    let last: Cover | null = null;
     const measure = () => {
       const rect = panel.getBoundingClientRect();
-      reportCover(
-        sheet.matches
-          ? { side: 'bottom', size: window.innerHeight - rect.top }
-          : { side: 'left', size: rect.right },
-      );
+      const cover: Cover = sheet.matches
+        ? { side: 'bottom', size: window.innerHeight - rect.top }
+        : { side: 'left', size: rect.right };
+      if (last && last.side === cover.side && last.size === cover.size) return;
+      last = cover;
+      reportCover(cover);
     };
     const observer = new ResizeObserver(measure);
     observer.observe(panel);

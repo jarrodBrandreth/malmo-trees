@@ -45,8 +45,8 @@
   gap: 8px;
   min-height: var(--control-size);
   padding-inline-end: var(--control-size); /* room for the close button */
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
 }
 
 .section + .section .heading {

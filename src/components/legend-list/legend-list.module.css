@@ -2,7 +2,7 @@
   display: grid;
   gap: 6px;
   list-style: none;
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
 }
 
 .item {
@@ -15,7 +15,7 @@
 .hint {
   display: block;
   color: var(--color-text-muted);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
 }
 
 /* A fixed-width slot, so the labels line up whatever the dots inside. */

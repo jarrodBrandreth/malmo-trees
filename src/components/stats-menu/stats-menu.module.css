@@ -14,14 +14,14 @@
 }
 
 .title {
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
 }
 
 .message,
 .total {
   margin-top: 4px;
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
 }
 
 .total {
@@ -30,7 +30,7 @@
 
 .retry {
   color: var(--color-focus);
-  font-weight: 600;
+  font-weight: var(--weight-bold);
   text-decoration: underline;
 }
 
@@ -64,18 +64,22 @@
   flex-direction: column;
   flex: 1;
   min-width: 0;
-  font-size: 0.875rem;
-  line-height: 1.35;
+  font-size: var(--text-sm);
+  line-height: var(--leading-tight);
 }
 
-.label,
-.name {
+.label {
   color: var(--color-text-muted);
 }
 
+.name {
+  font-family: var(--font-serif);
+}
+
 .value {
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums; /* digits share one width, so numbers line up */
 }
 
 .arrow,
@@ -92,7 +96,7 @@
 .toggle {
   margin: 8px -8px 0;
   width: calc(100% + 16px);
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
 }
 
 .toggleText {

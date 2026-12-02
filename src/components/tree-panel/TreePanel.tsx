@@ -205,13 +205,6 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
             <div key={label} className={styles.row}>
               <dt>{label}</dt>
               <dd data-kind={value.kind}>
-                {value.vitality != null && (
-                  <span
-                    className={styles.dot}
-                    data-level={value.vitality}
-                    aria-hidden="true"
-                  />
-                )}
                 {value.kind === 'none' ? (
                   // A dash on screen; screen readers hear the words instead.
                   <>
@@ -220,6 +213,14 @@ export function TreePanel({ tree, onClose, onCoverChange }: TreePanelProps) {
                   </>
                 ) : (
                   value.text
+                )}
+                {/* After the word, so every value starts in line. */}
+                {value.vitality != null && (
+                  <span
+                    className={styles.dot}
+                    data-level={value.vitality}
+                    aria-hidden="true"
+                  />
                 )}
               </dd>
             </div>

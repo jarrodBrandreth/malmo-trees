@@ -6,8 +6,8 @@
 
 /* MapLibre's location button, sized and coloured like the toolbar buttons. */
 .map_view :global(.maplibregl-ctrl-bottom-right .maplibregl-ctrl-group) {
-  margin: 0 12px calc(12px + env(safe-area-inset-bottom)) 0;
-  border-radius: var(--control-radius);
+  margin: 0 var(--edge) calc(var(--edge) + env(safe-area-inset-bottom)) 0;
+  border-radius: var(--button-radius);
   background-color: var(--color-surface);
   box-shadow: 0 0 0 2px var(--color-shadow);
 }
@@ -15,7 +15,12 @@
 .map_view :global(.maplibregl-ctrl-geolocate) {
   width: var(--control-size);
   height: var(--control-size);
-  border-radius: var(--control-radius);
+  border-radius: var(--button-radius);
+}
+
+/* MapLibre draws the icon at a fixed 29px. This keeps it in step with the button, like ours. */
+.map_view :global(.maplibregl-ctrl-geolocate .maplibregl-ctrl-icon) {
+  background-size: calc(var(--icon-scale) * 100%);
 }
 
 /* The icon is a dark image. Flipping it for dark mode keeps its blue and red states. */

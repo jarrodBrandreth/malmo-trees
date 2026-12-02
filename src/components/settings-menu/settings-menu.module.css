@@ -1,7 +1,5 @@
-/* A column under the gear. The toolbar places it and sets --edge and --speed. */
+/* A column under the gear. The toolbar places it and sets --speed. */
 .root {
-  --gear-size: var(--control-size);
-
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -16,16 +14,11 @@
   rotate: 60deg;
 }
 
-/* A narrow column of icon buttons. It carries the background and shadow, so the buttons need none. */
+/* A column of icon buttons as wide as the gear. It carries the background and shadow, so the buttons need none. */
 .panel {
-  /* Smaller buttons plus padding keep the panel as wide as the gear. */
-  --panel-padding: 4px;
-  --control-size: calc(var(--gear-size) - 2 * var(--panel-padding));
-
   display: flex;
   flex-direction: column;
   gap: 4px;
-  padding: var(--panel-padding);
 }
 
 @media (prefers-reduced-motion: reduce) {

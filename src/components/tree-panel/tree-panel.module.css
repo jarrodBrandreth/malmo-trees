@@ -74,7 +74,7 @@
   min-height: var(--control-size);
   margin: 4px 0 0 -8px;
   padding: 0 8px;
-  border-radius: var(--control-radius);
+  border-radius: var(--button-radius);
   color: var(--color-focus);
   font-weight: 600;
 }
@@ -171,7 +171,7 @@
     width: 360px;
     max-height: calc(100dvh - 2 * var(--gap));
     padding: 8px 16px 16px;
-    border-radius: var(--control-radius);
+    border-radius: var(--panel-radius);
   }
 
   .header {

@@ -1,6 +1,12 @@
 :root {
-  --control-size: 44px; /* tap target for every button over the map */
-  --control-radius: 6px;
+  --control-size: 38px; /* every button over the map; md, the default. The user picks the size. */
+  /* Corner size in px, shared by panels and buttons. A plain number, as CSS can't multiply two lengths. */
+  --radius: 6;
+  --panel-radius: calc(var(--radius) * 1px);
+  /* Same shape at every size: --radius at the 44px (lg) size, smaller below it. */
+  --button-radius: calc(var(--control-size) * var(--radius) / 44);
+  --icon-scale: 0.6; /* icon size as a share of the button */
+  --edge: 12px; /* gap between the buttons and the screen edge, the same at every size */
 
   --color-surface: #fff;
   --color-text: #333;
@@ -10,6 +16,15 @@
   --color-focus: #1f5f3a; /* the conifer green from the tree layer */
 
   color-scheme: light;
+}
+
+/* data-control-size is set in index.html before paint. No attribute, or 'md', keeps the default. */
+:root[data-control-size='sm'] {
+  --control-size: 32px;
+}
+
+:root[data-control-size='lg'] {
+  --control-size: 44px;
 }
 
 /* data-theme is set in index.html before paint, then by ThemeProvider. */

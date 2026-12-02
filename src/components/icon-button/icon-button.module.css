@@ -3,7 +3,7 @@
   place-items: center;
   width: var(--control-size);
   height: var(--control-size);
-  border-radius: var(--control-radius);
+  border-radius: var(--button-radius);
   color: inherit;
 }
 
@@ -18,8 +18,8 @@
   background-image: linear-gradient(var(--color-hover), var(--color-hover));
 }
 
-/* Default icon size; :where() keeps it easy to override. */
+/* Default icon size, in step with the button; :where() keeps it easy to override. */
 .button :where(svg) {
-  width: 22px;
-  height: 22px;
+  width: calc(var(--control-size) * var(--icon-scale));
+  height: calc(var(--control-size) * var(--icon-scale));
 }

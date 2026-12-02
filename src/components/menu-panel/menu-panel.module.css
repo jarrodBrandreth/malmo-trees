@@ -1,6 +1,6 @@
-/* Surface, shadow and slide shared by the toolbar's panels. Needs --edge and --speed from the toolbar. */
+/* Surface, shadow and slide shared by the toolbar's panels. Needs --speed from the toolbar. */
 .panel {
-  border-radius: var(--control-radius);
+  border-radius: var(--panel-radius);
   background: var(--color-surface);
   color: var(--color-text);
   box-shadow: 0 0 0 2px var(--color-shadow);

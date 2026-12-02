@@ -49,7 +49,7 @@
   width: 100%;
   min-height: var(--control-size);
   padding: 6px 8px;
-  border-radius: var(--control-radius);
+  border-radius: var(--button-radius);
   color: inherit;
   text-align: start;
 }

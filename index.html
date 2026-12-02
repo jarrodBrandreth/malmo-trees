@@ -5,7 +5,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trees in Malmo</title>
-    <!-- Sets the theme before the page paints, so it never flashes light. Same logic as src/theme/theme.ts. -->
+    <!-- Sets the theme and button size before the page paints, so neither flashes. Theme logic matches src/theme/theme.ts. -->
     <script>
       (function () {
         var saved = null;
@@ -16,6 +16,14 @@
           ? saved === 'dark'
           : matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+
+        var size = null;
+        try {
+          size = localStorage.getItem('control-size');
+        } catch (e) {}
+        if (size === 'sm' || size === 'md' || size === 'lg') {
+          document.documentElement.dataset.controlSize = size;
+        }
       })();
     </script>
   </head>

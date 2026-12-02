@@ -1,6 +1,5 @@
-/* Top-right corner, over the map. Sets the values both menus slide and line up with. */
+/* Top-right corner, over the map. Sets the speed both menus slide at. */
 .toolbar {
-  --edge: 12px; /* gap to the screen edge */
   --speed: 200ms;
 
   position: fixed;

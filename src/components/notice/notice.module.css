@@ -1,9 +1,9 @@
-/* Bottom of the screen, left of the location button (12px edge + 44px button + 12px gap). */
+/* Bottom of the screen, left of the location button (edge + button + 12px gap). */
 .region {
   position: fixed;
-  right: calc(12px + var(--control-size) + 12px);
-  bottom: calc(12px + env(safe-area-inset-bottom));
-  left: 12px;
+  right: calc(var(--edge) + var(--control-size) + 12px);
+  bottom: calc(var(--edge) + env(safe-area-inset-bottom));
+  left: var(--edge);
   z-index: 2; /* above the map, the toolbar and the tree panel */
   display: flex;
   justify-content: center;
@@ -16,7 +16,7 @@
   gap: 4px;
   max-width: 24rem;
   padding-left: 16px;
-  border-radius: var(--control-radius);
+  border-radius: var(--panel-radius);
   background: var(--color-surface);
   color: var(--color-text);
   box-shadow: 0 0 0 2px var(--color-shadow);

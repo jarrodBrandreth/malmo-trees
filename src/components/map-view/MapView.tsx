@@ -18,12 +18,14 @@ import { useT } from '#src/i18n/useT.ts';
 import type { Theme } from '#src/theme/theme.ts';
 import { useTheme } from '#src/theme/useTheme.ts';
 import { publicUrl } from '#src/utils/public-url.ts';
+import { fitTrees, keepVisible, zoomToTree, type Cover } from './camera.ts';
 import {
-  fitTrees,
-  keepVisible,
-  zoomToTree,
-  type Cover,
-} from './keep-visible.ts';
+  MAX_BOUNDS,
+  MAX_ZOOM,
+  MIN_ZOOM,
+  START_CENTER,
+  START_ZOOM,
+} from './config.ts';
 import { pickTree, type SelectedTree } from './pick-tree.ts';
 import {
   HISTORIC_LAYER,
@@ -155,15 +157,11 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
   useEffect(() => {
     const map = new maplibregl.Map({
       container: containerRef.current!,
-      center: [13.0, 55.605],
-      zoom: 12,
-      minZoom: 10, // don't zoom out past the map area
-      // The basemap tiles stop at z15 and the tree tiles at z14. MapLibre stretches both up to here.
-      maxZoom: 20,
-      maxBounds: [
-        [12.82, 55.458],
-        [13.24, 55.702],
-      ],
+      center: START_CENTER,
+      zoom: START_ZOOM,
+      minZoom: MIN_ZOOM,
+      maxZoom: MAX_ZOOM,
+      maxBounds: MAX_BOUNDS,
       // Off so it can be added bottom left below, without the default MapLibre credit.
       attributionControl: false,
       locale: mapLocale(styleRef.current.lang),
@@ -202,18 +200,15 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
     geolocate.on('error', (event) => notify(errorNotice(event.code)));
 
     map.on('click', (event) => select(pickTree(map, event.point)));
-    map.on('mouseenter', TREES_LAYER, () => {
-      map.getCanvas().style.cursor = 'pointer';
-    });
-    map.on('mouseleave', TREES_LAYER, () => {
-      map.getCanvas().style.cursor = '';
-    });
-    map.on('mouseenter', HISTORIC_LAYER, () => {
-      map.getCanvas().style.cursor = 'pointer';
-    });
-    map.on('mouseleave', HISTORIC_LAYER, () => {
-      map.getCanvas().style.cursor = '';
-    });
+    // A pointer over any clickable tree
+    for (const layer of [TREES_LAYER, HISTORIC_LAYER]) {
+      map.on('mouseenter', layer, () => {
+        map.getCanvas().style.cursor = 'pointer';
+      });
+      map.on('mouseleave', layer, () => {
+        map.getCanvas().style.cursor = '';
+      });
+    }
 
     return () => {
       map.remove(); // cleanup also keeps StrictMode's double mount safe

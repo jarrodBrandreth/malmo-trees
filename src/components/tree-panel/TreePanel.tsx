@@ -7,7 +7,7 @@ import {
   type PointerEvent,
 } from 'react';
 import { IconButton } from '#src/components/icon-button/IconButton.tsx';
-import type { Cover } from '#src/components/map-view/keep-visible.ts';
+import type { Cover } from '#src/components/map-view/camera.ts';
 import type { SelectedTree } from '#src/components/map-view/pick-tree.ts';
 import { CloseIcon } from '#src/components/ui-icons/index.ts';
 import { useT } from '#src/i18n/useT.ts';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { Cover } from './components/map-view/keep-visible.ts';
+import type { Cover } from './components/map-view/camera.ts';
 import { MapToolbar } from './components/map-toolbar/MapToolbar.tsx';
 import { MapView } from './components/map-view/MapView.tsx';
 import type { SelectedTree } from './components/map-view/pick-tree.ts';

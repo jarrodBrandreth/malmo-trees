@@ -139,6 +139,8 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
         [12.82, 55.458],
         [13.24, 55.702],
       ],
+      // Off so it can be added bottom left below, without the default MapLibre credit.
+      attributionControl: false,
       locale: mapLocale(styleRef.current.lang),
       style: mapStyle(
         styleRef.current.lang,
@@ -148,6 +150,10 @@ export function MapView({ selected, onSelect, cover, historic }: MapViewProps) {
       ),
     });
     mapRef.current = map;
+    map.addControl(
+      new maplibregl.AttributionControl({ compact: true }),
+      'bottom-left',
+    );
 
     // Shows the user's location and follows it. Moving the map pauses following;
     // pressing the button again moves back and follows again.

@@ -33,7 +33,6 @@ export const treesSources = (
   trees: {
     type: 'vector',
     url: `pmtiles://${publicUrl('data/trees.pmtiles')}`,
-    attribution: '© Malmö stad',
   },
   [HISTORIC_SOURCE]: { type: 'geojson', data: historicData(historic) },
 });

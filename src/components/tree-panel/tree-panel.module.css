@@ -16,6 +16,17 @@
   box-shadow: 0 0 0 2px var(--color-shadow);
 }
 
+/* Shrunk, the sheet moves down until only its top shows; the details wait below the screen.
+   --hidden is their height, set from TreePanel.tsx. */
+.panel[data-expanded='false'] {
+  transform: translateY(var(--hidden, 0px));
+}
+
+/* Slides only after the first expand or shrink, so it doesn't slide in while it measures. */
+.panel[data-animate='true'] {
+  transition: transform 250ms cubic-bezier(0.2, 0, 0, 1);
+}
+
 /* Focus lands here from code when a tree opens; a ring around the whole panel would only distract. */
 .panel:focus {
   outline: none;
@@ -95,8 +106,14 @@
   overscroll-behavior: contain; /* scrolling the list never moves the map */
 }
 
+.details {
+  transition: visibility 0s; /* shows at once when expanding */
+}
+
+/* Hidden, so screen readers and Tab skip it. When shrinking, it stays seen until the slide ends. */
 .panel[data-expanded='false'] .details {
-  display: none;
+  visibility: hidden;
+  transition-delay: 250ms;
 }
 
 .fields {
@@ -184,7 +201,19 @@
     display: none;
   }
 
+  .panel[data-expanded='false'] {
+    transform: none;
+  }
+
   .panel[data-expanded='false'] .details {
-    display: block;
+    visibility: visible;
+  }
+}
+
+/* Last, so it wins over the slide and the details' delay above. */
+@media (prefers-reduced-motion: reduce) {
+  .panel[data-animate='true'],
+  .panel[data-expanded='false'] .details {
+    transition: none;
   }
 }

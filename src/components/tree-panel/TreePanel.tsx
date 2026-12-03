@@ -2,6 +2,7 @@ import {
   useEffect,
   useEffectEvent,
   useId,
+  useLayoutEffect,
   useRef,
   useState,
   type PointerEvent,
@@ -46,37 +47,68 @@ export function TreePanel({
   const { t } = i18n;
   const format = formatters(i18n);
   const [expanded, setExpanded] = useState(false);
+  // Off until the first expand or shrink, so the sheet doesn't slide while it first measures itself.
+  const [animate, setAnimate] = useState(false);
+  const expandedRef = useRef(expanded);
+  const measureRef = useRef<() => void>(null);
   const { status, retry } = useTreeDetails(tree.id, tree.details);
   const panelRef = useRef<HTMLElement>(null);
+  const detailsRef = useRef<HTMLDivElement>(null);
   const swipeStartY = useRef<number | null>(null);
   const titleId = useId();
   const detailsId = useId();
 
   // Tells the map how much of it the panel covers, so the map can keep the tree in view.
+  // The sheet always holds its details. Shrunk, it moves down by their height (--hidden),
+  // so expanding is a slide with transform: cheap, and the map doesn't follow every frame.
+  // A layout effect, so --hidden is set before the first paint.
   const reportCover = useEffectEvent(onCoverChange);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const panel = panelRef.current!;
+    const details = detailsRef.current!;
     const sheet = window.matchMedia(SHEET_QUERY);
     // The last size reported, so a measure that finds no change doesn't move the map again.
     let last: Cover | null = null;
     const measure = () => {
+      const hidden = details.getBoundingClientRect().height;
+      panel.style.setProperty('--hidden', `${hidden}px`);
+      // Sizes, not positions: mid-slide, the transform would move the position.
       const rect = panel.getBoundingClientRect();
       const cover: Cover = sheet.matches
-        ? { side: 'bottom', size: window.innerHeight - rect.top }
+        ? {
+            side: 'bottom',
+            size: rect.height - (expandedRef.current ? 0 : hidden),
+          }
         : { side: 'left', size: rect.right };
       if (last && last.side === cover.side && last.size === cover.size) return;
       last = cover;
       reportCover(cover);
     };
+    measureRef.current = measure;
+    measure();
     const observer = new ResizeObserver(measure);
     observer.observe(panel);
+    observer.observe(details);
     sheet.addEventListener('change', measure);
     return () => {
+      measureRef.current = null;
       observer.disconnect();
       sheet.removeEventListener('change', measure);
       reportCover(null);
     };
   }, []);
+
+  // Expanding doesn't resize the panel, so no observer sees it. The map gets the new size
+  // at once and moves while the sheet slides.
+  useLayoutEffect(() => {
+    expandedRef.current = expanded;
+    measureRef.current?.();
+  }, [expanded]);
+
+  const toggle = (next: boolean) => {
+    setAnimate(true);
+    setExpanded(next);
+  };
 
   // When the panel closes, focus goes back to where it was before it opened (usually the map).
   // Only if focus was in the panel: a click elsewhere has already put it where the user wants.
@@ -149,9 +181,9 @@ export function TreePanel({
     swipeStartY.current = null;
     if (startY == null || !window.matchMedia(SHEET_QUERY).matches) return;
     const moved = event.clientY - startY;
-    if (moved < -SWIPE_PX) setExpanded(true);
+    if (moved < -SWIPE_PX) toggle(true);
     else if (moved > SWIPE_PX) {
-      if (expanded) setExpanded(false);
+      if (expanded) toggle(false);
       else onClose();
     }
   };
@@ -162,6 +194,7 @@ export function TreePanel({
       tabIndex={-1} // focusable from code only, not with Tab
       className={styles.panel}
       data-expanded={expanded}
+      data-animate={animate}
       aria-labelledby={titleId}
     >
       <header
@@ -211,12 +244,12 @@ export function TreePanel({
         className={styles.more}
         aria-expanded={expanded}
         aria-controls={detailsId}
-        onClick={() => setExpanded(!expanded)}
+        onClick={() => toggle(!expanded)}
       >
         {expanded ? t.treePanel.less : t.treePanel.more}
       </button>
 
-      <div id={detailsId} className={styles.details}>
+      <div ref={detailsRef} id={detailsId} className={styles.details}>
         {status.state === 'error' && (
           <LoadError
             className={styles.error}

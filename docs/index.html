@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/malmo-trees/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trees in Malmo</title>
+    <!-- Sets the theme and button size before the page paints, so neither flashes. Same logic as src/theme/theme.ts and src/control-size/control-size.ts. -->
+    <script>
+      (function () {
+        var saved = null;
+        try {
+          saved = localStorage.getItem('theme');
+        } catch (e) {}
+        var dark = saved
+          ? saved === 'dark'
+          : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+
+        var size = null;
+        try {
+          size = localStorage.getItem('control-size');
+        } catch (e) {}
+        if (size === 'sm' || size === 'md' || size === 'lg') {
+          document.documentElement.dataset.controlSize = size;
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/malmo-trees/assets/index-C59zDKBl.js"></script>
+    <link rel="stylesheet" crossorigin href="/malmo-trees/assets/index--aYMvYPj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

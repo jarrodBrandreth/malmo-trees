@@ -46,7 +46,7 @@ export function keepVisible(map: Map, lngLat: [number, number], cover: Cover) {
 // How far in "go to tree" zooms: close enough to see the tree's own crown.
 const GO_TO_ZOOM = 18;
 // Longest flight. A longer one, like from the farthest zoom out, jumps there instead of flying.
-const MAX_FLIGHT_MS = 2000;
+const MAX_FLIGHT_MS = 4000;
 // Room for the toolbar in the top-right corner
 const TOOLBAR_PX = 64;
 

@@ -9,10 +9,13 @@
   position: absolute;
   top: calc(var(--control-size) + 8px);
   right: 0;
-  max-width: calc(100vw - 2 * var(--edge));
+  max-width: calc(
+    100vw - 2 * var(--edge) - env(safe-area-inset-left) -
+      env(safe-area-inset-right)
+  );
   max-height: calc(
     100dvh - var(--control-size) - 8px - 2 * var(--edge) -
-      env(safe-area-inset-bottom)
+      env(safe-area-inset-top) - env(safe-area-inset-bottom)
   );
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -22,7 +25,7 @@
   box-shadow: 0 0 0 2px var(--color-shadow);
 
   /* Closed: pushed past the right edge, then hidden once the slide ends. */
-  translate: calc(100% + var(--edge) + 2px) 0;
+  translate: calc(100% + var(--edge) + env(safe-area-inset-right) + 2px) 0;
   visibility: hidden;
   transition:
     translate var(--speed) ease,

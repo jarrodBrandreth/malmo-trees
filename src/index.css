@@ -21,7 +21,7 @@
   /* Same shape at every size: --radius at the 44px (lg) size, smaller below it. */
   --button-radius: calc(var(--control-size) * var(--radius) / 44);
   --icon-scale: 0.6; /* icon size as a share of the button */
-  --edge: 12px; /* gap between the buttons and the screen edge, the same at every size */
+  --edge: 16px; /* gap between the buttons and the screen edge, the same at every size */
 
   --color-surface: #fff;
   --color-text: #333;
@@ -70,12 +70,26 @@ html {
 html,
 body,
 #root {
-  height: 100%;
+  height: 100vh;
 }
 
 body {
   font-family: var(--font-sans);
   line-height: var(--leading-body);
+}
+
+/* Blurs the map behind the status bar so the time stays readable. The tint is dark because
+   black-translucent always shows white status bar text. 0px tall when there's no status bar. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 3; /* above the map and the toolbar */
+  height: env(safe-area-inset-top);
+  background: rgb(0 0 0 / 0.12);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  pointer-events: none;
 }
 
 h1,

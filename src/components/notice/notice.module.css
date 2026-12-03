@@ -1,9 +1,11 @@
 /* Bottom of the screen, left of the location button (edge + button + 12px gap). */
 .region {
   position: fixed;
-  right: calc(var(--edge) + var(--control-size) + 12px);
+  right: calc(
+    var(--edge) + var(--control-size) + 12px + env(safe-area-inset-right)
+  );
   bottom: calc(var(--edge) + env(safe-area-inset-bottom));
-  left: var(--edge);
+  left: calc(var(--edge) + env(safe-area-inset-left));
   z-index: 3; /* above the map, the toolbar and the tree panel */
   display: flex;
   justify-content: center;

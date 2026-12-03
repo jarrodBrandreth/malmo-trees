@@ -3,10 +3,10 @@
   --speed: 200ms;
 
   position: fixed;
-  top: var(--edge);
-  right: var(--edge);
+  top: calc(var(--edge) + env(safe-area-inset-top));
+  right: calc(var(--edge) + env(safe-area-inset-right));
   z-index: 2; /* above the map canvas and the tree panel, so the open menus cover it */
   display: flex;
   align-items: flex-start;
-  gap: 8px;
+  gap: 12px;
 }

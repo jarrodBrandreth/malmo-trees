@@ -1,8 +1,6 @@
 /* Phone: a sheet along the bottom edge. Wide screens: a panel on the left (media query below).
    The breakpoint is also in TreePanel.tsx (SHEET_QUERY). */
 .panel {
-  --gap: 12px;
-
   position: fixed;
   right: 0;
   bottom: 0;
@@ -162,12 +160,15 @@
 
 @media (min-width: 768px) {
   .panel {
-    top: var(--gap);
+    top: calc(var(--edge) + env(safe-area-inset-top));
     right: auto;
     bottom: auto;
-    left: var(--gap);
+    left: calc(var(--edge) + env(safe-area-inset-left));
     width: 360px;
-    max-height: calc(100dvh - 2 * var(--gap));
+    max-height: calc(
+      100dvh - 2 * var(--edge) - env(safe-area-inset-top) -
+        env(safe-area-inset-bottom)
+    );
     padding: 8px 16px 16px;
     border-radius: var(--panel-radius);
   }
